@@ -1,0 +1,1151 @@
+{
+   "subjects": [
+     {
+       "subjectId": "math",
+       "subjectName": "Math",
+       "chapters": [
+         {
+           "chapterId": "sets",
+           "chapterName": "Sets",
+           "chapterOrder": 1,
+           "topics": [
+             {
+               "topicId": "math_sets_001",
+               "topicName": "Introduction to Sets and Representation",
+               "topicOrder": 1,
+               "learningObjective": "Understand the definition of a set and learn how to represent sets using Roster form and Set-Builder form.",
+               "keywords": [
+                 "sets",
+                 "elements",
+                 "roster form",
+                 "set builder form",
+                 "representation"
+               ],
+               "prerequisites": [],
+               "video": {
+                 "platform": "YouTube",
+                 "title": "Introduction to Sets & Representation | Mathematics",
+                 "channel": "Vedantu Math",
+                 "url": "https://www.youtube.com/watch?v=05Z_dudVav0"
+               },
+               "mcqs": [
+                 {
+                   "question": "Which of the following is a well-defined collection of objects forming a set?",
+                   "options": [
+                     "The collection of all difficult problems in a textbook",
+                     "The collection of all intelligent students in a class",
+                     "The collection of all prime numbers less than 20",
+                     "The collection of all good actors in Hollywood"
+                   ],
+                   "correctAnswer": "The collection of all prime numbers less than 20",
+                   "solution": "A set must be a well-defined collection. 'Prime numbers less than 20' is objective and well-defined, whereas 'difficult', 'intelligent', and 'good' are subjective."
+                 },
+                 {
+                   "question": "The set {x : x is an integer and -3 < x < 4} written in Roster form is:",
+                   "options": [
+                     "{-3, -2, -1, 0, 1, 2, 3, 4}",
+                     "{-2, -1, 0, 1, 2, 3}",
+                     "{-3, -2, -1, 0, 1, 2, 3}",
+                     "{-2, -1, 0, 1, 2, 3, 4}"
+                   ],
+                   "correctAnswer": "{-2, -1, 0, 1, 2, 3}",
+                   "solution": "The strict inequality -3 < x < 4 means integers strictly greater than -3 and strictly less than 4, which are -2, -1, 0, 1, 2, 3."
+                 },
+                 {
+                   "question": "If set A = {2, 4, 6, 8, 10}, its Set-Builder form is:",
+                   "options": [
+                     "{x : x is an even natural number}",
+                     "{x : x = 2n, where n ∈ N and 1 ≤ n ≤ 5}",
+                     "{x : x is a multiple of 2}",
+                     "{x : x = 2n + 1, where n ∈ N and 1 ≤ n ≤ 5}"
+                   ],
+                   "correctAnswer": "{x : x = 2n, where n ∈ N and 1 ≤ n ≤ 5}",
+                   "solution": "The elements are 2(1), 2(2), 2(3), 2(4), 2(5), which corresponds to 2n where n natural numbers from 1 to 5."
+                 }
+               ]
+             },
+             {
+               "topicId": "math_sets_002",
+               "topicName": "Types of Sets (Empty, Finite, Infinite, Equal Sets)",
+               "topicOrder": 2,
+               "learningObjective": "Distinguish between empty, singleton, finite, infinite, and equal sets.",
+               "keywords": [
+                 "empty set",
+                 "null set",
+                 "finite set",
+                 "infinite set",
+                 "equal sets",
+                 "cardinality"
+               ],
+               "prerequisites": [
+                 "math_sets_001"
+               ],
+               "video": {
+                 "platform": "YouTube",
+                 "title": "Types of Sets | Mathematics",
+                 "channel": "Unacademy JEE",
+                 "url": "https://www.youtube.com/watch?v=Lo_HZj-0uq8"
+               },
+               "mcqs": [
+                 {
+                   "question": "Which of the following is an empty set?",
+                   "options": [
+                     "{x : x ∈ N and x^2 - 4 = 0}",
+                     "{x : x ∈ N and 2x + 1 = 0}",
+                     "{x : x is an even prime number}",
+                     "{x : x ∈ R and x^2 - 9 = 0}"
+                   ],
+                   "correctAnswer": "{x : x ∈ N and 2x + 1 = 0}",
+                   "solution": "Solving 2x + 1 = 0 yields x = -1/2, which is not a natural number (N). Thus, the set contains no elements."
+                 },
+                 {
+                   "question": "If A = {x : x is a letter in the word 'FOLLOW'} and B = {y : y is a letter in the word 'WOLF'}, then:",
+                   "options": [
+                     "A ⊂ B but A ≠ B",
+                     "A and B are equal sets",
+                     "A is an infinite set",
+                     "A is an empty set"
+                   ],
+                   "correctAnswer": "A and B are equal sets",
+                   "solution": "Distinct elements in A are {F, O, L, W} and in B are {W, O, L, F}. Since both contain the exact same elements, A = B."
+                 },
+                 {
+                   "question": "Which of the following sets is finite?",
+                   "options": [
+                     "The set of points on a line segment",
+                     "The set of natural numbers greater than 100",
+                     "The set of months of a year",
+                     "The set of circles passing through the origin"
+                   ],
+                   "correctAnswer": "The set of months of a year",
+                   "solution": "The set of months contains exactly 12 elements, so it is finite. The others contain infinitely many elements."
+                 }
+               ]
+             },
+             {
+               "topicId": "math_sets_003",
+               "topicName": "Subsets, Proper Subsets, and Power Sets",
+               "topicOrder": 3,
+               "learningObjective": "Understand subset relationships, proper subsets, and calculate the number of elements in a power set.",
+               "keywords": [
+                 "subset",
+                 "proper subset",
+                 "power set",
+                 "superset",
+                 "cardinality"
+               ],
+               "prerequisites": [
+                 "math_sets_002"
+               ],
+               "video": {
+                 "platform": "YouTube",
+                 "title": "Subsets and Power Sets | Mathematics",
+                 "channel": "MathonGo",
+                 "url": "https://www.youtube.com/watch?v=Nc7ixwlEo_I"
+               },
+               "mcqs": [
+                 {
+                   "question": "If a set A has 4 elements, how many elements does its power set P(A) contain?",
+                   "options": [
+                     "8",
+                     "12",
+                     "16",
+                     "32"
+                   ],
+                   "correctAnswer": "16",
+                   "solution": "The number of elements in power set P(A) for a set with n elements is 2^n. Here 2^4 = 16."
+                 },
+                 {
+                   "question": "The total number of non-empty proper subsets of a set containing 3 elements is:",
+                   "options": [
+                     "8",
+                     "7",
+                     "6",
+                     "5"
+                   ],
+                   "correctAnswer": "6",
+                   "solution": "Total subsets = 2^3 = 8. Proper subsets exclude the set itself (8 - 1 = 7). Non-empty proper subsets also exclude the empty set (7 - 1 = 6)."
+                 },
+                 {
+                   "question": "Which of the following statements is ALWAYS correct?",
+                   "options": [
+                     "∅ ∈ A for any set A",
+                     "∅ ⊂ A for any set A",
+                     "{∅} ⊂ A for any set A",
+                     "A ⊂ ∅ for any non-empty set A"
+                   ],
+                   "correctAnswer": "∅ ⊂ A for any set A",
+                   "solution": "The empty set ∅ is a subset of every set A."
+                 }
+               ]
+             },
+             {
+               "topicId": "math_sets_004",
+               "topicName": "Intervals as Subsets of Real Numbers",
+               "topicOrder": 4,
+               "learningObjective": "Express subsets of real numbers using open, closed, semi-open, and semi-closed intervals.",
+               "keywords": [
+                 "intervals",
+                 "open interval",
+                 "closed interval",
+                 "real numbers",
+                 "number line"
+               ],
+               "prerequisites": [
+                 "math_sets_003"
+               ],
+               "video": {
+                 "platform": "YouTube",
+                 "title": "Intervals as Subsets of Real Numbers",
+                 "channel": "Vedantu Math",
+                 "url": "https://www.youtube.com/watch?v=DcQkw6n3aP4"
+               },
+               "mcqs": [
+                 {
+                   "question": "The set {x ∈ R : -4 < x ≤ 6} represented as an interval is:",
+                   "options": [
+                     "[-4, 6]",
+                     "(-4, 6)",
+                     "(-4, 6]",
+                     "[-4, 6)"
+                   ],
+                   "correctAnswer": "(-4, 6]",
+                   "solution": "Strict inequality at -4 gives open parenthesis '(' and non-strict inequality at 6 gives closed bracket ']'."
+                 },
+                 {
+                   "question": "The length of the interval (-3, 7] is:",
+                   "options": [
+                     "4",
+                     "9",
+                     "10",
+                     "11"
+                   ],
+                   "correctAnswer": "10",
+                   "solution": "The length of an interval (a, b) or [a, b] is given by (b - a). Here 7 - (-3) = 10."
+                 },
+                 {
+                   "question": "If A = [-2, 5) and B = (1, 8], then A ∩ B expressed as an interval is:",
+                   "options": [
+                     "[-2, 8]",
+                     "(1, 5)",
+                     "[-2, 1)",
+                     "[5, 8]"
+                   ],
+                   "correctAnswer": "(1, 5)",
+                   "solution": "Intersection takes common real numbers between both intervals, which lies strictly between 1 and 5."
+                 }
+               ]
+             },
+             {
+               "topicId": "math_sets_005",
+               "topicName": "Venn Diagrams",
+               "topicOrder": 5,
+               "learningObjective": "Represent sets and operations visually using Universal set rectangles and subset circles in Venn diagrams.",
+               "keywords": [
+                 "venn diagram",
+                 "universal set",
+                 "visual representation",
+                 "overlapping sets"
+               ],
+               "prerequisites": [
+                 "math_sets_003"
+               ],
+               "video": {
+                 "platform": "YouTube",
+                 "title": "Venn Diagrams Concept & Practice",
+                 "channel": "Physics Wallah",
+                 "url": "https://www.youtube.com/watch?v=lnalI7eVQsQ"
+               },
+               "mcqs": [
+                 {
+                   "question": "In a Venn diagram, the Universal Set U is usually represented by a:",
+                   "options": [
+                     "Circle",
+                     "Triangle",
+                     "Rectangle",
+                     "Ellipse"
+                   ],
+                   "correctAnswer": "Rectangle",
+                   "solution": "By standard convention, universal sets are represented by rectangles and their subsets by closed curves (circles)."
+                 },
+                 {
+                   "question": "If two sets A and B have no common elements, their circles in a Venn diagram will be:",
+                   "options": [
+                     "Intersecting",
+                     "Concentric",
+                     "Disjoint (non-overlapping)",
+                     "Identical"
+                   ],
+                   "correctAnswer": "Disjoint (non-overlapping)",
+                   "solution": "Disjoint sets share no common elements and are represented by non-overlapping region circles."
+                 },
+                 {
+                   "question": "In a Venn diagram, the region outside set A inside Universal set U represents:",
+                   "options": [
+                     "Set A",
+                     "Complement of A (A')",
+                     "Empty Set",
+                     "Power Set of A"
+                   ],
+                   "correctAnswer": "Complement of A (A')",
+                   "solution": "The complement A' consists of all elements in U that are not in A."
+                 }
+               ]
+             },
+             {
+               "topicId": "math_sets_006",
+               "topicName": "Operations on Sets (Union and Intersection)",
+               "topicOrder": 6,
+               "learningObjective": "Perform union and intersection operations on sets and understand their mathematical properties.",
+               "keywords": [
+                 "union",
+                 "intersection",
+                 "disjoint sets",
+                 "commutative law",
+                 "associative law"
+               ],
+               "prerequisites": [
+                 "math_sets_005"
+               ],
+               "video": {
+                 "platform": "YouTube",
+                 "title": "Union and Intersection of Sets",
+                 "channel": "Unacademy JEE",
+                 "url": "https://www.youtube.com/watch?v=FOqXL9iwqeY"
+               },
+               "mcqs": [
+                 {
+                   "question": "If A = {1, 2, 3, 4} and B = {3, 4, 5, 6}, then A ∪ B is:",
+                   "options": [
+                     "{3, 4}",
+                     "{1, 2, 5, 6}",
+                     "{1, 2, 3, 4, 5, 6}",
+                     "{1, 2, 3, 4, 3, 4, 5, 6}"
+                   ],
+                   "correctAnswer": "{1, 2, 3, 4, 5, 6}",
+                   "solution": "Union combines all elements from both sets without repeating common elements."
+                 },
+                 {
+                   "question": "If A ∩ B = ∅, then sets A and B are called:",
+                   "options": [
+                     "Equal sets",
+                     "Equivalent sets",
+                     "Disjoint sets",
+                     "Overlapping sets"
+                   ],
+                   "correctAnswer": "Disjoint sets",
+                   "solution": "Two sets are disjoint if their intersection is empty."
+                 },
+                 {
+                   "question": "For any set A, A ∩ A equals:",
+                   "options": [
+                     "∅",
+                     "A",
+                     "U",
+                     "2A"
+                   ],
+                   "correctAnswer": "A",
+                   "solution": "By Idempotent Law, A ∩ A = A."
+                 }
+               ]
+             },
+             {
+               "topicId": "math_sets_007",
+               "topicName": "Difference and Symmetric Difference of Sets",
+               "topicOrder": 7,
+               "learningObjective": "Calculate the difference (A - B) and symmetric difference (A Δ B) between two sets.",
+               "keywords": [
+                 "difference of sets",
+                 "symmetric difference",
+                 "relative complement",
+                 "disjoint regions"
+               ],
+               "prerequisites": [
+                 "math_sets_006"
+               ],
+               "video": {
+                 "platform": "YouTube",
+                 "title": "Difference & Symmetric Difference of Sets",
+                 "channel": "MathonGo",
+                 "url": "https://www.youtube.com/watch?v=PxffSUQRkG4"
+               },
+               "mcqs": [
+                 {
+                   "question": "If A = {1, 2, 3, 4, 5} and B = {4, 5, 6, 7}, then A - B is:",
+                   "options": [
+                     "{1, 2, 3}",
+                     "{6, 7}",
+                     "{4, 5}",
+                     "{1, 2, 3, 6, 7}"
+                   ],
+                   "correctAnswer": "{1, 2, 3}",
+                   "solution": "A - B consists of elements belonging to A but not to B, so remove {4, 5} from A."
+                 },
+                 {
+                   "question": "The Symmetric Difference A Δ B is defined as:",
+                   "options": [
+                     "(A ∪ B) ∩ (A ∩ B)",
+                     "(A - B) ∪ (B - A)",
+                     "(A - B) ∩ (B - A)",
+                     "(A ∪ B) - (A ∪ B)"
+                   ],
+                   "correctAnswer": "(A - B) ∪ (B - A)",
+                   "solution": "Symmetric difference contains elements in either A or B, but not in both: (A - B) ∪ (B - A)."
+                 },
+                 {
+                   "question": "If A = {a, b, c} and B = {b, c, d}, then A Δ B is:",
+                   "options": [
+                     "{b, c}",
+                     "{a, d}",
+                     "{a, b, c, d}",
+                     "∅"
+                   ],
+                   "correctAnswer": "{a, d}",
+                   "solution": "A - B = {a} and B - A = {d}. Taking union gives {a, d}."
+                 }
+               ]
+             },
+             {
+               "topicId": "math_sets_008",
+               "topicName": "Complement of a Set and De Morgan's Laws",
+               "topicOrder": 8,
+               "learningObjective": "Compute complements of sets and verify De Morgan's Laws.",
+               "keywords": [
+                 "complement",
+                 "de morgan laws",
+                 "universal set",
+                 "set identities"
+               ],
+               "prerequisites": [
+                 "math_sets_006"
+               ],
+               "video": {
+                 "platform": "YouTube",
+                 "title": "Complement of Set & De Morgan's Law",
+                 "channel": "Vedantu Math",
+                 "url": "https://www.youtube.com/watch?v=plVCulsNCVI"
+               },
+               "mcqs": [
+                 {
+                   "question": "According to De Morgan's First Law, (A ∪ B)' equals:",
+                   "options": [
+                     "A' ∪ B'",
+                     "A' ∩ B'",
+                     "A ∩ B",
+                     "(A ∩ B)'"
+                   ],
+                   "correctAnswer": "A' ∩ B'",
+                   "solution": "De Morgan's law states that the complement of a union is the intersection of their complements: (A ∪ B)' = A' ∩ B'."
+                 },
+                 {
+                   "question": "If U = {1, 2, 3, 4, 5, 6, 7, 8, 9} and A = {2, 4, 6, 8}, then complement A' is:",
+                   "options": [
+                     "{2, 4, 6, 8}",
+                     "{1, 3, 5, 7, 9}",
+                     "U",
+                     "∅"
+                   ],
+                   "correctAnswer": "{1, 3, 5, 7, 9}",
+                   "solution": "A' = U - A, which contains odd digits from U."
+                 },
+                 {
+                   "question": "For any set A, (A')' equals:",
+                   "options": [
+                     "A'",
+                     "A",
+                     "U",
+                     "∅"
+                   ],
+                   "correctAnswer": "A",
+                   "solution": "By Law of Double Complementation, the complement of a complement returns the original set."
+                 }
+               ]
+             },
+             {
+               "topicId": "math_sets_009",
+               "topicName": "Practical Problems on Union and Intersection (2 Sets)",
+               "topicOrder": 9,
+               "learningObjective": "Apply the inclusion-exclusion principle for two sets to solve real-world word problems.",
+               "keywords": [
+                 "cardinal number",
+                 "inclusion exclusion",
+                 "practical problems",
+                 "word problems"
+               ],
+               "prerequisites": [
+                 "math_sets_006",
+                 "math_sets_008"
+               ],
+               "video": {
+                 "platform": "YouTube",
+                 "title": "Practical Problems on Sets | 2 Sets Word Problems",
+                 "channel": "Unacademy JEE",
+                 "url": "https://www.youtube.com/watch?v=yUX0pFOl5hY"
+               },
+               "mcqs": [
+                 {
+                   "question": "In a class of 50 students, 30 like Cricket, 25 like Football, and 10 like both. How many like neither?",
+                   "options": [
+                     "5",
+                     "10",
+                     "15",
+                     "20"
+                   ],
+                   "correctAnswer": "5",
+                   "solution": "n(C ∪ F) = n(C) + n(F) - n(C ∩ F) = 30 + 25 - 10 = 45. Students liking neither = Total - 45 = 50 - 45 = 5."
+                 },
+                 {
+                   "question": "If n(A) = 20, n(B) = 28, and n(A ∪ B) = 36, then n(A ∩ B) is:",
+                   "options": [
+                     "8",
+                     "12",
+                     "14",
+                     "16"
+                   ],
+                   "correctAnswer": "12",
+                   "solution": "Using formula n(A ∩ B) = n(A) + n(B) - n(A ∪ B) = 20 + 28 - 36 = 12."
+                 },
+                 {
+                   "question": "If sets A and B are disjoint with n(A) = 15 and n(B) = 25, then n(A ∪ B) is:",
+                   "options": [
+                     "10",
+                     "25",
+                     "30",
+                     "40"
+                   ],
+                   "correctAnswer": "40",
+                   "solution": "For disjoint sets, n(A ∩ B) = 0, so n(A ∪ B) = n(A) + n(B) = 15 + 25 = 40."
+                 }
+               ]
+             },
+             {
+               "topicId": "math_sets_010",
+               "topicName": "Practical Problems Involving Three Sets",
+               "topicOrder": 10,
+               "learningObjective": "Apply cardinality formulas for three intersecting sets to solve multi-concept survey problems.",
+               "keywords": [
+                 "three sets",
+                 "inclusion exclusion",
+                 "survey problems",
+                 "cardinality formula"
+               ],
+               "prerequisites": [
+                 "math_sets_009"
+               ],
+               "video": {
+                 "platform": "YouTube",
+                 "title": "3 Sets Word Problems & Formula Derivation",
+                 "channel": "MathonGo",
+                 "url": "https://www.youtube.com/watch?v=TeV5UP7dWdc"
+               },
+               "mcqs": [
+                 {
+                   "question": "The expansion for cardinality of union of 3 sets n(A ∪ B ∪ C) is:",
+                   "options": [
+                     "n(A) + n(B) + n(C) - n(A ∩ B ∩ C)",
+                     "n(A) + n(B) + n(C) - n(A ∩ B) - n(B ∩ C) - n(A ∩ C)",
+                     "n(A) + n(B) + n(C) - n(A ∩ B) - n(B ∩ C) - n(A ∩ C) + n(A ∩ B ∩ C)",
+                     "n(A) + n(B) + n(C) + n(A ∩ B ∩ C)"
+                   ],
+                   "correctAnswer": "n(A) + n(B) + n(C) - n(A ∩ B) - n(B ∩ C) - n(A ∩ C) + n(A ∩ B ∩ C)",
+                   "solution": "Standard inclusion-exclusion principle formula for 3 sets."
+                 },
+                 {
+                   "question": "In a survey of 100 individuals, 40 read paper A, 50 read B, 30 read C, 10 read A and B, 8 read B and C, 5 read A and C, and 3 read all three. How many read at least one paper?",
+                   "options": [
+                     "100",
+                     "90",
+                     "85",
+                     "110"
+                   ],
+                   "correctAnswer": "100",
+                   "solution": "n(A ∪ B ∪ C) = 40 + 50 + 30 - 10 - 8 - 5 + 3 = 100."
+                 },
+                 {
+                   "question": "Using data from the previous question, how many individuals read NONE of the newspapers?",
+                   "options": [
+                     "0",
+                     "10",
+                     "15",
+                     "5"
+                   ],
+                   "correctAnswer": "0",
+                   "solution": "Total survey population - n(At least one) = 100 - 100 = 0."
+                 }
+               ]
+             }
+           ]
+         },
+         {
+           "chapterId": "probability",
+           "chapterName": "Probability",
+           "chapterOrder": 2,
+           "topics": [
+             {
+               "topicId": "math_prob_001",
+               "topicName": "Random Experiments and Sample Space",
+               "topicOrder": 1,
+               "learningObjective": "Define random experiments, outcomes, and write down sample spaces for various probability events.",
+               "keywords": [
+                 "random experiment",
+                 "sample space",
+                 "outcomes",
+                 "coin toss",
+                 "die roll"
+               ],
+               "prerequisites": [],
+               "video": {
+                 "platform": "YouTube",
+                 "title": "Random Experiment & Sample Space",
+                 "channel": "Vedantu Math",
+                 "url": "https://www.youtube.com/watch?v=UX489ku79hU"
+               },
+               "mcqs": [
+                 {
+                   "question": "What is the total number of sample points when 3 fair coins are tossed simultaneously?",
+                   "options": [
+                     "6",
+                     "8",
+                     "9",
+                     "16"
+                   ],
+                   "correctAnswer": "8",
+                   "solution": "For n coin tosses, sample space size is 2^n. Here 2^3 = 8."
+                 },
+                 {
+                   "question": "When a fair six-sided die is rolled twice, the number of elements in the sample space S is:",
+                   "options": [
+                     "12",
+                     "18",
+                     "36",
+                     "64"
+                   ],
+                   "correctAnswer": "36",
+                   "solution": "Rolling a 6-sided die n times yields 6^n outcomes. For 2 rolls: 6^2 = 36."
+                 },
+                 {
+                   "question": "Which of the following describes a sample space for drawing one card from a standard deck?",
+                   "options": [
+                     "Set of 52 outcomes representing each unique card",
+                     "Set of 4 outcomes representing suits only",
+                     "Set of 13 outcomes representing numerical values only",
+                     "Set of 2 outcomes representing Red and Black"
+                   ],
+                   "correctAnswer": "Set of 52 outcomes representing each unique card",
+                   "solution": "The full sample space contains all individual 52 distinct outcomes."
+                 }
+               ]
+             },
+             {
+               "topicId": "math_prob_002",
+               "topicName": "Types of Events (Impossible, Sure, Simple, Compound)",
+               "topicOrder": 2,
+               "learningObjective": "Classify events into impossible, sure, simple, and compound events.",
+               "keywords": [
+                 "impossible event",
+                 "sure event",
+                 "simple event",
+                 "compound event",
+                 "event space"
+               ],
+               "prerequisites": [
+                 "math_prob_001"
+               ],
+               "video": {
+                 "platform": "YouTube",
+                 "title": "Types of Events in Probability",
+                 "channel": "Unacademy JEE",
+                 "url": "https://www.youtube.com/watch?v=VNhln1KMmEk"
+               },
+               "mcqs": [
+                 {
+                   "question": "What is the probability of an impossible event?",
+                   "options": [
+                     "0",
+                     "0.5",
+                     "1",
+                     "Infinite"
+                   ],
+                   "correctAnswer": "0",
+                   "solution": "An impossible event contains no sample points, so its probability is 0."
+                 },
+                 {
+                   "question": "Rolling a number less than 7 on a standard single six-sided die is an example of a:",
+                   "options": [
+                     "Impossible event",
+                     "Sure event",
+                     "Simple event",
+                     "Complementary event"
+                   ],
+                   "correctAnswer": "Sure event",
+                   "solution": "Since all outcomes {1, 2, 3, 4, 5, 6} are less than 7, event equals entire sample space, making it sure (P = 1)."
+                 },
+                 {
+                   "question": "An event containing only one sample point of a sample space is called a:",
+                   "options": [
+                     "Compound event",
+                     "Simple (Elementary) event",
+                     "Mutually exclusive event",
+                     "Independent event"
+                   ],
+                   "correctAnswer": "Simple (Elementary) event",
+                   "solution": "By definition, an event with a single outcome is a simple or elementary event."
+                 }
+               ]
+             },
+             {
+               "topicId": "math_prob_003",
+               "topicName": "Mutually Exclusive and Exhaustive Events",
+               "topicOrder": 3,
+               "learningObjective": "Understand mutually exclusive and exhaustive conditions for set of events.",
+               "keywords": [
+                 "mutually exclusive",
+                 "exhaustive events",
+                 "intersection zero",
+                 "union sample space"
+               ],
+               "prerequisites": [
+                 "math_prob_002"
+               ],
+               "video": {
+                 "platform": "YouTube",
+                 "title": "Mutually Exclusive & Exhaustive Events",
+                 "channel": "Physics Wallah",
+                 "url": "https://www.youtube.com/watch?v=f7agTv9nA5k"
+               },
+               "mcqs": [
+                 {
+                   "question": "Two events A and B are mutually exclusive if:",
+                   "options": [
+                     "A ∪ B = S",
+                     "A ∩ B = ∅",
+                     "P(A) = P(B)",
+                     "P(A ∩ B) = P(A)P(B)"
+                   ],
+                   "correctAnswer": "A ∩ B = ∅",
+                   "solution": "Mutually exclusive events cannot occur simultaneously, meaning their intersection is empty."
+                 },
+                 {
+                   "question": "Events E1, E2, ..., En are exhaustive if their union satisfies:",
+                   "options": [
+                     "E1 ∩ E2 ∩ ... ∩ En = ∅",
+                     "E1 ∪ E2 ∪ ... ∪ En = S",
+                     "P(E1) + P(E2) = 1",
+                     "E1 = E2"
+                   ],
+                   "correctAnswer": "E1 ∪ E2 ∪ ... ∪ En = S",
+                   "solution": "Exhaustive events together cover all possible outcomes of the sample space S."
+                 },
+                 {
+                   "question": "When rolling a die, let A = {Getting an even number} and B = {Getting an odd number}. These events are:",
+                   "options": [
+                     "Mutually exclusive only",
+                     "Exhaustive only",
+                     "Both mutually exclusive and exhaustive",
+                     "Neither mutually exclusive nor exhaustive"
+                   ],
+                   "correctAnswer": "Both mutually exclusive and exhaustive",
+                   "solution": "A ∩ B = ∅ (mutually exclusive) and A ∪ B = {1, 2, 3, 4, 5, 6} = S (exhaustive)."
+                 }
+               ]
+             },
+             {
+               "topicId": "math_prob_004",
+               "topicName": "Axiomatic Approach to Probability",
+               "topicOrder": 4,
+               "learningObjective": "Learn the axioms of probability and calculate basic classical probabilities.",
+               "keywords": [
+                 "axioms of probability",
+                 "kolmogorov axioms",
+                 "classical probability",
+                 "favorable outcomes"
+               ],
+               "prerequisites": [
+                 "math_prob_003"
+               ],
+               "video": {
+                 "platform": "YouTube",
+                 "title": "Axiomatic Approach to Probability",
+                 "channel": "MathonGo",
+                 "url": "https://www.youtube.com/watch?v=oSfUe6KT_tU"
+               },
+               "mcqs": [
+                 {
+                   "question": "Which of the following CANNOT be a valid probability value for any event?",
+                   "options": [
+                     "0",
+                     "2/3",
+                     "-0.5",
+                     "1"
+                   ],
+                   "correctAnswer": "-0.5",
+                   "solution": "By probability axioms, 0 ≤ P(E) ≤ 1. Probability can never be negative."
+                 },
+                 {
+                   "question": "If S is sample space consisting of outcomes {w1, w2, w3}, and P(w1) = 0.3, P(w2) = 0.4, then P(w3) is:",
+                   "options": [
+                     "0.1",
+                     "0.3",
+                     "0.7",
+                     "1.0"
+                   ],
+                   "correctAnswer": "0.3",
+                   "solution": "Sum of probabilities of all elementary outcomes must equal 1: 0.3 + 0.4 + P(w3) = 1 ⇒ P(w3) = 0.3."
+                 },
+                 {
+                   "question": "A fair die is thrown. The probability of getting a prime number is:",
+                   "options": [
+                     "1/6",
+                     "1/3",
+                     "1/2",
+                     "2/3"
+                   ],
+                   "correctAnswer": "1/2",
+                   "solution": "Prime numbers on die = {2, 3, 5}. Favorable outcomes = 3. P = 3/6 = 1/2."
+                 }
+               ]
+             },
+             {
+               "topicId": "math_prob_005",
+               "topicName": "Addition Theorem of Probability",
+               "topicOrder": 5,
+               "learningObjective": "Apply the addition theorem P(A ∪ B) = P(A) + P(B) - P(A ∩ B) to solve problems.",
+               "keywords": [
+                 "addition theorem",
+                 "probability union",
+                 "non-mutually exclusive",
+                 "inclusion exclusion"
+               ],
+               "prerequisites": [
+                 "math_prob_004"
+               ],
+               "video": {
+                 "platform": "YouTube",
+                 "title": "Addition Theorem of Probability",
+                 "channel": "Vedantu Math",
+                 "url": "https://www.youtube.com/watch?v=g-ARnzajpu4"
+               },
+               "mcqs": [
+                 {
+                   "question": "If P(A) = 0.6, P(B) = 0.4, and P(A ∩ B) = 0.2, then P(A ∪ B) is:",
+                   "options": [
+                     "0.8",
+                     "1.0",
+                     "0.6",
+                     "0.4"
+                   ],
+                   "correctAnswer": "0.8",
+                   "solution": "P(A ∪ B) = P(A) + P(B) - P(A ∩ B) = 0.6 + 0.4 - 0.2 = 0.8."
+                 },
+                 {
+                   "question": "A card is drawn from a standard deck of 52 cards. Probability of getting a King or a Heart is:",
+                   "options": [
+                     "4/13",
+                     "17/52",
+                     "16/52",
+                     "1/13"
+                   ],
+                   "correctAnswer": "16/52",
+                   "solution": "P(King) = 4/52, P(Heart) = 13/52, P(King of Hearts) = 1/52. P(K ∪ H) = 4/52 + 13/52 - 1/52 = 16/52 (4/13)."
+                 },
+                 {
+                   "question": "For mutually exclusive events A and B, P(A ∪ B) simplifies to:",
+                   "options": [
+                     "P(A) × P(B)",
+                     "P(A) + P(B)",
+                     "P(A) - P(B)",
+                     "1"
+                   ],
+                   "correctAnswer": "P(A) + P(B)",
+                   "solution": "Since A ∩ B = ∅ for mutually exclusive events, P(A ∩ B) = 0, leaving P(A) + P(B)."
+                 }
+               ]
+             },
+             {
+               "topicId": "math_prob_006",
+               "topicName": "Conditional Probability",
+               "topicOrder": 6,
+               "learningObjective": "Calculate conditional probability P(A|B) using the formula P(A ∩ B) / P(B).",
+               "keywords": [
+                 "conditional probability",
+                 "given condition",
+                 "sample space reduction",
+                 "dependent events"
+               ],
+               "prerequisites": [
+                 "math_prob_005"
+               ],
+               "video": {
+                 "platform": "YouTube",
+                 "title": "Conditional Probability Concept & Examples",
+                 "channel": "Unacademy JEE",
+                 "url": "https://www.youtube.com/watch?v=by3_weGwnMg"
+               },
+               "mcqs": [
+                 {
+                   "question": "If P(A) = 0.4, P(B) = 0.8, and P(B|A) = 0.6, then P(A ∩ B) is:",
+                   "options": [
+                     "0.24",
+                     "0.32",
+                     "0.48",
+                     "0.50"
+                   ],
+                   "correctAnswer": "0.24",
+                   "solution": "Using formula P(B|A) = P(A ∩ B) / P(A) ⇒ P(A ∩ B) = P(B|A) × P(A) = 0.6 × 0.4 = 0.24."
+                 },
+                 {
+                   "question": "A family has two children. Given that at least one child is a girl, what is probability that both are girls?",
+                   "options": [
+                     "1/2",
+                     "1/3",
+                     "1/4",
+                     "2/3"
+                   ],
+                   "correctAnswer": "1/3",
+                   "solution": "Sample space S = {BB, BG, GB, GG}. Given at least one girl = {BG, GB, GG} (3 outcomes). Both girls = {GG} (1 outcome). P = 1/3."
+                 },
+                 {
+                   "question": "If P(A|B) = P(A), then events A and B are:",
+                   "options": [
+                     "Mutually exclusive",
+                     "Independent",
+                     "Exhaustive",
+                     "Impossible"
+                   ],
+                   "correctAnswer": "Independent",
+                   "solution": "Conditioning on B does not alter probability of A, which is the exact definition of independent events."
+                 }
+               ]
+             },
+             {
+               "topicId": "math_prob_007",
+               "topicName": "Multiplication Theorem and Independent Events",
+               "topicOrder": 7,
+               "learningObjective": "Apply multiplication rule for probabilities and determine statistical independence of events.",
+               "keywords": [
+                 "multiplication theorem",
+                 "independent events",
+                 "joint probability",
+                 "simultaneous events"
+               ],
+               "prerequisites": [
+                 "math_prob_006"
+               ],
+               "video": {
+                 "platform": "YouTube",
+                 "title": "Multiplication Theorem & Independent Events",
+                 "channel": "MathonGo",
+                 "url": "https://www.youtube.com/watch?v=Nh7pzwVC5ig"
+               },
+               "mcqs": [
+                 {
+                   "question": "If A and B are independent events with P(A) = 0.3 and P(B) = 0.5, then P(A ∩ B) equals:",
+                   "options": [
+                     "0.8",
+                     "0.15",
+                     "0.2",
+                     "0.05"
+                   ],
+                   "correctAnswer": "0.15",
+                   "solution": "For independent events, P(A ∩ B) = P(A) × P(B) = 0.3 × 0.5 = 0.15."
+                 },
+                 {
+                   "question": "Two fair dice are thrown. The probability of getting an even number on first die and an odd number on second die is:",
+                   "options": [
+                     "1/2",
+                     "1/4",
+                     "1/3",
+                     "1/6"
+                   ],
+                   "correctAnswer": "1/4",
+                   "solution": "Events are independent. P(Even on 1st) = 1/2, P(Odd on 2nd) = 1/2. Combined P = (1/2) × (1/2) = 1/4."
+                 },
+                 {
+                   "question": "If A and B are independent events, then their complements A' and B' are:",
+                   "options": [
+                     "Mutually exclusive",
+                     "Independent",
+                     "Dependent",
+                     "Exhaustive"
+                   ],
+                   "correctAnswer": "Independent",
+                   "solution": "It is a standard theorem that if A and B are independent, A' and B' are also independent."
+                 }
+               ]
+             },
+             {
+               "topicId": "math_prob_008",
+               "topicName": "Law of Total Probability",
+               "topicOrder": 8,
+               "learningObjective": "Understand partition of sample space and use Law of Total Probability to find total event probability.",
+               "keywords": [
+                 "law of total probability",
+                 "partition of sample space",
+                 "marginal probability",
+                 "tree diagram"
+               ],
+               "prerequisites": [
+                 "math_prob_006",
+                 "math_prob_007"
+               ],
+               "video": {
+                 "platform": "YouTube",
+                 "title": "Law of Total Probability Explained",
+                 "channel": "Physics Wallah",
+                 "url": "https://www.youtube.com/watch?v=tHDiFMU6oY8"
+               },
+               "mcqs": [
+                 {
+                   "question": "Bag I contains 3 red and 2 black balls. Bag II contains 2 red and 4 black balls. A bag is chosen at random and a ball is drawn. What is probability that the drawn ball is red?",
+                   "options": [
+                     "7/12",
+                     "19/30",
+                     "23/60",
+                     "1/2"
+                   ],
+                   "correctAnswer": "23/60",
+                   "solution": "P(Red) = P(Bag I)P(Red|Bag I) + P(Bag II)P(Red|Bag II) = (1/2)(3/5) + (1/2)(2/6) = 3/10 + 1/6 = 23/60."
+                 },
+                 {
+                   "question": "For events E1, E2 forming a partition of S, total probability of event A is expressed as:",
+                   "options": [
+                     "P(A) = P(E1)P(A|E1) + P(E2)P(A|E2)",
+                     "P(A) = P(E1) + P(E2)",
+                     "P(A) = P(A|E1) × P(A|E2)",
+                     "P(A) = P(E1 ∩ E2)"
+                   ],
+                   "correctAnswer": "P(A) = P(E1)P(A|E1) + P(E2)P(A|E2)",
+                   "solution": "Law of Total Probability expands event A across partition events E1 and E2."
+                 },
+                 {
+                   "question": "In a factory, Machines M1 and M2 produce 60% and 40% of total items with defect rates 2% and 3% respectively. Overall probability of selecting a defective item is:",
+                   "options": [
+                     "0.024",
+                     "0.028",
+                     "0.050",
+                     "0.012"
+                   ],
+                   "correctAnswer": "0.024",
+                   "solution": "P(D) = (0.60 × 0.02) + (0.40 × 0.03) = 0.012 + 0.012 = 0.024."
+                 }
+               ]
+             },
+             {
+               "topicId": "math_prob_009",
+               "topicName": "Bayes' Theorem",
+               "topicOrder": 9,
+               "learningObjective": "Apply Bayes' Theorem to find posterior probabilities given partial information or outcome.",
+               "keywords": [
+                 "bayes theorem",
+                 "posterior probability",
+                 "prior probability",
+                 "inverse probability"
+               ],
+               "prerequisites": [
+                 "math_prob_008"
+               ],
+               "video": {
+                 "platform": "YouTube",
+                 "title": "Bayes' Theorem Concept & Solved Problems",
+                 "channel": "Unacademy JEE",
+                 "url": "https://www.youtube.com/watch?v=1LzdESG6-2E"
+               },
+               "mcqs": [
+                 {
+                   "question": "Bayes' theorem is fundamentally used to compute:",
+                   "options": [
+                     "Prior probability",
+                     "Posterior probability P(Ei|A)",
+                     "Joint probability P(A ∪ B)",
+                     "Simple probability"
+                   ],
+                   "correctAnswer": "Posterior probability P(Ei|A)",
+                   "solution": "Bayes' Theorem computes updated/posterior conditional probability of a cause given an observed outcome."
+                 },
+                 {
+                   "question": "A bolt is manufactured by machine A or B with probabilities 0.6 and 0.4. Defect rates are 1% for A and 2% for B. If a randomly picked bolt is defective, probability it came from machine A is:",
+                   "options": [
+                     "3/7",
+                     "4/7",
+                     "1/2",
+                     "3/5"
+                   ],
+                   "correctAnswer": "3/7",
+                   "solution": "P(A|D) = [0.6 × 0.01] / [(0.6 × 0.01) + (0.4 × 0.02)] = 0.006 / (0.006 + 0.008) = 6/14 = 3/7."
+                 },
+                 {
+                   "question": "In Bayes' formula P(E1|A) = [P(E1)P(A|E1)] / P(A), the denominator P(A) is calculated using:",
+                   "options": [
+                     "Binomial Theorem",
+                     "Law of Total Probability",
+                     "De Morgan's Law",
+                     "Permutation Formula"
+                   ],
+                   "correctAnswer": "Law of Total Probability",
+                   "solution": "The denominator total probability P(A) is evaluated using the Law of Total Probability across partition events."
+                 }
+               ]
+             },
+             {
+               "topicId": "math_prob_010",
+               "topicName": "Random Variable & Probability Distribution",
+               "topicOrder": 10,
+               "learningObjective": "Define discrete random variables, construct probability distribution tables, and calculate expectation/mean.",
+               "keywords": [
+                 "random variable",
+                 "probability distribution",
+                 "expectation",
+                 "mean",
+                 "discrete variable"
+               ],
+               "prerequisites": [
+                 "math_prob_004"
+               ],
+               "video": {
+                 "platform": "YouTube",
+                 "title": "Random Variables & Probability Distribution",
+                 "channel": "MathonGo",
+                 "url": "https://www.youtube.com/watch?v=lHCpYeFvTs0"
+               },
+               "mcqs": [
+                 {
+                   "question": "For a valid probability distribution of a random variable X, the sum of all probabilities ∑P(Xi) must equal:",
+                   "options": [
+                     "0",
+                     "0.5",
+                     "1",
+                     "Mean value"
+                   ],
+                   "correctAnswer": "1",
+                   "solution": "The sum of probabilities across all possible values of random variable X equals 1."
+                 },
+                 {
+                   "question": "Let X be the number of heads in two fair coin tosses. What is the expected value (mean) E(X)?",
+                   "options": [
+                     "0.5",
+                     "1.0",
+                     "1.5",
+                     "2.0"
+                   ],
+                   "correctAnswer": "1.0",
+                   "solution": "X takes values {0, 1, 2} with probabilities {1/4, 2/4, 1/4}. E(X) = 0(1/4) + 1(2/4) + 2(1/4) = 0 + 2/4 + 2/4 = 1."
+                 },
+                 {
+                   "question": "A random variable X has probability distribution P(X=0)=k, P(X=1)=2k, P(X=2)=3k. The value of k is:",
+                   "options": [
+                     "1/3",
+                     "1/5",
+                     "1/6",
+                     "1/2"
+                   ],
+                   "correctAnswer": "1/6",
+                   "solution": "Sum of probabilities = k + 2k + 3k = 6k = 1 ⇒ k = 1/6."
+                 }
+               ]
+             }
+           ]
+         }
+       ]
+     }
+   ]
+ }

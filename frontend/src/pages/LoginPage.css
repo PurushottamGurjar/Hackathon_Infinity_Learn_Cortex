@@ -1,0 +1,491 @@
+/* OneApp-style phone login — scoped to login page */
+
+.il-phone-login {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.il-phone-header {
+  text-align: center;
+  margin-bottom: 0.25rem;
+}
+
+.il-phone-header .il-login-welcome {
+  margin-bottom: 0.35rem;
+}
+
+.il-phone-header .il-login-sub {
+  margin-bottom: 1.25rem;
+  padding: 0 0.5rem;
+  color: #374151;
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+/* Outlined field: floating label sits on the top border */
+.il-phone-field {
+  position: relative;
+  width: 100%;
+  margin-top: 0.5rem;
+  box-sizing: border-box;
+}
+
+.il-phone-label {
+  position: absolute;
+  top: -0.55rem;
+  left: 0.75rem;
+  z-index: 2;
+  padding: 0 0.35rem;
+  background: #f3f5f8;
+  color: #6b7280;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1.25;
+  pointer-events: none;
+}
+
+.il-phone-field.is-focused .il-phone-label {
+  color: #0b78f0;
+}
+
+.il-phone-field.is-error .il-phone-label {
+  color: #dc2626;
+}
+
+.il-phone-input-box {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  align-items: center !important;
+  width: 100%;
+  height: 3rem;
+  min-height: 3rem;
+  box-sizing: border-box;
+  border: 2px solid #c5cdd8;
+  border-radius: 12px;
+  background: #fff;
+  overflow: visible;
+}
+
+.il-phone-field.is-focused .il-phone-input-box {
+  border-color: #0b78f0;
+}
+
+.il-phone-field.is-error .il-phone-input-box {
+  border-color: #dc2626;
+}
+
+.il-phone-dropdown-wrap {
+  position: relative;
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  height: 100%;
+  padding-left: 0.65rem;
+}
+
+.il-phone-country-trigger {
+  display: inline-flex !important;
+  flex-direction: row !important;
+  align-items: center;
+  gap: 6px;
+  height: 100%;
+  margin: 0;
+  padding: 0 0.35rem 0 0;
+  border: none !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  color: #4b5563;
+  font: inherit;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.il-phone-flag-img {
+  width: 1.5rem;
+  height: 1.125rem;
+  border-radius: 0.2rem;
+  object-fit: cover;
+  display: block;
+  flex-shrink: 0;
+}
+
+.il-phone-country-code {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #4b5563;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.il-phone-chevron {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 10px;
+  height: 10px;
+  color: #0b78f0;
+  transition: transform 0.2s ease;
+}
+
+.il-phone-chevron svg {
+  display: block;
+  width: 10px;
+  height: 10px;
+}
+
+.il-phone-chevron.is-open {
+  transform: rotate(180deg);
+}
+
+.il-phone-divider {
+  flex: 0 0 auto;
+  width: 1px;
+  height: 1.35rem;
+  margin: 0 0.35rem 0 0.15rem;
+  background: #d1d5db;
+}
+
+.il-phone-input {
+  flex: 1 1 auto !important;
+  width: auto !important;
+  min-width: 0 !important;
+  height: 100% !important;
+  margin: 0 !important;
+  padding: 0 0.85rem 0 0.25rem !important;
+  border: none !important;
+  border-radius: 0 !important;
+  outline: none !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  color: #111827;
+  font: inherit;
+  font-size: 1rem;
+  line-height: 1.25;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.il-phone-dropdown {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  z-index: 30;
+  width: 7.5rem;
+  max-height: 220px;
+  overflow-y: auto;
+  border: 1px solid #e5eaf2;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 10px 28px rgba(15, 40, 100, 0.12);
+}
+
+.il-phone-dropdown-item {
+  display: flex !important;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  margin: 0;
+  padding: 0.55rem 0.65rem;
+  border: none !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  color: #1f2937;
+  font: inherit;
+  font-size: 0.92rem;
+  cursor: pointer;
+  text-align: left;
+  appearance: none;
+}
+
+.il-phone-dropdown-item:hover,
+.il-phone-dropdown-item.is-selected {
+  background: #eef5ff !important;
+}
+
+.il-phone-field-error {
+  margin: 0.4rem 0 0;
+  width: 100%;
+  text-align: center;
+  color: #dc2626;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+/* Consent rows */
+.il-phone-consent {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  width: 100%;
+  margin-top: 1rem;
+  padding: 0.25rem 0.15rem;
+  text-align: left;
+  box-sizing: border-box;
+}
+
+.il-phone-consent-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  cursor: pointer;
+  margin: 0;
+  font: inherit;
+  color: #1f2937;
+  font-size: 0.875rem;
+  line-height: 1.35;
+  user-select: none;
+}
+
+.il-phone-consent-row input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+  white-space: nowrap;
+}
+
+.il-phone-check {
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  width: 1.125rem;
+  height: 1.125rem;
+  margin-top: 0.1rem;
+  border: 2px solid #0b78f0;
+  border-radius: 4px;
+  background: #fff;
+  box-sizing: border-box;
+}
+
+.il-phone-check.is-on::after {
+  content: '';
+  width: 0.35rem;
+  height: 0.6rem;
+  margin-top: -0.1rem;
+  border: solid #0b78f0;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+.il-phone-consent-text a {
+  color: #0b78f0;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.il-phone-consent-text a:hover {
+  text-decoration: underline;
+}
+
+.il-phone-wa {
+  display: inline-block;
+  width: 1rem;
+  height: 1rem;
+  margin-left: 0.3rem;
+  vertical-align: -0.15rem;
+}
+
+/* Get OTP — pill, gray when disabled */
+.il-phone-otp-btn {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 3.5rem;
+  margin-top: 1.5rem;
+  padding: 0 1.25rem;
+  border: none !important;
+  border-radius: 999px !important;
+  background: #0b78f0;
+  color: #fff;
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.16);
+  appearance: none;
+}
+
+.il-phone-otp-btn:hover:not(:disabled) {
+  filter: brightness(1.05);
+}
+
+.il-phone-otp-btn:disabled,
+.il-phone-otp-btn.is-disabled {
+  background: #e5e7eb !important;
+  color: #9ca3af !important;
+  box-shadow: none !important;
+  cursor: not-allowed !important;
+  opacity: 1 !important;
+  filter: none !important;
+}
+
+.il-phone-links {
+  margin-top: 1.15rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.il-phone-link {
+  display: inline !important;
+  margin: 0;
+  padding: 0 !important;
+  border: none !important;
+  border-radius: 0 !important;
+  background: none !important;
+  box-shadow: none !important;
+  color: #0b78f0 !important;
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.il-phone-link:hover {
+  text-decoration: underline;
+}
+
+/* OTP verification screen (OneApp-style) */
+.il-otp-screen .il-login-sub {
+  margin-bottom: 1.5rem;
+  color: #6b7280;
+  font-weight: 400;
+}
+
+.il-otp-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.il-otp-boxes {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  width: 100%;
+  margin-bottom: 1.1rem;
+}
+
+.il-otp-box {
+  width: 3.25rem;
+  height: 3.25rem;
+  box-sizing: border-box;
+  border: 1.5px solid #d1d5db;
+  border-radius: 12px;
+  background: #fff;
+  color: #111827;
+  font: inherit;
+  font-size: 1.35rem;
+  font-weight: 600;
+  text-align: center;
+  outline: none;
+  appearance: none;
+  -webkit-appearance: none;
+  caret-color: #0b78f0;
+}
+
+.il-otp-box.is-active,
+.il-otp-box:focus {
+  border-color: #0b78f0;
+  box-shadow: 0 0 0 3px rgba(11, 120, 240, 0.12);
+}
+
+.il-otp-timer {
+  margin: 0 0 1.1rem;
+  color: #6b7280;
+  font-size: 0.875rem;
+  font-weight: 400;
+  text-align: center;
+  line-height: 1.45;
+}
+
+.il-otp-timer-count {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.il-otp-resend {
+  margin: 0;
+  padding: 0;
+  border: none;
+  background: none;
+  color: #0b78f0;
+  font: inherit;
+  font-size: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.il-otp-channels {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  width: 100%;
+  margin-bottom: 0.5rem;
+}
+
+.il-otp-channel {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  min-width: 7.5rem;
+  height: 2.5rem;
+  padding: 0 1rem;
+  border: 1px solid #d1d5db !important;
+  border-radius: 999px !important;
+  background: #f3f4f6 !important;
+  color: #374151 !important;
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: none !important;
+  appearance: none;
+}
+
+.il-otp-channel .il-phone-wa {
+  margin-left: 0;
+  width: 1.1rem;
+  height: 1.1rem;
+}
+
+.il-otp-channel:disabled {
+  opacity: 0.75;
+  cursor: default;
+}
+
+.il-otp-channel.is-selected {
+  border-color: #93c5fd !important;
+  background: #eff6ff !important;
+  color: #1e3a8a !important;
+}
+
+.il-otp-form .il-phone-otp-btn {
+  margin-top: 1.35rem;
+}
+
+.il-otp-form .il-phone-field-error {
+  margin-top: 0.75rem;
+}

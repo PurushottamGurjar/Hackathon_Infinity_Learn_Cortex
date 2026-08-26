@@ -1,0 +1,1163 @@
+{
+   "subjects": [
+     {
+       "subjectId": "chemistry",
+       "subjectName": "Chemistry",
+       "chapters": [
+         {
+           "chapterId": "periodic_classification",
+           "chapterName": "Periodic Classification of Elements",
+           "chapterOrder": 1,
+           "topics": [
+             {
+               "topicId": "chem_pt_001",
+               "topicName": "Historical Development of Periodic Table",
+               "topicOrder": 1,
+               "learningObjective": "Trace the historical attempts at element classification including Dobereiner's Triads, Newlands' Octaves, and Mendeleev's Periodic Table.",
+               "keywords": [
+                 "dobereiner triads",
+                 "newlands octaves",
+                 "mendeleev",
+                 "periodic law",
+                 "atomic mass"
+               ],
+               "prerequisites": [],
+               "video": {
+                 "platform": "YouTube",
+                 "title": "History of Periodic Table",
+                 "channel": "Vedantu Chemistry",
+                 "url": "https://www.youtube.com/watch?v=ogpWoB4m-Ns"
+               },
+               "mcqs": [
+                 {
+                   "question": "Mendeleev's Periodic Law states that the physical and chemical properties of elements are a periodic function of their:",
+                   "options": [
+                     "Atomic number",
+                     "Atomic mass",
+                     "Atomic radius",
+                     "Valency"
+                   ],
+                   "correctAnswer": "Atomic mass",
+                   "solution": "Mendeleev arranged elements in order of increasing atomic mass."
+                 },
+                 {
+                   "question": "Which scientist proposed the Law of Octaves?",
+                   "options": [
+                     "Johann Dobereiner",
+                     "John Newlands",
+                     "Dmitri Mendeleev",
+                     "Henry Moseley"
+                   ],
+                   "correctAnswer": "John Newlands",
+                   "solution": "Newlands arranged elements by atomic weight and noticed properties repeated every eighth element."
+                 },
+                 {
+                   "question": "Eka-aluminum predicted by Mendeleev was later discovered as:",
+                   "options": [
+                     "Scandium",
+                     "Gallium",
+                     "Germanium",
+                     "Technetium"
+                   ],
+                   "correctAnswer": "Gallium",
+                   "solution": "Eka-aluminum was the name given to Gallium before its discovery."
+                 }
+               ]
+             },
+             {
+               "topicId": "chem_pt_002",
+               "topicName": "Modern Periodic Law and Long Form Periodic Table",
+               "topicOrder": 2,
+               "learningObjective": "Understand Henry Moseley's Modern Periodic Law and the division of the periodic table into periods and groups.",
+               "keywords": [
+                 "moseley",
+                 "atomic number",
+                 "modern periodic table",
+                 "periods",
+                 "groups"
+               ],
+               "prerequisites": [
+                 "chem_pt_001"
+               ],
+               "video": {
+                 "platform": "YouTube",
+                 "title": "Modern Periodic Table Explained",
+                 "channel": "Unacademy JEE",
+                 "url": "https://www.youtube.com/watch?v=wXRHz5ZEIK0"
+               },
+               "mcqs": [
+                 {
+                   "question": "The Modern Periodic Law is based on which fundamental property of an atom?",
+                   "options": [
+                     "Atomic weight",
+                     "Atomic number",
+                     "Mass number",
+                     "Neutron count"
+                   ],
+                   "correctAnswer": "Atomic number",
+                   "solution": "Henry Moseley established that atomic number is the fundamental property governing elemental behavior."
+                 },
+                 {
+                   "question": "How many periods and groups are present in the long form of the Periodic Table?",
+                   "options": [
+                     "7 periods and 18 groups",
+                     "8 periods and 7 groups",
+                     "6 periods and 16 groups",
+                     "7 periods and 8 groups"
+                   ],
+                   "correctAnswer": "7 periods and 18 groups",
+                   "solution": "The modern periodic table consists of 7 horizontal rows (periods) and 18 vertical columns (groups)."
+                 },
+                 {
+                   "question": "Elements belonging to the same group have identical:",
+                   "options": [
+                     "Number of total electrons",
+                     "Number of valence electrons",
+                     "Atomic radii",
+                     "Mass numbers"
+                   ],
+                   "correctAnswer": "Number of valence electrons",
+                   "solution": "Elements in the same group possess the same outer shell electronic configuration."
+                 }
+               ]
+             },
+             {
+               "topicId": "chem_pt_003",
+               "topicName": "s, p, d, and f Block Classification",
+               "topicOrder": 3,
+               "learningObjective": "Classify elements into s, p, d, and f blocks based on subshell electron filling.",
+               "keywords": [
+                 "s block",
+                 "p block",
+                 "d block",
+                 "f block",
+                 "transition elements",
+                 "inner transition"
+               ],
+               "prerequisites": [
+                 "chem_pt_002"
+               ],
+               "video": {
+                 "platform": "YouTube",
+                 "title": "s, p, d, f Blocks Classification",
+                 "channel": "Physics Wallah",
+                 "url": "https://www.youtube.com/watch?v=N0eGOxzlFEw"
+               },
+               "mcqs": [
+                 {
+                   "question": "Which block elements are collectively known as Transition Elements?",
+                   "options": [
+                     "s-block",
+                     "p-block",
+                     "d-block",
+                     "f-block"
+                   ],
+                   "correctAnswer": "d-block",
+                   "solution": "d-block elements bridge s and p blocks and are termed transition elements."
+                 },
+                 {
+                   "question": "The general electronic configuration of p-block elements is:",
+                   "options": [
+                     "ns¹⁻²",
+                     "ns² np¹⁻⁶",
+                     "(n-1)d¹⁻¹⁰ ns¹⁻²",
+                     "(n-2)f¹⁻¹⁴ ns²"
+                   ],
+                   "correctAnswer": "ns² np¹⁻⁶",
+                   "solution": "p-block elements fill the outermost p subshell from 1 to 6 electrons."
+                 },
+                 {
+                   "question": "Lanthanides and Actinides belong to which block?",
+                   "options": [
+                     "s-block",
+                     "p-block",
+                     "d-block",
+                     "f-block"
+                   ],
+                   "correctAnswer": "f-block",
+                   "solution": "f-block elements consist of Lanthanide and Actinide series."
+                 }
+               ]
+             },
+             {
+               "topicId": "chem_pt_004",
+               "topicName": "Periodic Trends: Atomic and Ionic Radii",
+               "topicOrder": 4,
+               "learningObjective": "Analyze variations in atomic and ionic radii across periods and down groups.",
+               "keywords": [
+                 "atomic radius",
+                 "ionic radius",
+                 "effective nuclear charge",
+                 "lanthanide contraction",
+                 "iso-electronic"
+               ],
+               "prerequisites": [
+                 "chem_pt_002"
+               ],
+               "video": {
+                 "platform": "YouTube",
+                 "title": "Atomic and Ionic Radii Periodic Trends",
+                 "channel": "MathonGo Chemistry",
+                 "url": "https://www.youtube.com/watch?v=1qIcq_xHPKQ"
+               },
+               "mcqs": [
+                 {
+                   "question": "Moving from left to right across a period, atomic radius generally:",
+                   "options": [
+                     "Increases",
+                     "Decreases",
+                     "Remains constant",
+                     "First increases then decreases"
+                   ],
+                   "correctAnswer": "Decreases",
+                   "solution": "Effective nuclear charge increases across a period, pulling electrons closer."
+                 },
+                 {
+                   "question": "Among isoelectronic species N³⁻, O²⁻, F⁻, Na⁺, which has the smallest radius?",
+                   "options": [
+                     "N³⁻",
+                     "O²⁻",
+                     "F⁻",
+                     "Na⁺"
+                   ],
+                   "correctAnswer": "Na⁺",
+                   "solution": "Higher positive nuclear charge pulls electrons tighter, making Na⁺ the smallest."
+                 },
+                 {
+                   "question": "Cations are always ________ than their parent neutral atoms.",
+                   "options": [
+                     "Larger",
+                     "Smaller",
+                     "Equal in size",
+                     "Double in size"
+                   ],
+                   "correctAnswer": "Smaller",
+                   "solution": "Loss of electrons reduces repulsion and increases effective nuclear charge per electron."
+                 }
+               ]
+             },
+             {
+               "topicId": "chem_pt_005",
+               "topicName": "Ionization Enthalpy",
+               "topicOrder": 5,
+               "learningObjective": "Define ionization enthalpy and understand factors influencing its periodic variation.",
+               "keywords": [
+                 "ionization enthalpy",
+                 "ionization energy",
+                 "shielding effect",
+                 "penetration effect",
+                 "stable configuration"
+               ],
+               "prerequisites": [
+                 "chem_pt_004"
+               ],
+               "video": {
+                 "platform": "YouTube",
+                 "title": "Ionization Enthalpy Trends and Exceptions",
+                 "channel": "Vedantu Chemistry",
+                 "url": "https://www.youtube.com/watch?v=9fNGCZhgaxs"
+               },
+               "mcqs": [
+                 {
+                   "question": "Ionization enthalpy generally increases across a period, but Nitrogen has a higher IE than Oxygen due to:",
+                   "options": [
+                     "Smaller atomic size",
+                     "Half-filled p subshell stability",
+                     "Greater shielding effect",
+                     "Higher electronegativity"
+                   ],
+                   "correctAnswer": "Half-filled p subshell stability",
+                   "solution": "Nitrogen has stable 2p³ configuration which requires extra energy to remove an electron."
+                 },
+                 {
+                   "question": "Which group of elements possesses the highest ionization enthalpy in their respective periods?",
+                   "options": [
+                     "Alkali metals",
+                     "Halogens",
+                     "Noble gases",
+                     "Alkaline earth metals"
+                   ],
+                   "correctAnswer": "Noble gases",
+                   "solution": "Noble gases have fully filled valence octets making them extremely stable."
+                 },
+                 {
+                   "question": "Unit commonly used to express Ionization Enthalpy is:",
+                   "options": [
+                     "kJ/mol",
+                     "J/s",
+                     "Atmosphere",
+                     "Gram/mol"
+                   ],
+                   "correctAnswer": "kJ/mol",
+                   "solution": "Ionization energy per mole of isolated gaseous atoms is measured in kJ/mol."
+                 }
+               ]
+             },
+             {
+               "topicId": "chem_pt_006",
+               "topicName": "Electron Gain Enthalpy",
+               "topicOrder": 6,
+               "learningObjective": "Explain electron gain enthalpy trends and anomalies across periods and groups.",
+               "keywords": [
+                 "electron gain enthalpy",
+                 "electron affinity",
+                 "halogens",
+                 "exothermic",
+                 "endothermic"
+               ],
+               "prerequisites": [
+                 "chem_pt_005"
+               ],
+               "video": {
+                 "platform": "YouTube",
+                 "title": "Electron Gain Enthalpy Trends",
+                 "channel": "Unacademy JEE",
+                 "url": "https://www.youtube.com/watch?v=4payRYZfWME"
+               },
+               "mcqs": [
+                 {
+                   "question": "Which element has the most negative electron gain enthalpy in the periodic table?",
+                   "options": [
+                     "Fluorine",
+                     "Chlorine",
+                     "Bromine",
+                     "Oxygen"
+                   ],
+                   "correctAnswer": "Chlorine",
+                   "solution": "Chlorine has higher negative EA than Fluorine due to less inter-electronic repulsion in its 3p shell."
+                 },
+                 {
+                   "question": "Electron gain enthalpy of noble gases is:",
+                   "options": [
+                     "Highly negative",
+                     "Large positive",
+                     "Zero",
+                     "Slightly negative"
+                   ],
+                   "correctAnswer": "Large positive",
+                   "solution": "Adding an electron requires energy due to highly stable octet configuration."
+                 },
+                 {
+                   "question": "In general, electron gain enthalpy becomes more negative moving:",
+                   "options": [
+                     "Down a group",
+                     "Left to right across a period",
+                     "Right to left across a period",
+                     "Diagonal downward"
+                   ],
+                   "correctAnswer": "Left to right across a period",
+                   "solution": "Atomic size decreases and effective nuclear charge increases towards halogens."
+                 }
+               ]
+             },
+             {
+               "topicId": "chem_pt_007",
+               "topicName": "Electronegativity",
+               "topicOrder": 7,
+               "learningObjective": "Understand Pauling scale of electronegativity and distinguish it from electron gain enthalpy.",
+               "keywords": [
+                 "electronegativity",
+                 "pauling scale",
+                 "mulliken scale",
+                 "shared pair",
+                 "bond polarity"
+               ],
+               "prerequisites": [
+                 "chem_pt_006"
+               ],
+               "video": {
+                 "platform": "YouTube",
+                 "title": "Electronegativity and Pauling Scale",
+                 "channel": "Physics Wallah",
+                 "url": "https://www.youtube.com/watch?v=mEszSvBMd7Q"
+               },
+               "mcqs": [
+                 {
+                   "question": "Which is the most electronegative element on the Pauling Scale?",
+                   "options": [
+                     "Oxygen",
+                     "Chlorine",
+                     "Fluorine",
+                     "Cesium"
+                   ],
+                   "correctAnswer": "Fluorine",
+                   "solution": "Fluorine is assigned the maximum value of 4.0 on Pauling's scale."
+                 },
+                 {
+                   "question": "Electronegativity measures an atom's ability to:",
+                   "options": [
+                     "Lose an electron in gas phase",
+                     "Attract shared electron pair in a chemical bond",
+                     "Gain an electron in gas phase",
+                     "Conduct electricity in liquid phase"
+                   ],
+                   "correctAnswer": "Attract shared electron pair in a chemical bond",
+                   "solution": "Electronegativity is a relative bonded-state property."
+                 },
+                 {
+                   "question": "Moving down a group in the s and p blocks, electronegativity generally:",
+                   "options": [
+                     "Increases",
+                     "Decreases",
+                     "Remains constant",
+                     "Fluctuates randomly"
+                   ],
+                   "correctAnswer": "Decreases",
+                   "solution": "Increase in atomic radius down a group reduces nuclear attraction for shared pair."
+                 }
+               ]
+             },
+             {
+               "topicId": "chem_pt_008",
+               "topicName": "Valency and Oxidation States",
+               "topicOrder": 8,
+               "learningObjective": "Determine valency trends across periodic table and analyze variable oxidation states.",
+               "keywords": [
+                 "valency",
+                 "oxidation state",
+                 "valence electrons",
+                 "periodic trend"
+               ],
+               "prerequisites": [
+                 "chem_pt_003"
+               ],
+               "video": {
+                 "platform": "YouTube",
+                 "title": "Valency & Oxidation State Periodic Trends",
+                 "channel": "LearnoHub",
+                 "url": "https://www.youtube.com/watch?v=lVSF2lP4oBA"
+               },
+               "mcqs": [
+                 {
+                   "question": "Across a period from Group 1 to Group 14, valency with respect to hydrogen:",
+                   "options": [
+                     "Increases from 1 to 4",
+                     "Decreases from 4 to 1",
+                     "Remains 2 throughout",
+                     "Increases from 1 to 8"
+                   ],
+                   "correctAnswer": "Increases from 1 to 4",
+                   "solution": "Valency rises linearly with valence electron count up to Group 14."
+                 },
+                 {
+                   "question": "What is the oxidation state of Oxygen in OF₂?",
+                   "options": [
+                     "-2",
+                     "-1",
+                     "+2",
+                     "+1"
+                   ],
+                   "correctAnswer": "+2",
+                   "solution": "Fluorine is more electronegative than Oxygen, forcing Oxygen into a +2 oxidation state."
+                 },
+                 {
+                   "question": "Transition metals show variable oxidation states because of small energy gap between:",
+                   "options": [
+                     "(n-1)d and ns orbitals",
+                     "ns and np orbitals",
+                     "(n-2)f and ns orbitals",
+                     "np and nd orbitals"
+                   ],
+                   "correctAnswer": "(n-1)d and ns orbitals",
+                   "solution": "Electrons from both ns and (n-1)d orbitals can participate in bonding."
+                 }
+               ]
+             },
+             {
+               "topicId": "chem_pt_009",
+               "topicName": "Diagonal Relationship and Anomalous Behavior",
+               "topicOrder": 9,
+               "learningObjective": "Understand cause of diagonal relationships in 2nd and 3rd period elements.",
+               "keywords": [
+                 "diagonal relationship",
+                 "anomalous behavior",
+                 "lithium magnesium",
+                 "beryllium aluminum",
+                 "charge to radius ratio"
+               ],
+               "prerequisites": [
+                 "chem_pt_004",
+                 "chem_pt_007"
+               ],
+               "video": {
+                 "platform": "YouTube",
+                 "title": "Diagonal Relationship in Periodic Table",
+                 "channel": "Vedantu Chemistry",
+                 "url": "https://www.youtube.com/watch?v=DM5AhnGVyUg"
+               },
+               "mcqs": [
+                 {
+                   "question": "Lithium shows diagonal similarity in chemical properties with which element?",
+                   "options": [
+                     "Sodium",
+                     "Magnesium",
+                     "Aluminum",
+                     "Beryllium"
+                   ],
+                   "correctAnswer": "Magnesium",
+                   "solution": "Li (Group 1, Period 2) and Mg (Group 2, Period 3) share diagonal similarity."
+                 },
+                 {
+                   "question": "Diagonal relationship arises primarily due to similarity in:",
+                   "options": [
+                     "Mass numbers",
+                     "Ionic charge to radius ratio",
+                     "Number of neutrons",
+                     "Boiling points"
+                   ],
+                   "correctAnswer": "Ionic charge to radius ratio",
+                   "solution": "Similar polarising power (charge/size ratio) leads to similar chemical properties."
+                 },
+                 {
+                   "question": "Beryllium resembles which 3rd period element diagonally?",
+                   "options": [
+                     "Boron",
+                     "Silicon",
+                     "Aluminum",
+                     "Sodium"
+                   ],
+                   "correctAnswer": "Aluminum",
+                   "solution": "Be and Al exhibit similar amphoteric oxides and complex formation."
+                 }
+               ]
+             },
+             {
+               "topicId": "chem_pt_010",
+               "topicName": "Periodic Trends in Chemical Reactivity and Oxide Nature",
+               "topicOrder": 10,
+               "learningObjective": "Relate periodic trends to acidic, basic, and amphoteric nature of elemental oxides.",
+               "keywords": [
+                 "oxides",
+                 "acidic oxides",
+                 "basic oxides",
+                 "amphoteric oxides",
+                 "reactivity trend"
+               ],
+               "prerequisites": [
+                 "chem_pt_007",
+                 "chem_pt_008"
+               ],
+               "video": {
+                 "platform": "YouTube",
+                 "title": "Chemical Reactivity and Nature of Oxides",
+                 "channel": "Unacademy JEE",
+                 "url": "https://www.youtube.com/watch?v=EPbyr769YXk"
+               },
+               "mcqs": [
+                 {
+                   "question": "Which of the following oxides is amphoteric in nature?",
+                   "options": [
+                     "Na₂O",
+                     "Cl₂O₇",
+                     "Al₂O₃",
+                     "SO₃"
+                   ],
+                   "correctAnswer": "Al₂O₃",
+                   "solution": "Aluminum oxide reacts with both acids and bases, making it amphoteric."
+                 },
+                 {
+                   "question": "Across a period from left to right, the nature of oxides changes from:",
+                   "options": [
+                     "Acidic to Basic",
+                     "Basic to Acidic",
+                     "Neutral to Basic",
+                     "Amphoteric to Basic"
+                   ],
+                   "correctAnswer": "Basic to Acidic",
+                   "solution": "Metallic basic oxides transition to amphoteric and finally non-metallic acidic oxides."
+                 },
+                 {
+                   "question": "Which non-metallic oxide is neutral in nature?",
+                   "options": [
+                     "CO₂",
+                     "SO₂",
+                     "CO",
+                     "P₄O₁₀"
+                   ],
+                   "correctAnswer": "CO",
+                   "solution": "Carbon monoxide (CO), NO, and N₂O are neutral oxides."
+                 }
+               ]
+             }
+           ]
+         },
+         {
+           "chapterId": "acids_bases_and_salts",
+           "chapterName": "Acids, Bases and Salts",
+           "chapterOrder": 2,
+           "topics": [
+             {
+               "topicId": "chem_ab_001",
+               "topicName": "Arrhenius Concept of Acids and Bases",
+               "topicOrder": 1,
+               "learningObjective": "Define acids and bases using Arrhenius theory in aqueous solution.",
+               "keywords": [
+                 "arrhenius acid",
+                 "arrhenius base",
+                 "hydrogen ion",
+                 "hydroxide ion",
+                 "aqueous solution"
+               ],
+               "prerequisites": [],
+               "video": {
+                 "platform": "YouTube",
+                 "title": "Arrhenius Concept of Acids and Bases",
+                 "channel": "LearnoHub",
+                 "url": "https://www.youtube.com/watch?v=V5Mq_cL9Bck"
+               },
+               "mcqs": [
+                 {
+                   "question": "According to Arrhenius theory, an acid produces which ion in aqueous solution?",
+                   "options": [
+                     "OH⁻",
+                     "H⁺ (H₃O⁺)",
+                     "Na⁺",
+                     "Cl⁻"
+                   ],
+                   "correctAnswer": "H⁺ (H₃O⁺)",
+                   "solution": "Arrhenius acids dissociate in water to generate hydrogen/hydronium ions."
+                 },
+                 {
+                   "question": "Which compound is an Arrhenius base?",
+                   "options": [
+                     "HCl",
+                     "NaOH",
+                     "CH₄",
+                     "CO₂"
+                   ],
+                   "correctAnswer": "NaOH",
+                   "solution": "Sodium hydroxide dissociates in water to release OH⁻ ions."
+                 },
+                 {
+                   "question": "A key limitation of Arrhenius theory is that it applies only to:",
+                   "options": [
+                     "Gaseous reactions",
+                     "Aqueous solutions",
+                     "Solid state reactions",
+                     "Non-polar solvents"
+                   ],
+                   "correctAnswer": "Aqueous solutions",
+                   "solution": "Arrhenius concept requires water as solvent to define H⁺ and OH⁻ release."
+                 }
+               ]
+             },
+             {
+               "topicId": "chem_ab_002",
+               "topicName": "Bronsted-Lowry Theory & Conjugate Pairs",
+               "topicOrder": 2,
+               "learningObjective": "Understand proton donor-acceptor concept and identify conjugate acid-base pairs.",
+               "keywords": [
+                 "bronsted lowry",
+                 "proton donor",
+                 "proton acceptor",
+                 "conjugate acid",
+                 "conjugate base"
+               ],
+               "prerequisites": [
+                 "chem_ab_001"
+               ],
+               "video": {
+                 "platform": "YouTube",
+                 "title": "Bronsted Lowry Concept and Conjugate Pairs",
+                 "channel": "Vedantu Chemistry",
+                 "url": "https://www.youtube.com/watch?v=fUhPLe0NAvA"
+               },
+               "mcqs": [
+                 {
+                   "question": "In Bronsted-Lowry theory, a base is defined as a:",
+                   "options": [
+                     "Proton donor",
+                     "Proton acceptor",
+                     "Electron pair donor",
+                     "Electron pair acceptor"
+                   ],
+                   "correctAnswer": "Proton acceptor",
+                   "solution": "Bronsted bases accept a proton (H⁺) during reaction."
+                 },
+                 {
+                   "question": "What is the conjugate base of NH₄⁺?",
+                   "options": [
+                     "NH₃",
+                     "NH₂⁻",
+                     "N²⁻",
+                     "HNO₃"
+                   ],
+                   "correctAnswer": "NH₃",
+                   "solution": "Removing a proton H⁺ from NH₄⁺ yields its conjugate base NH₃."
+                 },
+                 {
+                   "question": "What is the conjugate acid of H₂O?",
+                   "options": [
+                     "OH⁻",
+                     "H₃O⁺",
+                     "H₂",
+                     "O²⁻"
+                   ],
+                   "correctAnswer": "H₃O⁺",
+                   "solution": "Adding a proton H⁺ to water forms hydronium ion H₃O⁺."
+                 }
+               ]
+             },
+             {
+               "topicId": "chem_ab_003",
+               "topicName": "Lewis Concept of Acids and Bases",
+               "topicOrder": 3,
+               "learningObjective": "Define Lewis acids and bases based on electron pair transfer.",
+               "keywords": [
+                 "lewis acid",
+                 "lewis base",
+                 "electron pair",
+                 "electrophile",
+                 "nucleophile",
+                 "bf3"
+               ],
+               "prerequisites": [
+                 "chem_ab_002"
+               ],
+               "video": {
+                 "platform": "YouTube",
+                 "title": "Lewis Concept of Acids and Bases",
+                 "channel": "Unacademy JEE",
+                 "url": "https://www.youtube.com/watch?v=Og8mRiIATJw"
+               },
+               "mcqs": [
+                 {
+                   "question": "A Lewis acid is defined as an:",
+                   "options": [
+                     "Electron pair donor",
+                     "Electron pair acceptor",
+                     "Proton donor",
+                     "Proton acceptor"
+                   ],
+                   "correctAnswer": "Electron pair acceptor",
+                   "solution": "Lewis acids accept electron pairs into vacant orbitals."
+                 },
+                 {
+                   "question": "Which of the following acts as a Lewis acid due to incomplete octet?",
+                   "options": [
+                     "NH₃",
+                     "H₂O",
+                     "BF₃",
+                     "OH⁻"
+                   ],
+                   "correctAnswer": "BF₃",
+                   "solution": "Boron in BF₃ has only 6 valence electrons and readily accepts an electron pair."
+                 },
+                 {
+                   "question": "Ammonia (NH₃) acts as a Lewis base because it possesses:",
+                   "options": [
+                     "Unpaired lone pair of electrons",
+                     "Positive charge",
+                     "Vacant d-orbitals",
+                     "Proton to donate"
+                   ],
+                   "correctAnswer": "Unpaired lone pair of electrons",
+                   "solution": "The lone pair on nitrogen can be donated to electron-deficient species."
+                 }
+               ]
+             },
+             {
+               "topicId": "chem_ab_004",
+               "topicName": "pH Scale and pOH Calculations",
+               "topicOrder": 4,
+               "learningObjective": "Calculate pH, pOH, and ion concentrations for acidic and basic solutions.",
+               "keywords": [
+                 "pH scale",
+                 "pOH",
+                 "hydronium concentration",
+                 "logarithmic scale",
+                 "acidic basic neutral"
+               ],
+               "prerequisites": [
+                 "chem_ab_001"
+               ],
+               "video": {
+                 "platform": "YouTube",
+                 "title": "pH and pOH Numerical Calculations",
+                 "channel": "Physics Wallah",
+                 "url": "https://www.youtube.com/watch?v=KfWvdSyW6Io"
+               },
+               "mcqs": [
+                 {
+                   "question": "What is the pH of a 10⁻³ M HCl aqueous solution?",
+                   "options": [
+                     "3",
+                     "11",
+                     "7",
+                     "-3"
+                   ],
+                   "correctAnswer": "3",
+                   "solution": "pH = -log[H⁺] = -log(10⁻³) = 3."
+                 },
+                 {
+                   "question": "At 25°C, the relation between pH and pOH of any aqueous solution is:",
+                   "options": [
+                     "pH + pOH = 7",
+                     "pH + pOH = 14",
+                     "pH × pOH = 14",
+                     "pH - pOH = 0"
+                   ],
+                   "correctAnswer": "pH + pOH = 14",
+                   "solution": "Since Kw = 10⁻¹⁴, -log[H⁺] - log[OH⁻] = 14."
+                 },
+                 {
+                   "question": "If a solution has pH = 9, the solution is:",
+                   "options": [
+                     "Strongly acidic",
+                     "Weakly acidic",
+                     "Neutral",
+                     "Basic"
+                   ],
+                   "correctAnswer": "Basic",
+                   "solution": "pH > 7 indicates a basic solution."
+                 }
+               ]
+             },
+             {
+               "topicId": "chem_ab_005",
+               "topicName": "Ionization Constant of Weak Acids and Bases",
+               "topicOrder": 5,
+               "learningObjective": "Determine dissociation constants Ka and Kb and degree of ionization (α).",
+               "keywords": [
+                 "ionization constant",
+                 "Ka",
+                 "Kb",
+                 "ostwald dilution law",
+                 "degree of dissociation"
+               ],
+               "prerequisites": [
+                 "chem_ab_004"
+               ],
+               "video": {
+                 "platform": "YouTube",
+                 "title": "Ka, Kb and Ostwald Dilution Law",
+                 "channel": "MathonGo Chemistry",
+                 "url": "https://www.youtube.com/watch?v=gbqg37UcOGE"
+               },
+               "mcqs": [
+                 {
+                   "question": "According to Ostwald's Dilution Law, degree of dissociation (α) of a weak electrolyte is proportional to:",
+                   "options": [
+                     "Concentration C",
+                     "Square root of dilution (1/√C)",
+                     "Square of concentration",
+                     "Temperature only"
+                   ],
+                   "correctAnswer": "Square root of dilution (1/√C)",
+                   "solution": "α = √(Ka/C), showing α increases as concentration decreases."
+                 },
+                 {
+                   "question": "Larger Ka value of an acid indicates:",
+                   "options": [
+                     "Weaker acid",
+                     "Stronger acid",
+                     "Slower reaction",
+                     "Insoluble acid"
+                   ],
+                   "correctAnswer": "Stronger acid",
+                   "solution": "Higher Ka value corresponds to greater ionization and stronger acidity."
+                 },
+                 {
+                   "question": "The relationship between Ka and Kb for a conjugate acid-base pair is:",
+                   "options": [
+                     "Ka + Kb = Kw",
+                     "Ka × Kb = Kw",
+                     "Ka / Kb = Kw",
+                     "Ka × Kb = 1"
+                   ],
+                   "correctAnswer": "Ka × Kb = Kw",
+                   "solution": "Product of dissociation constants of conjugate pair equals auto-ionization constant Kw."
+                 }
+               ]
+             },
+             {
+               "topicId": "chem_ab_006",
+               "topicName": "Indicators and Acid-Base Titrations",
+               "topicOrder": 6,
+               "learningObjective": "Understand action of indicators and choose correct indicators for titrations.",
+               "keywords": [
+                 "indicators",
+                 "phenolphthalein",
+                 "methyl orange",
+                 "equivalence point",
+                 "titration curve"
+               ],
+               "prerequisites": [
+                 "chem_ab_004"
+               ],
+               "video": {
+                 "platform": "YouTube",
+                 "title": "Acid Base Indicators & Titration Curves",
+                 "channel": "Vedantu Chemistry",
+                 "url": "https://www.youtube.com/watch?v=1U3CamQOfWo"
+               },
+               "mcqs": [
+                 {
+                   "question": "Phenolphthalein indicator turns which color in basic medium?",
+                   "options": [
+                     "Colorless",
+                     "Pink",
+                     "Yellow",
+                     "Red"
+                   ],
+                   "correctAnswer": "Pink",
+                   "solution": "Phenolphthalein is colorless in acid and turns bright pink in base (pH > 8.3)."
+                 },
+                 {
+                   "question": "Which indicator is most suitable for titration of Strong Acid vs Weak Base?",
+                   "options": [
+                     "Phenolphthalein",
+                     "Methyl Orange",
+                     "Starch",
+                     "Universal indicator"
+                   ],
+                   "correctAnswer": "Methyl Orange",
+                   "solution": "Equivalence point lies in acidic range (pH 3-5), making Methyl Orange suitable."
+                 },
+                 {
+                   "question": "At equivalence point of strong acid and strong base titration at 25°C, pH is:",
+                   "options": [
+                     "3",
+                     "7",
+                     "9",
+                     "14"
+                   ],
+                   "correctAnswer": "7",
+                   "solution": "Complete neutralization yields neutral salt solution with pH 7."
+                 }
+               ]
+             },
+             {
+               "topicId": "chem_ab_007",
+               "topicName": "Salt Hydrolysis and pH of Salt Solutions",
+               "topicOrder": 7,
+               "learningObjective": "Analyze hydrolysis of various types of salts and calculate resulting solution pH.",
+               "keywords": [
+                 "salt hydrolysis",
+                 "hydrolysis constant",
+                 "acidic salt",
+                 "basic salt",
+                 "neutral salt"
+               ],
+               "prerequisites": [
+                 "chem_ab_005"
+               ],
+               "video": {
+                 "platform": "YouTube",
+                 "title": "Salt Hydrolysis and pH Formulas",
+                 "channel": "Unacademy JEE",
+                 "url": "https://www.youtube.com/watch?v=-dltIWmchys"
+               },
+               "mcqs": [
+                 {
+                   "question": "A salt formed from Weak Acid and Strong Base (e.g., CH₃COONa) forms an aqueous solution that is:",
+                   "options": [
+                     "Acidic (pH < 7)",
+                     "Basic (pH > 7)",
+                     "Neutral (pH = 7)",
+                     "Amphoteric"
+                   ],
+                   "correctAnswer": "Basic (pH > 7)",
+                   "solution": "Anion undergoes hydrolysis generating excess OH⁻ ions."
+                 },
+                 {
+                   "question": "Which salt does NOT undergo hydrolysis in water?",
+                   "options": [
+                     "NaCl",
+                     "NH₄Cl",
+                     "CH₃COONa",
+                     "CH₃COONH₄"
+                   ],
+                   "correctAnswer": "NaCl",
+                   "solution": "Salts of Strong Acid and Strong Base undergo simple hydration without hydrolysis."
+                 },
+                 {
+                   "question": "Aqueous solution of NH₄Cl is acidic because of hydrolysis of:",
+                   "options": [
+                     "Cl⁻ anion",
+                     "NH₄⁺ cation",
+                     "Both ions",
+                     "Water directly"
+                   ],
+                   "correctAnswer": "NH₄⁺ cation",
+                   "solution": "Cationic hydrolysis of NH₄⁺ releases free H⁺ ions into solution."
+                 }
+               ]
+             },
+             {
+               "topicId": "chem_ab_008",
+               "topicName": "Buffer Solutions and Henderson-Hasselbalch Equation",
+               "topicOrder": 8,
+               "learningObjective": "Understand acidic/basic buffer mechanisms and apply Henderson-Hasselbalch equation.",
+               "keywords": [
+                 "buffer solution",
+                 "acidic buffer",
+                 "basic buffer",
+                 "henderson hasselbalch",
+                 "buffer capacity"
+               ],
+               "prerequisites": [
+                 "chem_ab_005"
+               ],
+               "video": {
+                 "platform": "YouTube",
+                 "title": "Buffer Solutions & Henderson Equation",
+                 "channel": "Physics Wallah",
+                 "url": "https://www.youtube.com/watch?v=ZLKEjXbCU30"
+               },
+               "mcqs": [
+                 {
+                   "question": "Which mixture forms an Acidic Buffer solution?",
+                   "options": [
+                     "HCl + NaCl",
+                     "CH₃COOH + CH₃COONa",
+                     "NaOH + NaCl",
+                     "NH₄OH + NH₄Cl"
+                   ],
+                   "correctAnswer": "CH₃COOH + CH₃COONa",
+                   "solution": "Weak acid (CH₃COOH) combined with its salt with strong base forms acidic buffer."
+                 },
+                 {
+                   "question": "Henderson-Hasselbalch equation for an acidic buffer is:",
+                   "options": [
+                     "pH = pKa + log([Salt]/[Acid])",
+                     "pH = pKa - log([Salt]/[Acid])",
+                     "pOH = pKb + log([Acid]/[Salt])",
+                     "pH = Kw + pKa"
+                   ],
+                   "correctAnswer": "pH = pKa + log([Salt]/[Acid])",
+                   "solution": "Standard Henderson-Hasselbalch formula for buffer pH."
+                 },
+                 {
+                   "question": "Blood maintains buffer action around pH 7.4 mainly due to:",
+                   "options": [
+                     "HCl / Cl⁻ system",
+                     "H₂CO₃ / HCO₃⁻ system",
+                     "Acetic acid system",
+                     "Ammonia buffer"
+                   ],
+                   "correctAnswer": "H₂CO₃ / HCO₃⁻ system",
+                   "solution": "Carbonic acid - bicarbonate system regulates human blood pH."
+                 }
+               ]
+             },
+             {
+               "topicId": "chem_ab_009",
+               "topicName": "Solubility Product and Common Ion Effect",
+               "topicOrder": 9,
+               "learningObjective": "Apply solubility product Ksp concept and predict precipitation using common ion effect.",
+               "keywords": [
+                 "solubility product",
+                 "Ksp",
+                 "common ion effect",
+                 "precipitation",
+                 "ionic product"
+               ],
+               "prerequisites": [
+                 "chem_ab_005"
+               ],
+               "video": {
+                 "platform": "YouTube",
+                 "title": "Solubility Product Ksp and Common Ion Effect",
+                 "channel": "MathonGo Chemistry",
+                 "url": "https://www.youtube.com/watch?v=3v9f2JftAuc"
+               },
+               "mcqs": [
+                 {
+                   "question": "For a sparingly soluble salt AgCl, relation between solubility S and Ksp is:",
+                   "options": [
+                     "Ksp = S",
+                     "Ksp = S²",
+                     "Ksp = 4S³",
+                     "Ksp = 27S⁴"
+                   ],
+                   "correctAnswer": "Ksp = S²",
+                   "solution": "AgCl ⇌ Ag⁺ + Cl⁻; Ksp = [S][S] = S²."
+                 },
+                 {
+                   "question": "Precipitation occurs when ionic product Qsp is:",
+                   "options": [
+                     "Less than Ksp",
+                     "Equal to Ksp",
+                     "Greater than Ksp",
+                     "Zero"
+                   ],
+                   "correctAnswer": "Greater than Ksp",
+                   "solution": "When Qsp > Ksp, solution becomes supersaturated and precipitate forms."
+                 },
+                 {
+                   "question": "Adding NaCl to a saturated AgCl solution ________ the solubility of AgCl due to common ion effect.",
+                   "options": [
+                     "Increases",
+                     "Decreases",
+                     "Does not change",
+                     "Doubles"
+                   ],
+                   "correctAnswer": "Decreases",
+                   "solution": "Common Cl⁻ ions shift equilibrium backward according to Le Chatelier's principle."
+                 }
+               ]
+             },
+             {
+               "topicId": "chem_ab_010",
+               "topicName": "Important Commercial Salts and Applications",
+               "topicOrder": 10,
+               "learningObjective": "Study preparation, properties, and industrial uses of important salts.",
+               "keywords": [
+                 "washing soda",
+                 "baking soda",
+                 "plaster of paris",
+                 "bleaching powder",
+                 "salts application"
+               ],
+               "prerequisites": [
+                 "chem_ab_007"
+               ],
+               "video": {
+                 "platform": "YouTube",
+                 "title": "Important Chemicals from Salts",
+                 "channel": "LearnoHub",
+                 "url": "https://www.youtube.com/watch?v=4-3R7up2O94"
+               },
+               "mcqs": [
+                 {
+                   "question": "Chemical formula of Plaster of Paris is:",
+                   "options": [
+                     "CaSO₄ · 2H₂O",
+                     "CaSO₄ · ½H₂O",
+                     "CaCO₃",
+                     "CaCl₂ · 6H₂O"
+                   ],
+                   "correctAnswer": "CaSO₄ · ½H₂O",
+                   "solution": "Plaster of Paris is calcium sulphate hemihydrate."
+                 },
+                 {
+                   "question": "Chemical compound commonly used in baking powder is:",
+                   "options": [
+                     "Na₂CO₃",
+                     "NaHCO₃",
+                     "NaOH",
+                     "CaOCl₂"
+                   ],
+                   "correctAnswer": "NaHCO₃",
+                   "solution": "Sodium hydrogen carbonate (baking soda) produces CO₂ on heating."
+                 },
+                 {
+                   "question": "Bleaching powder is chemically known as:",
+                   "options": [
+                     "Calcium carbonate",
+                     "Calcium oxychloride (CaOCl₂)",
+                     "Calcium hydroxide",
+                     "Sodium hypochlorite"
+                   ],
+                   "correctAnswer": "Calcium oxychloride (CaOCl₂)",
+                   "solution": "CaOCl₂ is produced by action of chlorine on dry slaked lime."
+                 }
+               ]
+             }
+           ]
+         }
+       ]
+     }
+   ]
+ }

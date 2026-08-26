@@ -1,0 +1,258 @@
+{
+  "JEE": {
+    "exam": "JEE Advanced",
+    "dailyBudgetMins": 90,
+    "subjects": [
+      {
+        "subject": "Physics",
+        "chapters": [
+          {
+            "unit": "Basic Maths & Measurement",
+            "chapter": "Units and Dimensions",
+            "topics": [
+              { "topic": "Physical Quantities & SI Base Units", "estimatedTime": 25 },
+              { "topic": "Derived Units & Dimensions", "estimatedTime": 25 },
+              { "topic": "Dimensional Analysis & Applications", "estimatedTime": 30 },
+              { "topic": "Significant Figures & Errors", "estimatedTime": 25 }
+            ]
+          },
+          {
+            "unit": "Mechanics",
+            "chapter": "Vectors",
+            "topics": [
+              { "topic": "Vector Basics & Types", "estimatedTime": 25 },
+              { "topic": "Vector Addition & Resolution", "estimatedTime": 30 },
+              { "topic": "Dot & Cross Product", "estimatedTime": 30 },
+              { "topic": "Vector Practice Problems", "estimatedTime": 30 }
+            ]
+          },
+          {
+            "unit": "Mechanics",
+            "chapter": "Kinematics",
+            "topics": [
+              { "topic": "Motion in a Straight Line", "estimatedTime": 30 },
+              { "topic": "Equations of Motion", "estimatedTime": 30 },
+              { "topic": "Graphs of Motion", "estimatedTime": 25 },
+              { "topic": "Relative Velocity", "estimatedTime": 30 }
+            ]
+          },
+          {
+            "unit": "Mechanics",
+            "chapter": "Projectile Motion",
+            "topics": [
+              { "topic": "Projectile Basics & Trajectory", "estimatedTime": 30 },
+              { "topic": "Range, Time of Flight & Max Height", "estimatedTime": 30 },
+              { "topic": "Oblique Projection Problems", "estimatedTime": 30 }
+            ]
+          },
+          {
+            "unit": "Mechanics",
+            "chapter": "Laws of Motion",
+            "topics": [
+              { "topic": "Newton's Laws & Free Body Diagrams", "estimatedTime": 30 },
+              { "topic": "Friction", "estimatedTime": 30 },
+              { "topic": "Connected Bodies & Pulleys", "estimatedTime": 30 }
+            ]
+          },
+          {
+            "unit": "Mechanics",
+            "chapter": "Work Energy Power",
+            "topics": [
+              { "topic": "Work by Constant & Variable Force", "estimatedTime": 25 },
+              { "topic": "Kinetic & Potential Energy", "estimatedTime": 30 },
+              { "topic": "Conservation of Energy & Power", "estimatedTime": 30 }
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "Chemistry",
+        "chapters": [
+          {
+            "unit": "Physical",
+            "chapter": "Some Basic Concepts of Chemistry",
+            "topics": [
+              { "topic": "Mole Concept & Molar Mass", "estimatedTime": 25 },
+              { "topic": "Stoichiometry & Limiting Reagent", "estimatedTime": 30 },
+              { "topic": "Concentration Terms", "estimatedTime": 25 }
+            ]
+          },
+          {
+            "unit": "Physical",
+            "chapter": "Atomic Structure",
+            "topics": [
+              { "topic": "Bohr Model & Spectra", "estimatedTime": 30 },
+              { "topic": "Quantum Numbers & Orbitals", "estimatedTime": 30 },
+              { "topic": "Electronic Configuration", "estimatedTime": 25 }
+            ]
+          },
+          {
+            "unit": "Physical",
+            "chapter": "Chemical Bonding",
+            "topics": [
+              { "topic": "Ionic & Covalent Bonding", "estimatedTime": 30 },
+              { "topic": "VSEPR & Hybridisation", "estimatedTime": 30 },
+              { "topic": "MOT Basics", "estimatedTime": 30 }
+            ]
+          },
+          {
+            "unit": "Inorganic",
+            "chapter": "Periodic Table",
+            "topics": [
+              { "topic": "Modern Periodic Law", "estimatedTime": 25 },
+              { "topic": "Periodic Trends", "estimatedTime": 30 }
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "Mathematics",
+        "chapters": [
+          {
+            "unit": "Algebra",
+            "chapter": "Sets Relations Functions",
+            "topics": [
+              { "topic": "Sets & Operations", "estimatedTime": 25 },
+              { "topic": "Relations & Functions Basics", "estimatedTime": 30 }
+            ]
+          },
+          {
+            "unit": "Algebra",
+            "chapter": "Complex Numbers",
+            "topics": [
+              { "topic": "Complex Number Basics", "estimatedTime": 25 },
+              { "topic": "Argand Plane & Modulus", "estimatedTime": 30 }
+            ]
+          },
+          {
+            "unit": "Algebra",
+            "chapter": "Quadratic Equations",
+            "topics": [
+              { "topic": "Roots & Nature of Roots", "estimatedTime": 25 },
+              { "topic": "Quadratic Inequalities", "estimatedTime": 30 }
+            ]
+          },
+          {
+            "unit": "Algebra",
+            "chapter": "Matrices",
+            "topics": [
+              { "topic": "Matrix Types & Operations", "estimatedTime": 25 },
+              { "topic": "Determinants Introduction", "estimatedTime": 30 },
+              { "topic": "Inverse & Linear Equations", "estimatedTime": 30 }
+            ]
+          },
+          {
+            "unit": "Calculus",
+            "chapter": "Limits",
+            "topics": [
+              { "topic": "Limits Basics & Standard Forms", "estimatedTime": 30 },
+              { "topic": "Continuity", "estimatedTime": 25 }
+            ]
+          },
+          {
+            "unit": "Calculus",
+            "chapter": "Differentiation",
+            "topics": [
+              { "topic": "Derivatives of Standard Functions", "estimatedTime": 30 },
+              { "topic": "Product Quotient Chain Rule", "estimatedTime": 30 }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "NEET": {
+    "exam": "NEET UG",
+    "dailyBudgetMins": 90,
+    "subjects": [
+      {
+        "subject": "Biology",
+        "chapters": [
+          {
+            "unit": "Diversity",
+            "chapter": "The Living World",
+            "topics": [
+              { "topic": "What is Living & Taxonomy", "estimatedTime": 25 },
+              { "topic": "Taxonomic Categories", "estimatedTime": 25 }
+            ]
+          },
+          {
+            "unit": "Cell Biology",
+            "chapter": "Cell Structure",
+            "topics": [
+              { "topic": "Cell Theory & Prokaryotes", "estimatedTime": 25 },
+              { "topic": "Cell Organelles", "estimatedTime": 30 },
+              { "topic": "Nucleus & Chromosomes", "estimatedTime": 25 }
+            ]
+          },
+          {
+            "unit": "Cell Biology",
+            "chapter": "Biomolecules",
+            "topics": [
+              { "topic": "Carbohydrates & Proteins", "estimatedTime": 30 },
+              { "topic": "Lipids & Nucleic Acids", "estimatedTime": 30 }
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "Physics",
+        "chapters": [
+          {
+            "unit": "Mechanics",
+            "chapter": "Units and Dimensions",
+            "topics": [
+              { "topic": "SI Units & Dimensions", "estimatedTime": 25 },
+              { "topic": "Dimensional Analysis", "estimatedTime": 25 }
+            ]
+          },
+          {
+            "unit": "Mechanics",
+            "chapter": "Kinematics",
+            "topics": [
+              { "topic": "Motion in a Straight Line", "estimatedTime": 30 },
+              { "topic": "Projectile Motion Basics", "estimatedTime": 30 }
+            ]
+          },
+          {
+            "unit": "Mechanics",
+            "chapter": "Laws of Motion",
+            "topics": [
+              { "topic": "Newton's Laws", "estimatedTime": 30 },
+              { "topic": "Friction", "estimatedTime": 25 }
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "Chemistry",
+        "chapters": [
+          {
+            "unit": "Physical",
+            "chapter": "Some Basic Concepts of Chemistry",
+            "topics": [
+              { "topic": "Mole Concept", "estimatedTime": 25 },
+              { "topic": "Stoichiometry", "estimatedTime": 30 }
+            ]
+          },
+          {
+            "unit": "Physical",
+            "chapter": "Atomic Structure",
+            "topics": [
+              { "topic": "Bohr Model", "estimatedTime": 30 },
+              { "topic": "Quantum Numbers", "estimatedTime": 25 }
+            ]
+          },
+          {
+            "unit": "Physical",
+            "chapter": "Chemical Bonding",
+            "topics": [
+              { "topic": "Bonding Basics", "estimatedTime": 30 },
+              { "topic": "Hybridisation", "estimatedTime": 30 }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

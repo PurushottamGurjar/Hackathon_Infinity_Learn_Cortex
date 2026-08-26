@@ -1,0 +1,166 @@
+[
+  {
+    "studentId": "STU001",
+    "generatedAt": "2026-07-28T10:30:00Z",
+    "goal": {
+      "exam": "JEE Advanced",
+      "targetRank": 1000,
+      "targetDate": "2027-04-15"
+    },
+    "currentStatus": {
+      "overallProgress": 42,
+      "predictedScore": 168,
+      "targetScore": 250
+    },
+    "nextBestLearningAction": {
+      "priority": "High",
+      "concept": "Vectors",
+      "reason": "Vectors are required for tomorrow's Projectile Motion class and your retention is only 41%.",
+      "estimatedTime": 45,
+      "expectedImprovement": 12
+    },
+    "roadmap": [
+      {
+        "step": 1,
+        "subject": "Physics",
+        "category": "Mechanics",
+        "chapter": "Vectors",
+        "status": "Pending",
+        "priority": "High",
+        "estimatedTime": 45,
+        "resources": {
+          "videoId": "VID101",
+          "quizId": "QZ001",
+          "notesId": "NOTE101"
+        }
+      },
+      {
+        "step": 2,
+        "subject": "Physics",
+        "category": "Mechanics",
+        "chapter": "Projectile Motion",
+        "status": "Locked",
+        "unlockCondition": "Complete Vectors",
+        "estimatedTime": 90,
+        "resources": {
+          "videoId": "VID102",
+          "quizId": "QZ002",
+          "notesId": "NOTE102"
+        }
+      },
+      {
+        "step": 3,
+        "subject": "Physics",
+        "category": "Mechanics",
+        "chapter": "Circular Motion",
+        "status": "Locked",
+        "unlockCondition": "Score 70% in Projectile Motion Quiz",
+        "estimatedTime": 120,
+        "resources": {
+          "videoId": "VID103",
+          "quizId": "QZ003",
+          "notesId": "NOTE103"
+        }
+      },
+      {
+        "step": 4,
+        "subject": "Physics",
+        "category": "Mechanics",
+        "chapter": "Rotation",
+        "status": "Future",
+        "estimatedTime": 150,
+        "resources": {
+          "videoId": "VID104",
+          "quizId": "QZ004",
+          "notesId": "NOTE104"
+        }
+      },
+      {
+        "step": 1,
+        "subject": "Chemistry",
+        "category": "Physical",
+        "chapter": "Atomic Structure",
+        "status": "Pending",
+        "estimatedTime": 40,
+        "resources": { "videoId": "VID201", "quizId": "QZ201", "notesId": "NOTE201" }
+      },
+      {
+        "step": 2,
+        "subject": "Chemistry",
+        "category": "Physical",
+        "chapter": "Chemical Bonding",
+        "status": "Locked",
+        "unlockCondition": "Complete Atomic Structure",
+        "estimatedTime": 55,
+        "resources": { "videoId": "VID202", "quizId": "QZ202", "notesId": "NOTE202" }
+      },
+      {
+        "step": 3,
+        "subject": "Chemistry",
+        "category": "Organic",
+        "chapter": "GOC Basics",
+        "status": "Locked",
+        "estimatedTime": 60,
+        "resources": { "videoId": "VID203", "quizId": "QZ203", "notesId": "NOTE203" }
+      },
+      {
+        "step": 4,
+        "subject": "Chemistry",
+        "category": "Inorganic",
+        "chapter": "Periodic Table",
+        "status": "Future",
+        "estimatedTime": 50,
+        "resources": { "videoId": "VID204", "quizId": "QZ204", "notesId": "NOTE204" }
+      },
+      {
+        "step": 1,
+        "subject": "Mathematics",
+        "category": "Algebra",
+        "chapter": "Matrices",
+        "status": "Pending",
+        "estimatedTime": 35,
+        "resources": { "videoId": "VID301", "quizId": "QZ301", "notesId": "NOTE301" }
+      },
+      {
+        "step": 2,
+        "subject": "Mathematics",
+        "category": "Algebra",
+        "chapter": "Determinants",
+        "status": "Locked",
+        "unlockCondition": "Complete Matrices",
+        "estimatedTime": 40,
+        "resources": { "videoId": "VID302", "quizId": "QZ302", "notesId": "NOTE302" }
+      },
+      {
+        "step": 3,
+        "subject": "Mathematics",
+        "category": "Calculus",
+        "chapter": "Limits",
+        "status": "Locked",
+        "estimatedTime": 45,
+        "resources": { "videoId": "VID303", "quizId": "QZ303", "notesId": "NOTE303" }
+      },
+      {
+        "step": 4,
+        "subject": "Mathematics",
+        "category": "Calculus",
+        "chapter": "Differentiation",
+        "status": "Future",
+        "estimatedTime": 55,
+        "resources": { "videoId": "VID304", "quizId": "QZ304", "notesId": "NOTE304" }
+      }
+    ],
+    "milestones": [
+      {
+        "title": "Complete Mechanics",
+        "progress": 65,
+        "reward": "Mechanics Master Badge"
+      },
+      {
+        "title": "Reach 80% Physics Accuracy",
+        "progress": 72,
+        "reward": "Physics Excellence Badge"
+      }
+    ]
+  }
+]

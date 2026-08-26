@@ -1,0 +1,1360 @@
+{
+  "subjects":[
+     {
+        "subjectId":"physics",
+        "subjectName":"Physics",
+        "chapters":[
+           {
+              "chapterId":"kinematics",
+              "chapterName":"Kinematics",
+              "chapterOrder":1,
+              "topics":[
+                 {
+                    "topicId":"phy_kin_003",
+                    "topicName":"Speed and Velocity",
+                    "topicOrder":3,
+                    "learningObjective":"Understand the difference between speed and velocity and apply their definitions to solve basic JEE and NEET kinematics problems.",
+                    "keywords":[
+                       "speed",
+                       "velocity",
+                       "scalar",
+                       "vector",
+                       "distance",
+                       "displacement",
+                       "motion"
+                    ],
+                    "prerequisites":[
+                       "phy_kin_001",
+                       "phy_kin_002"
+                    ],
+                    "video":{
+                       "platform":"YouTube",
+                       "title":"Speed vs. Velocity : Mastering Kinematics for Class-11, NEET & IIT-JEE",
+                       "channel":"Rank Rocket Physics",
+                       "url":"https://www.youtube.com/watch?v=ZAzIMXGQ2o0"
+                    },
+                    "mcqs":[
+                       {
+                          "question":"A particle travels 60 m east in 10 s and then 20 m west in 5 s. What is its average velocity for the complete journey?",
+                          "options":[
+                             "2.67 m/s east",
+                             "5.33 m/s east",
+                             "2.67 m/s west",
+                             "4.00 m/s east"
+                          ],
+                          "correctAnswer":"2.67 m/s east",
+                          "solution":"Net displacement = 60 - 20 = 40 m east. Total time = 10 + 5 = 15 s. Average velocity = 40/15 = 2.67 m/s east."
+                       },
+                       {
+                          "question":"A particle moves along a circular track and returns to its starting point. Which statement is correct?",
+                          "options":[
+                             "Its average speed and average velocity are both zero.",
+                             "Its average speed is zero but average velocity is non-zero.",
+                             "Its average speed is non-zero but average velocity is zero.",
+                             "Its average speed is always equal to its average velocity."
+                          ],
+                          "correctAnswer":"Its average speed is non-zero but average velocity is zero.",
+                          "solution":"The particle covers a non-zero distance, so average speed is non-zero. Since it returns to its starting point, its net displacement is zero and therefore its average velocity is zero."
+                       },
+                       {
+                          "question":"Which of the following physical quantities is a vector quantity?",
+                          "options":[
+                             "Speed",
+                             "Distance",
+                             "Velocity",
+                             "Time"
+                          ],
+                          "correctAnswer":"Velocity",
+                          "solution":"Velocity specifies both magnitude and direction, making it a vector quantity, whereas speed, distance, and time are scalars."
+                       }
+                    ]
+                 },
+                 {
+                    "topicId":"phy_kin_004",
+                    "topicName":"Average and Instantaneous Velocity",
+                    "topicOrder":4,
+                    "learningObjective":"Distinguish average velocity from instantaneous velocity and understand how instantaneous velocity represents the rate of change of position at a particular instant.",
+                    "keywords":[
+                       "average velocity",
+                       "instantaneous velocity",
+                       "displacement",
+                       "time interval",
+                       "derivative",
+                       "position",
+                       "kinematics"
+                    ],
+                    "prerequisites":[
+                       "phy_kin_002",
+                       "phy_kin_003"
+                    ],
+                    "video":{
+                       "platform":"YouTube",
+                       "title":"Kinematics - Instantaneous and Average Velocity - Part 1 | JEE Main | JEE Advance | NEET",
+                       "channel":"JeeConcept",
+                       "url":"https://www.youtube.com/watch?v=2Jm1E_JSfDA"
+                    },
+                    "mcqs":[
+                       {
+                          "question":"The position of a particle moving along the x-axis is x = 4t^2 + 2t + 3, where x is in metres and t is in seconds. What is its instantaneous velocity at t = 2 s?",
+                          "options":[
+                             "10 m/s",
+                             "16 m/s",
+                             "18 m/s",
+                             "21 m/s"
+                          ],
+                          "correctAnswer":"18 m/s",
+                          "solution":"Instantaneous velocity is dx/dt. For x = 4t^2 + 2t + 3, v = 8t + 2. At t = 2 s, v = 8(2) + 2 = 18 m/s."
+                       },
+                       {
+                          "question":"A particle moves from x = 2 m to x = 22 m during the time interval t = 1 s to t = 5 s. Its average velocity is:",
+                          "options":[
+                             "4 m/s",
+                             "5 m/s",
+                             "6 m/s",
+                             "20 m/s"
+                          ],
+                          "correctAnswer":"5 m/s",
+                          "solution":"Displacement = 22 - 2 = 20 m. Time interval = 5 - 1 = 4 s. Average velocity = 20/4 = 5 m/s."
+                       },
+                       {
+                          "question":"Under what condition is the magnitude of average velocity equal to instantaneous velocity throughout a motion?",
+                          "options":[
+                             "When the particle moves with uniform acceleration.",
+                             "When the particle moves with constant velocity.",
+                             "When the particle moves in a circular path.",
+                             "When the particle is at rest."
+                          ],
+                          "correctAnswer":"When the particle moves with constant velocity.",
+                          "solution":"When velocity is constant, the rate of change of position does not change over time, making average velocity equal to instantaneous velocity at all points."
+                       }
+                    ]
+                 },
+                 {
+                    "topicId":"phy_kin_005",
+                    "topicName":"Uniform and Non-Uniform Motion",
+                    "topicOrder":5,
+                    "learningObjective":"Identify uniform and non-uniform motion and determine how position, speed and velocity behave in each type of motion.",
+                    "keywords":[
+                       "uniform motion",
+                       "non-uniform motion",
+                       "constant velocity",
+                       "variable velocity",
+                       "constant speed",
+                       "distance",
+                       "time"
+                    ],
+                    "prerequisites":[
+                       "phy_kin_003",
+                       "phy_kin_004"
+                    ],
+                    "video":{
+                       "platform":"YouTube",
+                       "title":"Uniform Motion and Non-uniform Motion | Physics | Don't Memorise",
+                       "channel":"Sri Chaitanya Academy NEET",
+                       "url":"https://www.youtube.com/watch?v=xgpvUu5VVWo"
+                    },
+                    "mcqs":[
+                       {
+                          "question":"A car moves along a straight road and covers 20 m during every successive 2-second interval. Which statement best describes its motion?",
+                          "options":[
+                             "The car has uniform velocity.",
+                             "The car has increasing acceleration.",
+                             "The car has decreasing velocity.",
+                             "The car must be at rest."
+                          ],
+                          "correctAnswer":"The car has uniform velocity.",
+                          "solution":"The car covers equal displacements in equal intervals of time along the same straight-line direction. Therefore its velocity remains constant and the motion is uniform."
+                       },
+                       {
+                          "question":"Which of the following represents non-uniform motion?",
+                          "options":[
+                             "A train moving on a straight track with constant velocity.",
+                             "A body at rest.",
+                             "A car whose speed changes from 10 m/s to 20 m/s.",
+                             "A particle moving with constant velocity of 5 m/s."
+                          ],
+                          "correctAnswer":"A car whose speed changes from 10 m/s to 20 m/s.",
+                          "solution":"In non-uniform motion, velocity changes with time. Since the car's speed changes from 10 m/s to 20 m/s, its velocity changes and the motion is non-uniform."
+                       },
+                       {
+                          "question":"What is the acceleration of an object executing uniform motion along a straight line?",
+                          "options":[
+                             "Constant and non-zero",
+                             "Zero",
+                             "Continuously increasing",
+                             "Infinity"
+                          ],
+                          "correctAnswer":"Zero",
+                          "solution":"Uniform motion implies constant velocity (both speed and direction do not change), so the acceleration (a = dv/dt) is zero."
+                       }
+                    ]
+                 },
+                 {
+                    "topicId":"phy_kin_016",
+                    "topicName":"Relative Acceleration",
+                    "topicOrder":16,
+                    "learningObjective":"Understand the concept of relative acceleration and solve problems involving accelerating particles.",
+                    "keywords":[
+                       "relative acceleration",
+                       "acceleration",
+                       "vector subtraction",
+                       "particle motion",
+                       "kinematics",
+                       "relative motion"
+                    ],
+                    "prerequisites":[
+                       "phy_kin_013"
+                    ],
+                    "video":{
+                       "platform":"YouTube",
+                       "title":"Relative Acceleration",
+                       "channel":"Physics Galaxy",
+                       "url":"https://www.youtube.com/watch?v=oKvscIVhelo"
+                    },
+                    "mcqs":[
+                       {
+                          "question":"Relative acceleration of A with respect to B is:",
+                          "options":[
+                             "aA + aB",
+                             "aB − aA",
+                             "aA − aB",
+                             "aA × aB"
+                          ],
+                          "correctAnswer":"aA − aB",
+                          "solution":"Relative acceleration is obtained by subtracting the acceleration vectors."
+                       },
+                       {
+                          "question":"If two particles have identical acceleration, their relative acceleration is:",
+                          "options":[
+                             "Zero",
+                             "Equal to acceleration",
+                             "Twice the acceleration",
+                             "Cannot be determined"
+                          ],
+                          "correctAnswer":"Zero",
+                          "solution":"Subtracting equal accelerations gives zero."
+                       },
+                       {
+                          "question":"Two bodies are dropped freely under gravity from different heights. What is the relative acceleration of one body with respect to the other?",
+                          "options":[
+                             "g",
+                             "2g",
+                             "Zero",
+                             "g/2"
+                          ],
+                          "correctAnswer":"Zero",
+                          "solution":"Both bodies accelerate downwards at g. Relative acceleration = g - g = 0."
+                       }
+                    ]
+                 },
+                 {
+                    "topicId":"phy_kin_017",
+                    "topicName":"Motion of Multiple Particles",
+                    "topicOrder":17,
+                    "learningObjective":"Analyze simultaneous motion of multiple particles using displacement, velocity and acceleration relations.",
+                    "keywords":[
+                       "multiple particles",
+                       "relative motion",
+                       "simultaneous motion",
+                       "velocity",
+                       "acceleration",
+                       "kinematics"
+                    ],
+                    "prerequisites":[
+                       "phy_kin_016"
+                    ],
+                    "video":{
+                       "platform":"YouTube",
+                       "title":"Motion of Multiple Particles",
+                       "channel":"Eduniti",
+                       "url":"https://www.youtube.com/watch?v=ixNoDpD02WU"
+                    },
+                    "mcqs":[
+                       {
+                          "question":"When two particles move independently, the best method to compare their motion is:",
+                          "options":[
+                             "Newton's Laws",
+                             "Relative Motion",
+                             "Work-Energy Theorem",
+                             "Momentum Conservation"
+                          ],
+                          "correctAnswer":"Relative Motion",
+                          "solution":"Relative motion simplifies comparison between moving particles."
+                       },
+                       {
+                          "question":"Relative position depends on:",
+                          "options":[
+                             "Only velocity",
+                             "Only displacement",
+                             "Difference in position vectors",
+                             "Mass of particles"
+                          ],
+                          "correctAnswer":"Difference in position vectors",
+                          "solution":"Relative position is the vector difference between the position vectors."
+                       },
+                       {
+                          "question":"Particle A moves at 10 m/s east and Particle B moves at 10 m/s west. What is the velocity of A relative to B?",
+                          "options":[
+                             "0 m/s",
+                             "10 m/s east",
+                             "20 m/s east",
+                             "20 m/s west"
+                          ],
+                          "correctAnswer":"20 m/s east",
+                          "solution":"v_AB = v_A - v_B = 10i - (-10i) = 20i m/s, which corresponds to 20 m/s east."
+                       }
+                    ]
+                 },
+                 {
+                    "topicId":"phy_kin_018",
+                    "topicName":"Pursuit Problems",
+                    "topicOrder":18,
+                    "learningObjective":"Solve chase and pursuit problems using concepts of relative speed and relative velocity.",
+                    "keywords":[
+                       "pursuit",
+                       "chase",
+                       "relative speed",
+                       "meeting point",
+                       "kinematics",
+                       "relative motion"
+                    ],
+                    "prerequisites":[
+                       "phy_kin_012",
+                       "phy_kin_013"
+                    ],
+                    "video":{
+                       "platform":"YouTube",
+                       "title":"Pursuit Problems",
+                       "channel":"Physics Wallah",
+                       "url":"https://www.youtube.com/watch?v=ixNoDpD02WU"
+                    },
+                    "mcqs":[
+                       {
+                          "question":"A faster car chasing a slower car catches it because:",
+                          "options":[
+                             "Acceleration is always larger",
+                             "Relative speed is positive",
+                             "Distance is zero",
+                             "Velocity is zero"
+                          ],
+                          "correctAnswer":"Relative speed is positive",
+                          "solution":"The faster object closes the separation because of positive closing speed."
+                       },
+                       {
+                          "question":"Time to catch =",
+                          "options":[
+                             "Distance × Relative Speed",
+                             "Distance / Relative Speed",
+                             "Relative Speed / Distance",
+                             "Distance² / Relative Speed"
+                          ],
+                          "correctAnswer":"Distance / Relative Speed",
+                          "solution":"Closing time equals initial separation divided by closing speed."
+                       },
+                       {
+                          "question":"A thief running at 8 m/s is chased by a policeman running at 10 m/s. If the initial distance between them is 100 m, how long will it take for the policeman to catch the thief?",
+                          "options":[
+                             "10 s",
+                             "50 s",
+                             "25 s",
+                             "100 s"
+                          ],
+                          "correctAnswer":"50 s",
+                          "solution":"Relative speed = 10 - 8 = 2 m/s. Time = Distance / Relative speed = 100 / 2 = 50 s."
+                       }
+                    ]
+                 },
+                 {
+                    "topicId":"phy_kin_019",
+                    "topicName":"Train, Platform and Pole Problems",
+                    "topicOrder":19,
+                    "learningObjective":"Solve train crossing problems using concepts of relative motion and length.",
+                    "keywords":[
+                       "train",
+                       "platform",
+                       "pole",
+                       "bridge",
+                       "relative speed",
+                       "length"
+                    ],
+                    "prerequisites":[
+                       "phy_kin_012"
+                    ],
+                    "video":{
+                       "platform":"YouTube",
+                       "title":"Train Problems",
+                       "channel":"Physics Galaxy",
+                       "url":"https://www.youtube.com/watch?v=UBs5NTBIgvY"
+                    },
+                    "mcqs":[
+                       {
+                          "question":"A train crosses a pole. Distance travelled equals:",
+                          "options":[
+                             "Length of train",
+                             "Length of pole",
+                             "Length of train + pole",
+                             "Half the train length"
+                          ],
+                          "correctAnswer":"Length of train",
+                          "solution":"The train completely passes the pole by travelling its own length."
+                       },
+                       {
+                          "question":"A train crossing a bridge travels a distance equal to:",
+                          "options":[
+                             "Length of train",
+                             "Length of bridge",
+                             "Length of train + bridge",
+                             "Half the bridge length"
+                          ],
+                          "correctAnswer":"Length of train + bridge",
+                          "solution":"The train must completely clear the bridge."
+                       },
+                       {
+                          "question":"A train of length 150 m moving at a speed of 15 m/s crosses a platform 350 m long. What is the time taken to cross the platform?",
+                          "options":[
+                             "10 s",
+                             "23.3 s",
+                             "33.3 s",
+                             "50 s"
+                          ],
+                          "correctAnswer":"33.3 s",
+                          "solution":"Total distance = Length of train + Length of platform = 150 + 350 = 500 m. Time = 500 / 15 = 33.33 s."
+                       }
+                    ]
+                 },
+                 {
+                    "topicId":"phy_kin_020",
+                    "topicName":"Mixed Kinematics Problems",
+                    "topicOrder":20,
+                    "learningObjective":"Integrate all kinematics concepts to solve multi-concept JEE Main and JEE Advanced problems.",
+                    "keywords":[
+                       "mixed problems",
+                       "kinematics",
+                       "relative motion",
+                       "projectile",
+                       "graphs",
+                       "equations of motion",
+                       "JEE"
+                    ],
+                    "prerequisites":[
+                       "phy_kin_001",
+                       "phy_kin_020"
+                    ],
+                    "video":{
+                       "platform":"YouTube",
+                       "title":"Kinematics PYQs and Mixed Problems",
+                       "channel":"Physics Galaxy",
+                       "url":"https://www.youtube.com/watch?v=d_jnEkwCA6I"
+                    },
+                    "mcqs":[
+                       {
+                          "question":"The best approach for solving mixed kinematics problems is:",
+                          "options":[
+                             "Apply formulas directly",
+                             "Draw diagrams and identify known quantities",
+                             "Guess the answer",
+                             "Use only graphs"
+                          ],
+                          "correctAnswer":"Draw diagrams and identify known quantities",
+                          "solution":"Most JEE problems become simpler after visualizing the motion."
+                       },
+                       {
+                          "question":"Which chapter forms the foundation for Mechanics?",
+                          "options":[
+                             "Thermodynamics",
+                             "Kinematics",
+                             "Electrostatics",
+                             "Optics"
+                          ],
+                          "correctAnswer":"Kinematics",
+                          "solution":"Nearly every Mechanics chapter builds upon concepts learned in Kinematics."
+                       },
+                       {
+                          "question":"In a v-t graph, what does the area under the curve represent?",
+                          "options":[
+                             "Acceleration",
+                             "Displacement",
+                             "Force",
+                             "Jerk"
+                          ],
+                          "correctAnswer":"Displacement",
+                          "solution":"The integral of velocity over time (∫v dt) represents the displacement of the particle."
+                       }
+                    ]
+                 }
+              ]
+           },
+           {
+              "chapterId":"laws_of_motion",
+              "chapterName":"Laws of Motion",
+              "chapterOrder":2,
+              "topics":[
+                 {
+                    "topicId":"phy_lom_001",
+                    "topicName":"Force and Types of Forces",
+                    "topicOrder":1,
+                    "learningObjective":"Understand force, classify contact and non-contact forces, and identify forces acting on a body.",
+                    "keywords":[
+                       "force",
+                       "contact force",
+                       "non-contact force",
+                       "gravity",
+                       "friction",
+                       "normal reaction",
+                       "tension"
+                    ],
+                    "prerequisites":[
+                       "phy_kin_020"
+                    ],
+                    "video":{
+                       "platform":"YouTube",
+                       "title":"Force and Types of Forces",
+                       "channel":"Physics Wallah",
+                       "url":"https://www.youtube.com/watch?v=SEZVsE3eRbI"
+                    },
+                    "mcqs":[
+                       {
+                          "question":"Which of the following is a non-contact force?",
+                          "options":[
+                             "Friction",
+                             "Normal reaction",
+                             "Gravitational force",
+                             "Tension"
+                          ],
+                          "correctAnswer":"Gravitational force",
+                          "solution":"Gravity acts without physical contact."
+                       },
+                       {
+                          "question":"SI unit of force is:",
+                          "options":[
+                             "Joule",
+                             "Newton",
+                             "Pascal",
+                             "Watt"
+                          ],
+                          "correctAnswer":"Newton",
+                          "solution":"Force is measured in newtons (N)."
+                       },
+                       {
+                          "question":"Which of the following forces always acts perpendicular to the surface of contact?",
+                          "options":[
+                             "Friction force",
+                             "Normal reaction force",
+                             "Gravitational force",
+                             "Tension force"
+                          ],
+                          "correctAnswer":"Normal reaction force",
+                          "solution":"The normal reaction force by definition acts perpendicular (normal) to the surface in contact."
+                       }
+                    ]
+                 },
+                 {
+                    "topicId":"phy_lom_002",
+                    "topicName":"Newton's First Law of Motion",
+                    "topicOrder":2,
+                    "learningObjective":"Understand inertia and apply Newton's First Law to physical situations.",
+                    "keywords":[
+                       "inertia",
+                       "first law",
+                       "equilibrium",
+                       "rest",
+                       "uniform motion",
+                       "net force"
+                    ],
+                    "prerequisites":[
+                       "phy_lom_001"
+                    ],
+                    "video":{
+                       "platform":"YouTube",
+                       "title":"Newton's First Law",
+                       "channel":"Physics Galaxy",
+                       "url":"https://www.youtube.com/watch?v=adLj6kygwds"
+                    },
+                    "mcqs":[
+                       {
+                          "question":"Newton's First Law is also known as:",
+                          "options":[
+                             "Law of Gravitation",
+                             "Law of Inertia",
+                             "Law of Momentum",
+                             "Law of Acceleration"
+                          ],
+                          "correctAnswer":"Law of Inertia",
+                          "solution":"It describes the tendency to resist change in state of motion."
+                       },
+                       {
+                          "question":"A body continues in uniform motion when:",
+                          "options":[
+                             "Net force is zero",
+                             "Force is maximum",
+                             "Acceleration is maximum",
+                             "Velocity is zero"
+                          ],
+                          "correctAnswer":"Net force is zero",
+                          "solution":"Zero net force implies constant velocity."
+                       },
+                       {
+                          "question":"When a moving bus stops suddenly, passengers tend to fall forward because of:",
+                          "options":[
+                             "Inertia of rest",
+                             "Inertia of motion",
+                             "Inertia of direction",
+                             "Gravitational pull"
+                          ],
+                          "correctAnswer":"Inertia of motion",
+                          "solution":"The lower part of the body comes to rest with the bus while the upper part tends to stay in motion due to inertia of motion."
+                       }
+                    ]
+                 },
+                 {
+                    "topicId":"phy_lom_003",
+                    "topicName":"Inertia and Mass",
+                    "topicOrder":3,
+                    "learningObjective":"Relate inertia with mass and distinguish inertia of rest, motion and direction.",
+                    "keywords":[
+                       "inertia",
+                       "mass",
+                       "rest",
+                       "motion",
+                       "direction"
+                    ],
+                    "prerequisites":[
+                       "phy_lom_002"
+                    ],
+                    "video":{
+                       "platform":"YouTube",
+                       "title":"Inertia and Mass",
+                       "channel":"Eduniti",
+                       "url":""
+                    },
+                    "mcqs":[
+                       {
+                          "question":"Greater mass implies:",
+                          "options":[
+                             "Less inertia",
+                             "More inertia",
+                             "Zero inertia",
+                             "Constant force"
+                          ],
+                          "correctAnswer":"More inertia",
+                          "solution":"Mass is the measure of inertia."
+                       },
+                       {
+                          "question":"Passenger jerks forward when a bus stops due to:",
+                          "options":[
+                             "Momentum",
+                             "Inertia of motion",
+                             "Gravity",
+                             "Friction"
+                          ],
+                          "correctAnswer":"Inertia of motion",
+                          "solution":"The body tends to continue moving."
+                       },
+                       {
+                          "question":"Which of the following serves as a quantitative measure of an object's inertia?",
+                          "options":[
+                             "Velocity",
+                             "Acceleration",
+                             "Mass",
+                             "Force"
+                          ],
+                          "correctAnswer":"Mass",
+                          "solution":"Mass is the intrinsic property of a body that measures its inertia to changes in motion."
+                       }
+                    ]
+                 },
+                 {
+                    "topicId":"phy_lom_004",
+                    "topicName":"Newton's Second Law of Motion",
+                    "topicOrder":4,
+                    "learningObjective":"Apply Newton's Second Law to compute force, mass and acceleration.",
+                    "keywords":[
+                       "newton second law",
+                       "force",
+                       "mass",
+                       "acceleration",
+                       "F=ma",
+                       "net force"
+                    ],
+                    "prerequisites":[
+                       "phy_lom_003"
+                    ],
+                    "video":{
+                       "platform":"YouTube",
+                       "title":"Newton's Second Law",
+                       "channel":"Physics Wallah",
+                       "url":"https://www.youtube.com/watch?v=8o3j1wpabes"
+                    },
+                    "mcqs":[
+                       {
+                          "question":"According to Newton's Second Law, force equals:",
+                          "options":[
+                             "mv",
+                             "ma",
+                             "m/a",
+                             "m+ a"
+                          ],
+                          "correctAnswer":"ma",
+                          "solution":"Net force equals mass multiplied by acceleration."
+                       },
+                       {
+                          "question":"If mass doubles and force remains constant, acceleration becomes:",
+                          "options":[
+                             "Double",
+                             "Half",
+                             "Same",
+                             "Zero"
+                          ],
+                          "correctAnswer":"Half",
+                          "solution":"a=F/m."
+                       },
+                       {
+                          "question":"A force of 20 N acts on a body of mass 4 kg. What acceleration is produced in the body?",
+                          "options":[
+                             "2 m/s²",
+                             "5 m/s²",
+                             "80 m/s²",
+                             "0.2 m/s²"
+                          ],
+                          "correctAnswer":"5 m/s²",
+                          "solution":"a = F / m = 20 N / 4 kg = 5 m/s²."
+                       }
+                    ]
+                 },
+                 {
+                    "topicId":"phy_lom_005",
+                    "topicName":"Free Body Diagram (FBD)",
+                    "topicOrder":5,
+                    "learningObjective":"Draw free body diagrams and identify all forces acting on an object.",
+                    "keywords":[
+                       "FBD",
+                       "free body diagram",
+                       "normal reaction",
+                       "weight",
+                       "tension",
+                       "force analysis"
+                    ],
+                    "prerequisites":[
+                       "phy_lom_004"
+                    ],
+                    "video":{
+                       "platform":"YouTube",
+                       "title":"Free Body Diagram",
+                       "channel":"Physics Galaxy",
+                       "url":""
+                    },
+                    "mcqs":[
+                       {
+                          "question":"An FBD shows:",
+                          "options":[
+                             "Only applied force",
+                             "Only gravity",
+                             "All external forces",
+                             "Only internal forces"
+                          ],
+                          "correctAnswer":"All external forces",
+                          "solution":"Every external force acting on the body is represented."
+                       },
+                       {
+                          "question":"Weight acts:",
+                          "options":[
+                             "Horizontally",
+                             "Vertically upward",
+                             "Vertically downward",
+                             "Along motion"
+                          ],
+                          "correctAnswer":"Vertically downward",
+                          "solution":"Weight acts toward Earth's center."
+                       },
+                       {
+                          "question":"In a Free Body Diagram of a block sliding down a smooth inclined plane, which force is NOT included?",
+                          "options":[
+                             "Normal reaction",
+                             "Gravitational force",
+                             "Friction force",
+                             "Component of weight parallel to incline"
+                          ],
+                          "correctAnswer":"Friction force",
+                          "solution":"Since the inclined plane is specified as smooth, friction force is zero and not included."
+                       }
+                    ]
+                 },
+                 {
+                    "topicId":"phy_lom_006",
+                    "topicName":"Newton's Third Law of Motion",
+                    "topicOrder":6,
+                    "learningObjective":"Apply Newton's Third Law to identify action-reaction force pairs.",
+                    "keywords":[
+                       "newton third law",
+                       "action reaction",
+                       "force pairs",
+                       "interaction",
+                       "equal and opposite"
+                    ],
+                    "prerequisites":[
+                       "phy_lom_005"
+                    ],
+                    "video":{
+                       "platform":"YouTube",
+                       "title":"Newton's Third Law",
+                       "channel":"Physics Galaxy",
+                       "url":"https://www.youtube.com/watch?v=wZsktFefGhI"
+                    },
+                    "mcqs":[
+                       {
+                          "question":"Action and reaction forces act on:",
+                          "options":[
+                             "Same body",
+                             "Different bodies",
+                             "Same point",
+                             "Same direction"
+                          ],
+                          "correctAnswer":"Different bodies",
+                          "solution":"They act on different interacting bodies."
+                       },
+                       {
+                          "question":"Action and reaction forces are:",
+                          "options":[
+                             "Equal and opposite",
+                             "Unequal",
+                             "Same direction",
+                             "Independent"
+                          ],
+                          "correctAnswer":"Equal and opposite",
+                          "solution":"Magnitude is equal and directions are opposite."
+                       },
+                       {
+                          "question":"Why do action and reaction forces not cancel each other out?",
+                          "options":[
+                             "They act in opposite directions",
+                             "They act on different bodies",
+                             "They are unequal in magnitude",
+                             "They act at different times"
+                          ],
+                          "correctAnswer":"They act on different bodies",
+                          "solution":"Forces can only cancel each other out if they act on the same body; action and reaction forces act on two separate interacting bodies."
+                       }
+                    ]
+                 },
+                 {
+                    "topicId":"phy_lom_007",
+                    "topicName":"Equilibrium of a Particle",
+                    "topicOrder":7,
+                    "learningObjective":"Determine equilibrium using the condition of zero net force.",
+                    "keywords":[
+                       "equilibrium",
+                       "net force",
+                       "balanced forces",
+                       "static",
+                       "dynamic"
+                    ],
+                    "prerequisites":[
+                       "phy_lom_006"
+                    ],
+                    "video":{
+                       "platform":"YouTube",
+                       "title":"Equilibrium of a Particle",
+                       "channel":"Eduniti",
+                       "url":"https://www.youtube.com/watch?v=AjTW66YjeRk"
+                    },
+                    "mcqs":[
+                       {
+                          "question":"For equilibrium, resultant force must be:",
+                          "options":[
+                             "Maximum",
+                             "Zero",
+                             "Equal to weight",
+                             "Equal to friction"
+                          ],
+                          "correctAnswer":"Zero",
+                          "solution":"A particle is in equilibrium when net force is zero."
+                       },
+                       {
+                          "question":"A body moving with constant velocity is in:",
+                          "options":[
+                             "Static equilibrium",
+                             "Dynamic equilibrium",
+                             "Rotational equilibrium",
+                             "No equilibrium"
+                          ],
+                          "correctAnswer":"Dynamic equilibrium",
+                          "solution":"Constant velocity implies zero net force."
+                       },
+                       {
+                          "question":"If three concurrent coplanar forces keep a particle in equilibrium, what must be true according to Lami's Theorem?",
+                          "options":[
+                             "Each force is directly proportional to the sine of the angle between the other two forces.",
+                             "The vector sum of any two forces is equal to the third force in magnitude.",
+                             "Each force is inversely proportional to the cosine of the angle between them.",
+                             "The forces must be mutually perpendicular."
+                          ],
+                          "correctAnswer":"Each force is directly proportional to the sine of the angle between the other two forces.",
+                          "solution":"Lami's Theorem states that F1 / sin(α) = F2 / sin(β) = F3 / sin(γ) for three concurrent forces in equilibrium."
+                       }
+                    ]
+                 },
+                 {
+                    "topicId":"phy_lom_008",
+                    "topicName":"Friction - Introduction",
+                    "topicOrder":8,
+                    "learningObjective":"Understand the origin, nature and types of friction.",
+                    "keywords":[
+                       "friction",
+                       "static friction",
+                       "kinetic friction",
+                       "surface",
+                       "contact force"
+                    ],
+                    "prerequisites":[
+                       "phy_lom_007"
+                    ],
+                    "video":{
+                       "platform":"YouTube",
+                       "title":"Introduction to Friction",
+                       "channel":"Physics Wallah",
+                       "url":"https://www.youtube.com/watch?v=n2gQs1mcZHA"
+                    },
+                    "mcqs":[
+                       {
+                          "question":"Friction always acts:",
+                          "options":[
+                             "Along motion",
+                             "Opposite relative motion",
+                             "Vertically",
+                             "Randomly"
+                          ],
+                          "correctAnswer":"Opposite relative motion",
+                          "solution":"Friction opposes relative or impending motion."
+                       },
+                       {
+                          "question":"Friction is a:",
+                          "options":[
+                             "Non-contact force",
+                             "Contact force",
+                             "Field force",
+                             "Nuclear force"
+                          ],
+                          "correctAnswer":"Contact force",
+                          "solution":"It arises only when surfaces are in contact."
+                       },
+                       {
+                          "question":"What is the microscopic cause of friction between two contacting surfaces?",
+                          "options":[
+                             "Gravitational attraction",
+                             "Surface irregularities and intermolecular bonds",
+                             "Magnetic interactions",
+                             "Nuclear forces"
+                          ],
+                          "correctAnswer":"Surface irregularities and intermolecular bonds",
+                          "solution":"At a microscopic level, friction is caused by microscopic roughness (interlocking asperities) and cold-welding/intermolecular attraction at contact points."
+                       }
+                    ]
+                 },
+                 {
+                    "topicId":"phy_lom_009",
+                    "topicName":"Static and Kinetic Friction",
+                    "topicOrder":9,
+                    "learningObjective":"Compare static and kinetic friction and solve basic numerical problems.",
+                    "keywords":[
+                       "static friction",
+                       "kinetic friction",
+                       "limiting friction",
+                       "coefficient",
+                       "motion"
+                    ],
+                    "prerequisites":[
+                       "phy_lom_008"
+                    ],
+                    "video":{
+                       "platform":"YouTube",
+                       "title":"Static vs Kinetic Friction",
+                       "channel":"Physics Galaxy",
+                       "url":"https://www.youtube.com/watch?v=9SMp-jnh8lg"
+                    },
+                    "mcqs":[
+                       {
+                          "question":"Maximum static friction is called:",
+                          "options":[
+                             "Rolling friction",
+                             "Limiting friction",
+                             "Dynamic friction",
+                             "Normal force"
+                          ],
+                          "correctAnswer":"Limiting friction",
+                          "solution":"It is the greatest static friction before motion starts."
+                       },
+                       {
+                          "question":"Generally, kinetic friction is:",
+                          "options":[
+                             "Greater than static",
+                             "Less than limiting friction",
+                             "Equal to weight",
+                             "Zero"
+                          ],
+                          "correctAnswer":"Less than limiting friction",
+                          "solution":"Kinetic friction is usually lower than maximum static friction."
+                       },
+                       {
+                          "question":"Why is static friction referred to as a self-adjusting force?",
+                          "options":[
+                             "Its value automatically adjusts to match the applied force up to the limiting value.",
+                             "It always stays at its maximum value regardless of applied force.",
+                             "It changes direction continuously.",
+                             "It decreases as the applied force increases."
+                          ],
+                          "correctAnswer":"Its value automatically adjusts to match the applied force up to the limiting value.",
+                          "solution":"Static friction adjusts its magnitude to exactly balance the applied horizontal force until it reaches the maximum static friction (limiting friction)."
+                       }
+                    ]
+                 },
+                 {
+                    "topicId":"phy_lom_010",
+                    "topicName":"Laws of Friction",
+                    "topicOrder":10,
+                    "learningObjective":"Apply Coulomb's laws of dry friction in JEE and NEET problems.",
+                    "keywords":[
+                       "laws of friction",
+                       "coefficient of friction",
+                       "normal reaction",
+                       "coulomb",
+                       "dry friction"
+                    ],
+                    "prerequisites":[
+                       "phy_lom_009"
+                    ],
+                    "video":{
+                       "platform":"YouTube",
+                       "title":"Laws of Friction",
+                       "channel":"Physics Galaxy",
+                       "url":"https://www.youtube.com/watch?v=ybpFEB6Mt88"
+                    },
+                    "mcqs":[
+                       {
+                          "question":"Coefficient of friction is:",
+                          "options":[
+                             "Dimensionless",
+                             "Measured in newton",
+                             "Measured in joule",
+                             "Measured in pascal"
+                          ],
+                          "correctAnswer":"Dimensionless",
+                          "solution":"It is the ratio of frictional force to normal reaction."
+                       },
+                       {
+                          "question":"Limiting friction is proportional to:",
+                          "options":[
+                             "Mass only",
+                             "Normal reaction",
+                             "Area only",
+                             "Volume"
+                          ],
+                          "correctAnswer":"Normal reaction",
+                          "solution":"F = μN at limiting condition."
+                       },
+                       {
+                          "question":"Does limiting friction depend on the apparent area of contact between two surfaces?",
+                          "options":[
+                             "Yes, it is directly proportional to area.",
+                             "Yes, it is inversely proportional to area.",
+                             "No, it is independent of the area of contact for a given normal reaction.",
+                             "Yes, it depends on the perimeter of contact."
+                          ],
+                          "correctAnswer":"No, it is independent of the area of contact for a given normal reaction.",
+                          "solution":"According to Coulomb's laws of friction, limiting friction depends on nature of surfaces and normal reaction, but is independent of the apparent contact area."
+                       }
+                    ]
+                 },
+                 {
+                    "topicId":"phy_lom_011",
+                    "topicName":"Angle of Friction and Angle of Repose",
+                    "topicOrder":11,
+                    "learningObjective":"Relate angle of friction, angle of repose and coefficient of friction in numerical problems.",
+                    "keywords":[
+                       "angle of friction",
+                       "angle of repose",
+                       "coefficient",
+                       "friction",
+                       "inclined plane"
+                    ],
+                    "prerequisites":[
+                       "phy_lom_010"
+                    ],
+                    "video":{
+                       "platform":"YouTube",
+                       "title":"Angle of Friction & Angle of Repose",
+                       "channel":"Physics Galaxy",
+                       "url":"https://www.youtube.com/watch?v=n2gQs1mcZHA"
+                    },
+                    "mcqs":[
+                       {
+                          "question":"Angle of repose is the angle at which a body:",
+                          "options":[
+                             "Starts sliding",
+                             "Stops moving",
+                             "Loses mass",
+                             "Accelerates upward"
+                          ],
+                          "correctAnswer":"Starts sliding",
+                          "solution":"It is the maximum inclination before motion begins."
+                       },
+                       {
+                          "question":"tan(Angle of Repose) equals:",
+                          "options":[
+                             "μ",
+                             "1/μ",
+                             "mg",
+                             "N"
+                          ],
+                          "correctAnswer":"μ",
+                          "solution":"For limiting equilibrium tanθ=μ."
+                       },
+                       {
+                          "question":"What is the relationship between the angle of friction (λ) and the angle of repose (θ) for a given pair of surfaces?",
+                          "options":[
+                             "λ = θ",
+                             "λ = 2θ",
+                             "λ = θ / 2",
+                             "λ + θ = 90°"
+                          ],
+                          "correctAnswer":"λ = θ",
+                          "solution":"Since tan(λ) = μ and tan(θ) = μ, the angle of friction equals the angle of repose."
+                       }
+                    ]
+                 },
+                 {
+                  "topicId":"phy_lom_012",
+                  "topicName":"Rolling Friction",
+                  "topicOrder":12,
+                  "learningObjective":"Understand rolling resistance and compare it with static and kinetic friction.",
+                  "keywords":[
+                     "rolling friction",
+                     "rolling resistance",
+                     "wheel",
+                     "contact",
+                     "friction"
+                  ],
+                  "prerequisites":[
+                     "phy_lom_011"
+                  ],
+                  "video":{
+                     "platform":"YouTube",
+                     "title":"Rolling Friction",
+                     "channel":"Physics Wallah",
+                     "url":"https://www.youtube.com/watch?v=HRe90ySP38U"
+                  },
+                  "mcqs":[
+                     {
+                        "question":"Rolling friction is generally:",
+                        "options":[
+                           "Greater than sliding friction",
+                           "Less than sliding friction",
+                           "Equal to static friction",
+                           "Zero"
+                        ],
+                        "correctAnswer":"Less than sliding friction",
+                        "solution":"Rolling reduces energy loss compared to sliding."
+                     },
+                     {
+                        "question":"Ball bearings reduce friction in machine parts by converting sliding motion into:",
+                        "options":[
+                           "Gravity",
+                           "Rolling motion",
+                           "Mass",
+                           "Momentum"
+                        ],
+                        "correctAnswer":"Rolling motion",
+                        "solution":"Ball bearings replace sliding friction with rolling friction, which is significantly smaller."
+                     },
+                     {
+                        "question":"Which factor primarily causes rolling friction between a wheel and a surface?",
+                        "options":[
+                           "Air resistance only",
+                           "Deformation of the surfaces in contact",
+                           "Sliding contact at center of mass",
+                           "Gravitational pull"
+                        ],
+                        "correctAnswer":"Deformation of the surfaces in contact",
+                        "solution":"Rolling friction arises mainly due to the slight elastic or plastic deformation of the rolling object and the supporting surface at the contact area."
+                     }
+                  ]
+               },
+                 {
+                    "topicId":"phy_lom_013",
+                    "topicName":"Connected Bodies (String & Pulley Basics)",
+                    "topicOrder":13,
+                    "learningObjective":"Analyze connected bodies using Newton's laws and ideal string assumptions.",
+                    "keywords":[
+                       "connected bodies",
+                       "pulley",
+                       "string",
+                       "constraint",
+                       "acceleration"
+                    ],
+                    "prerequisites":[
+                       "phy_lom_004",
+                       "phy_lom_006"
+                    ],
+                    "video":{
+                       "platform":"YouTube",
+                       "title":"Connected Bodies Basics",
+                       "channel":"Physics Galaxy",
+                       "url":"https://www.youtube.com/watch?v=pxD3SHMp9Es"
+                    },
+                    "mcqs":[
+                       {
+                          "question":"In an ideal string, tension is:",
+                          "options":[
+                             "Variable",
+                             "Same throughout",
+                             "Zero",
+                             "Infinite"
+                          ],
+                          "correctAnswer":"Same throughout",
+                          "solution":"Massless inextensible strings have uniform tension."
+                       },
+                       {
+                          "question":"For connected bodies, acceleration is determined by:",
+                          "options":[
+                             "Only heavier body",
+                             "Constraint relation",
+                             "Only lighter body",
+                             "Momentum"
+                          ],
+                          "correctAnswer":"Constraint relation",
+                          "solution":"String constraints relate the motion of connected bodies."
+                       },
+                       {
+                          "question":"Two masses m1 = 3 kg and m2 = 1 kg are connected by a light string over a frictionless pulley (Atwood machine). Acceleration of the system is: (Take g = 10 m/s²)",
+                          "options":[
+                             "2.5 m/s²",
+                             "5 m/s²",
+                             "10 m/s²",
+                             "7.5 m/s²"
+                          ],
+                          "correctAnswer":"5 m/s²",
+                          "solution":"a = ((m1 - m2)/(m1 + m2)) * g = ((3 - 1)/(3 + 1)) * 10 = (2/4) * 10 = 5 m/s²."
+                       }
+                    ]
+                 },
+                 {
+                    "topicId":"phy_lom_014",
+                    "topicName":"Tension in Strings",
+                    "topicOrder":14,
+                    "learningObjective":"Calculate tension in horizontal and vertical string systems.",
+                    "keywords":[
+                       "tension",
+                       "string",
+                       "massless string",
+                       "pulley",
+                       "newton laws"
+                    ],
+                    "prerequisites":[
+                       "phy_lom_013"
+                    ],
+                    "video":{
+                       "platform":"YouTube",
+                       "title":"Tension in Strings",
+                       "channel":"Eduniti",
+                       "url":"https://www.youtube.com/watch?v=WhgkVLKg3JM"
+                    },
+                    "mcqs":[
+                       {
+                          "question":"Tension in an ideal string acts:",
+                          "options":[
+                             "Away from the body",
+                             "Along the string",
+                             "Perpendicular to string",
+                             "Randomly"
+                          ],
+                          "correctAnswer":"Along the string",
+                          "solution":"Tension always acts along the length of the string."
+                       },
+                       {
+                          "question":"In a massless string over a frictionless pulley, tension is:",
+                          "options":[
+                             "Different on both sides",
+                             "Equal on both sides",
+                             "Zero",
+                             "Depends only on length"
+                          ],
+                          "correctAnswer":"Equal on both sides",
+                          "solution":"Ideal pulley assumptions make the tension uniform."
+                       },
+                       {
+                          "question":"A body of mass 2 kg is suspended vertically by a string. What is the tension in the string when the body is pulled upward with an acceleration of 2 m/s²? (Take g = 10 m/s²)",
+                          "options":[
+                             "16 N",
+                             "20 N",
+                             "24 N",
+                             "4 N"
+                          ],
+                          "correctAnswer":"24 N",
+                          "solution":"T - mg = ma => T = m(g + a) = 2 * (10 + 2) = 24 N."
+                       }
+                    ]
+                 },
+                 {
+                    "topicId":"phy_lom_015",
+                    "topicName":"Blocks on Smooth and Rough Surfaces",
+                    "topicOrder":15,
+                    "learningObjective":"Solve Newton's law problems involving blocks on horizontal smooth and rough surfaces.",
+                    "keywords":[
+                       "blocks",
+                       "smooth surface",
+                       "rough surface",
+                       "friction",
+                       "normal reaction",
+                       "acceleration"
+                    ],
+                    "prerequisites":[
+                       "phy_lom_010",
+                       "phy_lom_014"
+                    ],
+                    "video":{
+                       "platform":"YouTube",
+                       "title":"Blocks on Smooth & Rough Surfaces",
+                       "channel":"Physics Wallah",
+                       "url":"https://www.youtube.com/watch?v=KWCb8U_T4Hc"
+                    },
+                    "mcqs":[
+                       {
+                          "question":"On a perfectly smooth surface, friction is:",
+                          "options":[
+                             "Maximum",
+                             "Zero",
+                             "Equal to weight",
+                             "Equal to normal"
+                          ],
+                          "correctAnswer":"Zero",
+                          "solution":"A smooth surface is assumed frictionless."
+                       },
+                       {
+                          "question":"Net acceleration of a block is determined by:",
+                          "options":[
+                             "Weight only",
+                             "Resultant external force",
+                             "Normal reaction only",
+                             "Friction only"
+                          ],
+                          "correctAnswer":"Resultant external force",
+                          "solution":"Newton's Second Law uses the net external force."
+                       },
+                       {
+                          "question":"A block of mass 5 kg rests on a rough horizontal plane with coefficient of static friction μ = 0.4. What minimum horizontal force is required to just move the block? (Take g = 10 m/s²)",
+                          "options":[
+                             "10 N",
+                             "20 N",
+                             "50 N",
+                             "2 N"
+                          ],
+                          "correctAnswer":"20 N",
+                          "solution":"Limiting static friction F = μN = μmg = 0.4 × 5 × 10 = 20 N. Thus, a minimum force of 20 N is required."
+                       }
+                    ]
+                 }
+              ]
+           }
+        ]
+     }
+  ]
+}

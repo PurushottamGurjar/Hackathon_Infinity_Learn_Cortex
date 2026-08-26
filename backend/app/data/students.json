@@ -1,0 +1,97 @@
+[
+  {
+    "studentId": "STU001",
+    "name": "Rahul Sharma",
+    "grade": "Class 12",
+    "stream": "JEE",
+    "goal": {
+      "targetRank": 1000,
+      "targetExam": "JEE Advanced"
+    },
+
+    "learningProfile": {
+      "learningStyle": "Practice First",
+      "bestStudyTime": "19:00-21:00",
+      "averageStudyHours": 3.5,
+      "consistencyScore": 82,
+      "focusScore": 78,
+      "confidenceScore": 64,
+      "retentionScore": 58
+    },
+
+    "performance": {
+      "overallAccuracy": 72,
+      "physicsAccuracy": 68,
+      "chemistryAccuracy": 81,
+      "mathsAccuracy": 66,
+      "averageQuizScore": 74,
+      "attemptedQuestions": 1240,
+      "correctQuestions": 893,
+      "incorrectQuestions": 347
+    },
+
+    "weakSubjects": [
+      "Physics",
+      "Maths"
+    ],
+
+    "weakConcepts": [
+      {
+        "concept": "Vectors",
+        "accuracy": 48,
+        "lastRevision": "2026-07-10",
+        "retention": 41
+      },
+      {
+        "concept": "Electrostatics",
+        "accuracy": 52,
+        "lastRevision": "2026-07-14",
+        "retention": 46
+      }
+    ],
+
+    "strongConcepts": [
+      "Atomic Structure",
+      "Chemical Bonding",
+      "Matrices"
+    ],
+
+    "upcomingClass": {
+      "chapter": "Projectile Motion",
+      "date": "2026-07-30"
+    },
+
+    "revisionHistory": [
+      {
+        "chapter": "Vectors",
+        "date": "2026-07-10"
+      },
+      {
+        "chapter": "Kinematics",
+        "date": "2026-07-16"
+      }
+    ],
+
+    "studyPattern": {
+      "preferredSession": "Evening",
+      "averageSessionLength": 45,
+      "activeDaysLast30": 26,
+      "longestStreak": 18
+    },
+
+    "quizHistory": [
+      {
+        "quizId": "PHY101",
+        "chapter": "Vectors",
+        "score": 48,
+        "date": "2026-07-08"
+      },
+      {
+        "quizId": "PHY102",
+        "chapter": "Electrostatics",
+        "score": 55,
+        "date": "2026-07-15"
+      }
+    ]
+  }
+]

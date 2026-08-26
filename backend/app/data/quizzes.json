@@ -1,0 +1,102 @@
+[
+  {
+    "quizId": "QZ001",
+    "studentId": "STU001",
+    "subject": "Physics",
+    "chapter": "Vectors",
+    "concepts": [
+      "Vector Addition",
+      "Vector Resolution",
+      "Unit Vectors"
+    ],
+    "date": "2026-07-20",
+    "score": 48,
+    "accuracy": 48,
+    "totalQuestions": 25,
+    "correctAnswers": 12,
+    "wrongAnswers": 13,
+    "unattempted": 0,
+    "timeTaken": 28,
+    "averageTimePerQuestion": 67,
+    "difficulty": "Medium",
+    "confidenceLevel": "Low",
+    "mistakes": [
+      {
+        "questionId": "PHY101",
+        "concept": "Vector Resolution",
+        "reason": "Conceptual Error"
+      },
+      {
+        "questionId": "PHY107",
+        "concept": "Vector Direction",
+        "reason": "Calculation Error"
+      },
+      {
+        "questionId": "PHY114",
+        "concept": "Unit Vectors",
+        "reason": "Careless Mistake"
+      }
+    ]
+  },
+  {
+    "quizId": "QZ002",
+    "studentId": "STU001",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "concepts": [
+      "Electric Charge",
+      "Coulomb's Law"
+    ],
+    "date": "2026-07-23",
+    "score": 62,
+    "accuracy": 62,
+    "totalQuestions": 20,
+    "correctAnswers": 12,
+    "wrongAnswers": 8,
+    "unattempted": 0,
+    "timeTaken": 22,
+    "averageTimePerQuestion": 66,
+    "difficulty": "Hard",
+    "confidenceLevel": "Medium",
+    "mistakes": [
+      {
+        "questionId": "PHY205",
+        "concept": "Coulomb's Law",
+        "reason": "Formula Confusion"
+      },
+      {
+        "questionId": "PHY209",
+        "concept": "Electric Charge",
+        "reason": "Conceptual Error"
+      }
+    ]
+  },
+  {
+    "quizId": "QZ003",
+    "studentId": "STU001",
+    "subject": "Mathematics",
+    "chapter": "Matrices",
+    "concepts": [
+      "Matrix Multiplication",
+      "Inverse Matrix"
+    ],
+    "date": "2026-07-26",
+    "score": 84,
+    "accuracy": 84,
+    "totalQuestions": 20,
+    "correctAnswers": 17,
+    "wrongAnswers": 3,
+    "unattempted": 0,
+    "timeTaken": 18,
+    "averageTimePerQuestion": 54,
+    "difficulty": "Medium",
+    "confidenceLevel": "High",
+    "mistakes": [
+      {
+        "questionId": "MAT301",
+        "concept": "Inverse Matrix",
+        "reason": "Calculation Error"
+      }
+    ]
+  }
+]

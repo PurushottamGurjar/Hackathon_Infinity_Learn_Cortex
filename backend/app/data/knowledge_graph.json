@@ -1,0 +1,107 @@
+{
+  "Vectors": {
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "difficulty": 2,
+    "estimatedLearningTime": 45,
+    "importance": 10,
+    "prerequisites": [],
+    "dependsOn": [],
+    "nextConcepts": ["Kinematics", "Projectile Motion"],
+    "recommendedResources": {
+      "videoId": "VID101",
+      "quizId": "QUIZ201",
+      "notesId": "NOTE10"
+    }
+  },
+  "Kinematics": {
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "difficulty": 3,
+    "estimatedLearningTime": 90,
+    "importance": 9,
+    "prerequisites": ["Vectors"],
+    "dependsOn": ["Vectors"],
+    "nextConcepts": ["Projectile Motion", "Relative Motion"],
+    "recommendedResources": {
+      "videoId": "VID103",
+      "quizId": "QUIZ203",
+      "notesId": "NOTE11"
+    }
+  },
+  "Relative Motion": {
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "difficulty": 3,
+    "estimatedLearningTime": 60,
+    "importance": 7,
+    "prerequisites": ["Vectors", "Kinematics"],
+    "dependsOn": ["Kinematics"],
+    "nextConcepts": ["Projectile Motion"],
+    "recommendedResources": {
+      "videoId": "VID104",
+      "quizId": "QUIZ204",
+      "notesId": "NOTE13"
+    }
+  },
+  "Projectile Motion": {
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "difficulty": 4,
+    "estimatedLearningTime": 120,
+    "importance": 10,
+    "prerequisites": ["Vectors", "Kinematics"],
+    "dependsOn": ["Vector Resolution"],
+    "nextConcepts": ["Circular Motion", "Rotation"],
+    "recommendedResources": {
+      "videoId": "VID102",
+      "quizId": "QUIZ205",
+      "notesId": "NOTE12"
+    }
+  },
+  "Circular Motion": {
+    "subject": "Physics",
+    "chapter": "Mechanics",
+    "difficulty": 4,
+    "estimatedLearningTime": 100,
+    "importance": 8,
+    "prerequisites": ["Projectile Motion", "Vectors"],
+    "dependsOn": ["Projectile Motion"],
+    "nextConcepts": ["Rotation"],
+    "recommendedResources": {
+      "videoId": "VID105",
+      "quizId": "QUIZ206",
+      "notesId": "NOTE14"
+    }
+  },
+  "Atomic Structure": {
+    "subject": "Chemistry",
+    "chapter": "Physical Chemistry",
+    "difficulty": 2,
+    "estimatedLearningTime": 50,
+    "importance": 9,
+    "prerequisites": [],
+    "dependsOn": [],
+    "nextConcepts": ["Periodic Table"],
+    "recommendedResources": {
+      "videoId": "VID201",
+      "quizId": "QUIZ301",
+      "notesId": "NOTE20"
+    }
+  },
+  "Matrices": {
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "difficulty": 3,
+    "estimatedLearningTime": 70,
+    "importance": 8,
+    "prerequisites": [],
+    "dependsOn": [],
+    "nextConcepts": ["Determinants"],
+    "recommendedResources": {
+      "videoId": "VID301",
+      "quizId": "QUIZ401",
+      "notesId": "NOTE30"
+    }
+  }
+}

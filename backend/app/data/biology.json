@@ -1,0 +1,1169 @@
+{
+  "subjects":[
+     {
+        "subjectId":"biology",
+        "subjectName":"Biology",
+        "chapters":[
+           {
+              "chapterId":"microorganisms",
+              "chapterName":"Microorganisms",
+              "chapterOrder":1,
+              "topics":[
+                 {
+                    "topicId":"bio_mo_001",
+                    "topicName":"Introduction to Microorganisms & Major Groups",
+                    "topicOrder":1,
+                    "learningObjective":"Understand the diversity of microscopic organisms and classify them into major biological groups.",
+                    "keywords":[
+                       "microorganisms",
+                       "microbes",
+                       "microbiology",
+                       "microscopic",
+                       "classification"
+                    ],
+                    "prerequisites":[
+                       
+                    ],
+                    "video":{
+                       "platform":"YouTube",
+                       "title":"Introduction to Microorganisms",
+                       "channel":"Don't Memorise",
+                       "url":"https://www.youtube.com/watch?v=0TdQeTM0xec&list=PLmdFyQYShrjcxsrAR9keci-INx_8bvrvl&index=2"
+                    },
+                    "mcqs":[
+                       {
+                          "question":"Which instrument is essential to observe most microorganisms clearly?",
+                          "options":[
+                             "Telescope",
+                             "Microscope",
+                             "Periscope",
+                             "Magnifying Glass"
+                          ],
+                          "correctAnswer":"Microscope",
+                          "solution":"Microorganisms are too small to be seen with the naked eye and require a microscope."
+                       },
+                       {
+                          "question":"Which of the following is NOT considered a living cellular organism on its own?",
+                          "options":[
+                             "Bacteria",
+                             "Virus",
+                             "Fungi",
+                             "Protozoa"
+                          ],
+                          "correctAnswer":"Virus",
+                          "solution":"Viruses require a living host organism to replicate and survive."
+                       },
+                       {
+                          "question":"Which scientific field is primarily dedicated to the study of microscopic organisms?",
+                          "options":[
+                             "Ecology",
+                             "Microbiology",
+                             "Anatomy",
+                             "Zoology"
+                          ],
+                          "correctAnswer":"Microbiology",
+                          "solution":"Microbiology is the branch of science that studies microorganisms and their interaction with the environment."
+                       }
+                    ]
+                 },
+                 {
+                    "topicId":"bio_mo_002",
+                    "topicName":"Introduction to Bacteria",
+                    "topicOrder":2,
+                    "learningObjective":"Examine the structure, shapes, and characteristics of bacterial organisms.",
+                    "keywords":[
+                       "bacteria",
+                       "prokaryote",
+                       "bacillus",
+                       "coccus",
+                       "bacterial structure"
+                    ],
+                    "prerequisites":[
+                       "bio_mo_001"
+                    ],
+                    "video":{
+                       "platform":"YouTube",
+                       "title":"Introduction to Bacteria | Microorganisms | Biology | Don't Memorise",
+                       "channel":"Don't Memorise",
+                       "url":"https://www.youtube.com/watch?v=0TdQeTM0xec&list=PLmdFyQYShrjcxsrAR9keci-INx_8bvrvl&index=2"
+                    },
+                    "mcqs":[
+                       {
+                          "question":"Bacteria are classified as which type of cellular organisms?",
+                          "options":[
+                             "Prokaryotes",
+                             "Eukaryotes",
+                             "Acellular",
+                             "Multicellular"
+                          ],
+                          "correctAnswer":"Prokaryotes",
+                          "solution":"Bacteria lack a membrane-enclosed nucleus, making them prokaryotic."
+                       },
+                       {
+                          "question":"Rod-shaped bacteria are known as:",
+                          "options":[
+                             "Cocci",
+                             "Bacilli",
+                             "Spirilla",
+                             "Vibrio"
+                          ],
+                          "correctAnswer":"Bacilli",
+                          "solution":"Bacilli is the term used to describe rod-shaped bacteria."
+                       },
+                       {
+                          "question":"Spherical or round-shaped bacteria are referred to as:",
+                          "options":[
+                             "Bacilli",
+                             "Cocci",
+                             "Spirilla",
+                             "Vibrios"
+                          ],
+                          "correctAnswer":"Cocci",
+                          "solution":"Cocci are bacteria that possess a spherical, round, or ovoid shape."
+                       }
+                    ]
+                 },
+                 {
+                    "topicId":"bio_mo_003",
+                    "topicName":"Introduction to Fungi",
+                    "topicOrder":3,
+                    "learningObjective":"Learn the features, structures, and nutritional habits of fungal organisms.",
+                    "keywords":[
+                       "fungus",
+                       "fungi",
+                       "yeast",
+                       "mold",
+                       "chitin",
+                       "saprophyte"
+                    ],
+                    "prerequisites":[
+                       "bio_mo_001"
+                    ],
+                    "video":{
+                       "platform":"YouTube",
+                       "title":"Introduction to Fungus | Microorganisms | Biology | Don't Memorise",
+                       "channel":"Don't Memorise",
+                       "url":"https://www.youtube.com/watch?v=0TdQeTM0xec&list=PLmdFyQYShrjcxsrAR9keci-INx_8bvrvl&index=2"
+                    },
+                    "mcqs":[
+                       {
+                          "question":"Which single-celled fungus is widely used in baking and fermentation?",
+                          "options":[
+                             "Penicillium",
+                             "Yeast",
+                             "Rhizopus",
+                             "Agaricus"
+                          ],
+                          "correctAnswer":"Yeast",
+                          "solution":"Yeast is a unicellular fungus essential for fermentation in baking and brewing."
+                       },
+                       {
+                          "question":"How do saprophytic fungi obtain their nutrients?",
+                          "options":[
+                             "Photosynthesis",
+                             "Decomposing dead organic matter",
+                             "Consuming living prey",
+                             "Inhaling atmospheric gas"
+                          ],
+                          "correctAnswer":"Decomposing dead organic matter",
+                          "solution":"Saprophytic fungi feed by absorbing nutrients from decaying organic substances."
+                       },
+                       {
+                          "question":"Which rigid structural polysaccharide constitutes the cell wall of most fungi?",
+                          "options":[
+                             "Cellulose",
+                             "Chitin",
+                             "Peptidoglycan",
+                             "Lignin"
+                          ],
+                          "correctAnswer":"Chitin",
+                          "solution":"Unlike plant cell walls made of cellulose, fungal cell walls are primarily composed of chitin."
+                       }
+                    ]
+                 },
+                 {
+                    "topicId":"bio_mo_004",
+                    "topicName":"Introduction to Protozoa",
+                    "topicOrder":4,
+                    "learningObjective":"Study unicellular eukaryotic protozoans and their varied modes of locomotion.",
+                    "keywords":[
+                       "protozoa",
+                       "amoeba",
+                       "paramecium",
+                       "pseudopodia",
+                       "cilia",
+                       "flagella"
+                    ],
+                    "prerequisites":[
+                       "bio_mo_001"
+                    ],
+                    "video":{
+                       "platform":"YouTube",
+                       "title":"Introduction to Protozoa | Microorganisms | Biology | Don't Memorise",
+                       "channel":"Don't Memorise",
+                       "url":"https://www.youtube.com/watch?v=B1CFVuQVG2U&list=PLmdFyQYShrjcxsrAR9keci-INx_8bvrvl&index=4"
+                    },
+                    "mcqs":[
+                       {
+                          "question":"Which organelle does Amoeba use for movement and capturing food?",
+                          "options":[
+                             "Cilia",
+                             "Flagella",
+                             "Pseudopodia",
+                             "Tentacles"
+                          ],
+                          "correctAnswer":"Pseudopodia",
+                          "solution":"Amoeba uses pseudopodia ('false feet') for movement and engulfing prey."
+                       },
+                       {
+                          "question":"Protozoans belong to which kingdom of classification?",
+                          "options":[
+                             "Monera",
+                             "Protista",
+                             "Plantae",
+                             "Animalia"
+                          ],
+                          "correctAnswer":"Protista",
+                          "solution":"Unicellular eukaryotic protozoans are categorized under Kingdom Protista."
+                       },
+                       {
+                          "question":"Which hair-like structures cover the surface of Paramecium for movement?",
+                          "options":[
+                             "Flagella",
+                             "Cilia",
+                             "Pseudopodia",
+                             "Pili"
+                          ],
+                          "correctAnswer":"Cilia",
+                          "solution":"Paramecium uses thousands of tiny hair-like projections called cilia to swim through water."
+                       }
+                    ]
+                 },
+                 {
+                    "topicId":"bio_mo_005",
+                    "topicName":"Introduction to Algae",
+                    "topicOrder":5,
+                    "learningObjective":"Understand autotrophic photosynthetic microorganisms belonging to algae.",
+                    "keywords":[
+                       "algae",
+                       "photosynthesis",
+                       "chlorophyll",
+                       "spirogyra",
+                       "chlamydomonas"
+                    ],
+                    "prerequisites":[
+                       "bio_mo_001"
+                    ],
+                    "video":{
+                       "platform":"YouTube",
+                       "title":"Introduction to Algae | Microorganisms | Don't Memorise",
+                       "channel":"Don't Memorise",
+                       "url":"https://www.youtube.com/watch?v=D1Ymc311XS8"
+                    },
+                    "mcqs":[
+                       {
+                          "question":"What pigment allows algae to perform photosynthesis?",
+                          "options":[
+                             "Hemoglobin",
+                             "Chlorophyll",
+                             "Melanin",
+                             "Xanthophyll"
+                          ],
+                          "correctAnswer":"Chlorophyll",
+                          "solution":"Chlorophyll enables algae to capture light energy for photosynthesis."
+                       },
+                       {
+                          "question":"Which of the following is a unicellular green alga?",
+                          "options":[
+                             "Spirogyra",
+                             "Chlamydomonas",
+                             "Kelp",
+                             "Fucus"
+                          ],
+                          "correctAnswer":"Chlamydomonas",
+                          "solution":"Chlamydomonas is a single-celled microscopic alga."
+                       },
+                       {
+                          "question":"Which mode of nutrition is primarily exhibited by algae?",
+                          "options":[
+                             "Heterotrophic",
+                             "Autotrophic",
+                             "Parasitic",
+                             "Saprophytic"
+                          ],
+                          "correctAnswer":"Autotrophic",
+                          "solution":"Algae synthesize their own food using light energy, carbon dioxide, and water via autotrophic nutrition."
+                       }
+                    ]
+                 },
+                 {
+                    "topicId":"bio_mo_006",
+                    "topicName":"Commercial & Medicinal Uses of Microorganisms",
+                    "topicOrder":6,
+                    "learningObjective":"Explore economic applications of microbes in antibiotics, vaccines, and biotechnology.",
+                    "keywords":[
+                       "antibiotics",
+                       "vaccines",
+                       "penicillin",
+                       "fermentation",
+                       "commercial biology"
+                    ],
+                    "prerequisites":[
+                       "bio_mo_002",
+                       "bio_mo_003"
+                    ],
+                    "video":{
+                       "platform":"YouTube",
+                       "title":"Uses of Microorganisms | Biology | Don't Memorise",
+                       "channel":"Don't Memorise",
+                       "url":"https://www.youtube.com/watch?v=JZjzQhFG6Ec"
+                    },
+                    "mcqs":[
+                       {
+                          "question":"Who discovered the first antibiotic, Penicillin?",
+                          "options":[
+                             "Louis Pasteur",
+                             "Alexander Fleming",
+                             "Robert Koch",
+                             "Edward Jenner"
+                          ],
+                          "correctAnswer":"Alexander Fleming",
+                          "solution":"Alexander Fleming discovered penicillin from Penicillium mold in 1928."
+                       },
+                       {
+                          "question":"Vaccines protect the body by stimulating the production of:",
+                          "options":[
+                             "Antigens",
+                             "Antibodies",
+                             "Hormones",
+                             "Enzymes"
+                          ],
+                          "correctAnswer":"Antibodies",
+                          "solution":"Vaccines introduce weakened pathogens to trigger antibody production."
+                       },
+                       {
+                          "question":"Which bacterium is primarily involved in converting milk into curd?",
+                          "options":[
+                             "Rhizobium",
+                             "Lactobacillus",
+                             "Streptococcus",
+                             "Escherichia coli"
+                          ],
+                          "correctAnswer":"Lactobacillus",
+                          "solution":"Lactobacillus bacteria promote curd formation by producing lactic acid that coagulates milk proteins."
+                       }
+                    ]
+                 },
+                 {
+                    "topicId":"bio_mo_007",
+                    "topicName":"Harmful Microorganisms & Human Diseases",
+                    "topicOrder":7,
+                    "learningObjective":"Identify pathogenic microbes and communicable diseases transmitted by vectors.",
+                    "keywords":[
+                       "pathogens",
+                       "communicable disease",
+                       "vectors",
+                       "malaria",
+                       "tuberculosis"
+                    ],
+                    "prerequisites":[
+                       "bio_mo_001"
+                    ],
+                    "video":{
+                       "platform":"YouTube",
+                       "title":"Harmful Microorganisms | Biology | Don't Memorise",
+                       "channel":"Don't Memorise",
+                       "url":"https://www.youtube.com/watch?v=qlKwAH-8cmI"
+                    },
+                    "mcqs":[
+                       {
+                          "question":"Female Anopheles mosquito acts as a vector for which disease?",
+                          "options":[
+                             "Dengue",
+                             "Malaria",
+                             "Cholera",
+                             "Typhoid"
+                          ],
+                          "correctAnswer":"Malaria",
+                          "solution":"Female Anopheles mosquitoes carry the Plasmodium parasite causing malaria."
+                       },
+                       {
+                          "question":"Disease-causing microorganisms are collectively termed as:",
+                          "options":[
+                             "Antibodies",
+                             "Pathogens",
+                             "Antigens",
+                             "Probiotics"
+                          ],
+                          "correctAnswer":"Pathogens",
+                          "solution":"Pathogens are organisms capable of causing illness or disease."
+                       },
+                       {
+                          "question":"Diseases that spread from an infected person to a healthy person through air, water, food, or contact are called:",
+                          "options":[
+                             "Non-communicable diseases",
+                             "Communicable diseases",
+                             "Genetic disorders",
+                             "Deficiency diseases"
+                          ],
+                          "correctAnswer":"Communicable diseases",
+                          "solution":"Infectious diseases transmitted directly or indirectly between individuals are known as communicable diseases."
+                       }
+                    ]
+                 },
+                 {
+                    "topicId":"bio_mo_008",
+                    "topicName":"Food Poisoning & Food Preservation",
+                    "topicOrder":8,
+                    "learningObjective":"Analyze causes of food spoilage and practice chemical and physical preservation methods.",
+                    "keywords":[
+                       "food poisoning",
+                       "food preservation",
+                       "pasteurization",
+                       "preservatives",
+                       "canning"
+                    ],
+                    "prerequisites":[
+                       "bio_mo_007"
+                    ],
+                    "video":{
+                       "platform":"YouTube",
+                       "title":"Food Poisoning | Food Preservation | Microorganisms | Don't Memorise",
+                       "channel":"Don't Memorise",
+                       "url":"https://www.youtube.com/watch?v=-eLqn6lqMbU"
+                    },
+                    "mcqs":[
+                       {
+                          "question":"Which chemicals are commonly used as food preservatives in pickles and jams?",
+                          "options":[
+                             "Sodium Benzoate and Sodium Metabisulphite",
+                             "Sodium Chloride and Calcium Hydroxide",
+                             "Copper Sulphate and Baking Soda",
+                             "Acetic acid and Hydrochloric acid"
+                          ],
+                          "correctAnswer":"Sodium Benzoate and Sodium Metabisulphite",
+                          "solution":"Sodium benzoate and metabisulphites inhibit microbial growth in processed foods."
+                       },
+                       {
+                          "question":"Pasteurization of milk is named after which scientist?",
+                          "options":[
+                             "Robert Hooke",
+                             "Louis Pasteur",
+                             "Charles Darwin",
+                             "Gregor Mendel"
+                          ],
+                          "correctAnswer":"Louis Pasteur",
+                          "solution":"Louis Pasteur developed pasteurization to eliminate microbes in liquids."
+                       },
+                       {
+                          "question":"In the pasteurization process, milk is typically heated to about 70°C for how long before rapid chilling?",
+                          "options":[
+                             "1 to 2 hours",
+                             "15 to 30 seconds",
+                             "5 to 10 minutes",
+                             "24 hours"
+                          ],
+                          "correctAnswer":"15 to 30 seconds",
+                          "solution":"Pasteurization involves heating milk to 70°C for 15-30 seconds to kill harmful microbes without altering flavor."
+                       }
+                    ]
+                 },
+                 {
+                    "topicId":"bio_mo_009",
+                    "topicName":"Nitrogen Fixation & Symbiosis",
+                    "topicOrder":9,
+                    "learningObjective":"Examine biological nitrogen fixation involving symbiotic bacteria in plant roots.",
+                    "keywords":[
+                       "nitrogen fixation",
+                       "rhizobium",
+                       "symbiosis",
+                       "leguminous plants",
+                       "root nodules"
+                    ],
+                    "prerequisites":[
+                       "bio_mo_002"
+                    ],
+                    "video":{
+                       "platform":"YouTube",
+                       "title":"Nitrogen Fixation | Don't Memorise",
+                       "channel":"Don't Memorise",
+                       "url":"https://www.youtube.com/watch?v=7KkX78c8fRo"
+                    },
+                    "mcqs":[
+                       {
+                          "question":"Which genus of bacteria resides in root nodules of leguminous plants?",
+                          "options":[
+                             "Azotobacter",
+                             "Rhizobium",
+                             "Lactobacillus",
+                             "Streptomyces"
+                          ],
+                          "correctAnswer":"Rhizobium",
+                          "solution":"Rhizobium lives symbiotically in pulse root nodules fixing atmospheric nitrogen."
+                       },
+                       {
+                          "question":"In symbiotic nitrogen fixation, what does the host plant provide to bacteria?",
+                          "options":[
+                             "Nitrates",
+                             "Shelter and Nutrients",
+                             "Oxygen gas",
+                             "Sunlight"
+                          ],
+                          "correctAnswer":"Shelter and Nutrients",
+                          "solution":"The host plant offers organic nutrition and protection inside root structures."
+                       },
+                       {
+                          "question":"Which group of plants naturally forms symbiotic associations with Rhizobium bacteria?",
+                          "options":[
+                             "Leguminous plants",
+                             "Cereals",
+                             "Conifers",
+                             "Bryophytes"
+                          ],
+                          "correctAnswer":"Leguminous plants",
+                          "solution":"Legumes (such as beans, peas, and pulses) feature root nodules hosting nitrogen-fixing Rhizobium."
+                       }
+                    ]
+                 },
+                 {
+                    "topicId":"bio_mo_010",
+                    "topicName":"The Nitrogen Cycle",
+                    "topicOrder":10,
+                    "learningObjective":"Trace the continuous biological cycle of nitrogen transformation in nature.",
+                    "keywords":[
+                       "nitrogen cycle",
+                       "nitrification",
+                       "denitrification",
+                       "ammonification",
+                       "atmosphere"
+                    ],
+                    "prerequisites":[
+                       "bio_mo_009"
+                    ],
+                    "video":{
+                       "platform":"YouTube",
+                       "title":"Nitrogen Fixation | Nitrogen Cycle | Microorganisms | Don't Memorise",
+                       "channel":"Don't Memorise",
+                       "url":"https://www.youtube.com/watch?v=7KkX78c8fRo"
+                    },
+                    "mcqs":[
+                       {
+                          "question":"Process of converting complex organic nitrogen into ammonia is called:",
+                          "options":[
+                             "Nitrification",
+                             "Ammonification",
+                             "Denitrification",
+                             "Assimilation"
+                          ],
+                          "correctAnswer":"Ammonification",
+                          "solution":"Decomposers break down nitrogenous waste into ammonia via ammonification."
+                       },
+                       {
+                          "question":"Denitrifying bacteria convert soil nitrates back into:",
+                          "options":[
+                             "Nitrites",
+                             "Nitrogen Gas",
+                             "Ammonia",
+                             "Amino Acids"
+                          ],
+                          "correctAnswer":"Nitrogen Gas",
+                          "solution":"Denitrification reduces nitrates back to elemental atmospheric nitrogen gas."
+                       },
+                       {
+                          "question":"What approximate percentage of the Earth's atmosphere is composed of nitrogen gas?",
+                          "options":[
+                             "21%",
+                             "78%",
+                             "0.03%",
+                             "50%"
+                          ],
+                          "correctAnswer":"78%",
+                          "solution":"Nitrogen gas makes up approximately 78% of the Earth's atmosphere."
+                       }
+                    ]
+                 }
+              ]
+           },
+           {
+              "chapterId":"cell_structure_and_function",
+              "chapterName":"Cell: Structure and Function",
+              "chapterOrder":2,
+              "topics":[
+                 {
+                    "topicId":"bio_cell_001",
+                    "topicName":"Introduction to Cells",
+                    "topicOrder":1,
+                    "learningObjective":"Understand cell as the basic structural and functional unit of life.",
+                    "keywords":[
+                       "cell",
+                       "robert hooke",
+                       "cell theory",
+                       "microbiology",
+                       "structure"
+                    ],
+                    "prerequisites":[
+                       
+                    ],
+                    "video":{
+                       "platform":"YouTube",
+                       "title":"Cells - Introduction | Biology | Don't Memorise",
+                       "channel":"Don't Memorise",
+                       "url":"https://www.youtube.com/watch?v=ckZP3QYFTvY"
+                    },
+                    "mcqs":[
+                       {
+                          "question":"Who first discovered cells in a slice of cork in 1665?",
+                          "options":[
+                             "Anton van Leeuwenhoek",
+                             "Robert Hooke",
+                             "Matthias Schleiden",
+                             "Theodor Schwann"
+                          ],
+                          "correctAnswer":"Robert Hooke",
+                          "solution":"Robert Hooke observed cork honeycomb cells under a primitive microscope."
+                       },
+                       {
+                          "question":"The basic structural and functional unit of all living organisms is:",
+                          "options":[
+                             "Tissue",
+                             "Organ",
+                             "Cell",
+                             "Organelle"
+                          ],
+                          "correctAnswer":"Cell",
+                          "solution":"The cell is the fundamental building block of life."
+                       },
+                       {
+                          "question":"Which scientists formulated the classical Cell Theory?",
+                          "options":[
+                             "Schleiden and Schwann",
+                             "Watson and Crick",
+                             "Darwin and Wallace",
+                             "Mendel and Morgan"
+                          ],
+                          "correctAnswer":"Schleiden and Schwann",
+                          "solution":"Matthias Schleiden and Theodor Schwann originally formulated the Cell Theory stating that all living things are composed of cells."
+                       }
+                    ]
+                 },
+                 {
+                    "topicId":"bio_cell_002",
+                    "topicName":"Structural Components of Cells - Part 1",
+                    "topicOrder":2,
+                    "learningObjective":"Analyze outer protective structures of cells including plasma membrane and cell wall.",
+                    "keywords":[
+                       "plasma membrane",
+                       "cell wall",
+                       "lipid bilayer",
+                       "cell boundary",
+                       "fluid mosaic"
+                    ],
+                    "prerequisites":[
+                       "bio_cell_001"
+                    ],
+                    "video":{
+                       "platform":"YouTube",
+                       "title":"Structural Components of Cells - Part 1 | Don't Memorise",
+                       "channel":"Don't Memorise",
+                       "url":"https://www.youtube.com/watch?v=ckZP3QYFTvY&t=74s"
+                    },
+                    "mcqs":[
+                       {
+                          "question":"Plasma membrane is termed selectively permeable because it:",
+                          "options":[
+                             "Allows all substances freely",
+                             "Blocks all substances completely",
+                             "Allows specific molecules while restricting others",
+                             "Only permits liquid water"
+                          ],
+                          "correctAnswer":"Allows specific molecules while restricting others",
+                          "solution":"It regulates molecule entry and exit based on size, charge, and solubility."
+                       },
+                       {
+                          "question":"Cell wall is present in which of the following organisms?",
+                          "options":[
+                             "Human liver cells",
+                             "Plant cells",
+                             "Red blood cells",
+                             "Amoeba"
+                          ],
+                          "correctAnswer":"Plant cells",
+                          "solution":"Plant cells possess a rigid outer cellulose cell wall surrounding plasma membrane."
+                       },
+                       {
+                          "question":"What is the major organic polymer that forms the primary structure of plant cell walls?",
+                          "options":[
+                             "Chitin",
+                             "Cellulose",
+                             "Glycogen",
+                             "Starch"
+                          ],
+                          "correctAnswer":"Cellulose",
+                          "solution":"Plant cell walls are primarily constructed from tough, fibrous cellulose molecules."
+                       }
+                    ]
+                 },
+                 {
+                    "topicId":"bio_cell_003",
+                    "topicName":"Structural Components of Cells - Part 2",
+                    "topicOrder":3,
+                    "learningObjective":"Explore internal cellular contents such as cytoplasm and organelles.",
+                    "keywords":[
+                       "cytoplasm",
+                       "cytosol",
+                       "organelles",
+                       "protoplasm",
+                       "cell structure"
+                    ],
+                    "prerequisites":[
+                       "bio_cell_002"
+                    ],
+                    "video":{
+                       "platform":"YouTube",
+                       "title":"Structural components of Cells - Part 2 | Don't Memorise",
+                       "channel":"Don't Memorise",
+                       "url":"https://www.youtube.com/watch?v=URUJD5NEXC8"
+                    },
+                    "mcqs":[
+                       {
+                          "question":"Jelly-like fluid filling the region between membrane and nucleus is called:",
+                          "options":[
+                             "Nucleoplasm",
+                             "Cytoplasm",
+                             "Vacuole",
+                             "Matrix"
+                          ],
+                          "correctAnswer":"Cytoplasm",
+                          "solution":"Cytoplasm contains cytosol and suspended membrane-bound organelles."
+                       },
+                       {
+                          "question":"Living contents of the cell comprising nucleus and cytoplasm are termed:",
+                          "options":[
+                             "Ectoplasm",
+                             "Protoplasm",
+                             "Endoplasm",
+                             "Hyaloplasm"
+                          ],
+                          "correctAnswer":"Protoplasm",
+                          "solution":"Protoplasm denotes the entire living substance within cell envelope."
+                       },
+                       {
+                          "question":"Sub-cellular structures specialized to perform specific vital metabolic tasks within the cytoplasm are known as:",
+                          "options":[
+                             "Tissues",
+                             "Organelles",
+                             "Organs",
+                             "Molecules"
+                          ],
+                          "correctAnswer":"Organelles",
+                          "solution":"Organelles are specialized internal membrane-bound compartments operating within the cytoplasm."
+                       }
+                    ]
+                 },
+                 {
+                    "topicId":"bio_cell_004",
+                    "topicName":"Cell - Diffusion",
+                    "topicOrder":4,
+                    "learningObjective":"Examine passive transport of gaseous molecules across cell membrane via diffusion.",
+                    "keywords":[
+                       "diffusion",
+                       "concentration gradient",
+                       "passive transport",
+                       "oxygen exchange",
+                       "carbon dioxide"
+                    ],
+                    "prerequisites":[
+                       "bio_cell_002"
+                    ],
+                    "video":{
+                       "platform":"YouTube",
+                       "title":"Cell - Diffusion | Don't Memorise",
+                       "channel":"Don't Memorise",
+                       "url":"https://www.youtube.com/watch?v=MD5QDNmB4iA"
+                    },
+                    "mcqs":[
+                       {
+                          "question":"Diffusion is movement of substances from a region of:",
+                          "options":[
+                             "Lower to higher concentration",
+                             "Higher to lower concentration",
+                             "Equal concentration only",
+                             "Zero energy state"
+                          ],
+                          "correctAnswer":"Higher to lower concentration",
+                          "solution":"Particles naturally diffuse down their concentration gradient."
+                       },
+                       {
+                          "question":"Gaseous exchange of CO2 and O2 across cell membrane occurs by:",
+                          "options":[
+                             "Osmosis",
+                             "Active Transport",
+                             "Diffusion",
+                             "Endocytosis"
+                          ],
+                          "correctAnswer":"Diffusion",
+                          "solution":"Small nonpolar gas molecules move across lipid membrane by simple diffusion."
+                       },
+                       {
+                          "question":"Does simple diffusion across a plasma membrane require cellular energy input (ATP)?",
+                          "options":[
+                             "Yes, always",
+                             "No, it is a passive process",
+                             "Only at night",
+                             "Only during cell division"
+                          ],
+                          "correctAnswer":"No, it is a passive process",
+                          "solution":"Diffusion relies on kinetic energy and concentration gradients rather than cellular ATP expenditure."
+                       }
+                    ]
+                 },
+                 {
+                    "topicId":"bio_cell_005",
+                    "topicName":"What is Osmosis? - Part 1",
+                    "topicOrder":5,
+                    "learningObjective":"Understand water movement across semipermeable membranes via osmosis.",
+                    "keywords":[
+                       "osmosis",
+                       "water potential",
+                       "semipermeable membrane",
+                       "solute",
+                       "solvent"
+                    ],
+                    "prerequisites":[
+                       "bio_cell_004"
+                    ],
+                    "video":{
+                       "platform":"YouTube",
+                       "title":"What is Osmosis? - Part 1 | Cell | Infinity Learn",
+                       "channel":"Infinity Learn",
+                       "url":"https://www.youtube.com/watch?v=v80w3htJNyQ"
+                    },
+                    "mcqs":[
+                       {
+                          "question":"Osmosis specifically refers to movement of which substance?",
+                          "options":[
+                             "Solute particles",
+                             "Water solvent molecules",
+                             "Ions",
+                             "Proteins"
+                          ],
+                          "correctAnswer":"Water solvent molecules",
+                          "solution":"Osmosis is passive diffusion of water through a selective membrane."
+                       },
+                       {
+                          "question":"For osmosis to take place, which membrane condition is required?",
+                          "options":[
+                             "Impermeable",
+                             "Selectively/Semi-permeable",
+                             "Fully Permeable",
+                             "Rigid metallic"
+                          ],
+                          "correctAnswer":"Selectively/Semi-permeable",
+                          "solution":"Semi-permeable membrane allows solvent flow while restricting solute."
+                       },
+                       {
+                          "question":"During osmosis, water flows net directionally toward the region with:",
+                          "options":[
+                             "Higher solute concentration",
+                             "Lower solute concentration",
+                             "Lower osmotic pressure",
+                             "Higher water potential"
+                          ],
+                          "correctAnswer":"Higher solute concentration",
+                          "solution":"Water moves passively from a region of lower solute (higher water) concentration to higher solute (lower water) concentration."
+                       }
+                    ]
+                 },
+                 {
+                    "topicId":"bio_cell_006",
+                    "topicName":"Osmosis Solutions & Cellular Effects - Part 2",
+                    "topicOrder":6,
+                    "learningObjective":"Distinguish hypotonic, hypertonic, and isotonic solution effects on cells.",
+                    "keywords":[
+                       "hypotonic",
+                       "hypertonic",
+                       "isotonic",
+                       "plasmolysis",
+                       "turgor pressure"
+                    ],
+                    "prerequisites":[
+                       "bio_cell_005"
+                    ],
+                    "video":{
+                       "platform":"YouTube",
+                       "title":"What is Osmosis? - Part 2 | Cell | Infinity Learn",
+                       "channel":"Infinity Learn",
+                       "url":"https://www.youtube.com/watch?v=BDDqY7IZhxQ"
+                    },
+                    "mcqs":[
+                       {
+                          "question":"When a plant cell is placed in a hypertonic solution, it undergoes:",
+                          "options":[
+                             "Hemolysis",
+                             "Plasmolysis",
+                             "Cytolysis",
+                             "De-plasmolysis"
+                          ],
+                          "correctAnswer":"Plasmolysis",
+                          "solution":"Water leaves cell outward causing cytoplasm to shrink away from cell wall."
+                       },
+                       {
+                          "question":"A cell placed in an isotonic solution will:",
+                          "options":[
+                             "Swell and burst",
+                             "Shrink completely",
+                             "Maintain same size",
+                             "Divide immediately"
+                          ],
+                          "correctAnswer":"Maintain same size",
+                          "solution":"Net water movement is zero since osmotic concentration is balanced."
+                       },
+                       {
+                          "question":"What happens to an animal red blood cell placed in a strongly hypotonic solution?",
+                          "options":[
+                             "It shrinks and crenates",
+                             "It swells and undergoes lysis (bursts)",
+                             "It undergoes plasmolysis",
+                             "No change in shape occurs"
+                          ],
+                          "correctAnswer":"It swells and undergoes lysis (bursts)",
+                          "solution":"In a hypotonic solution, water rapidly flows into the animal cell, creating osmotic pressure that bursts the cell membrane."
+                       }
+                    ]
+                 },
+                 {
+                    "topicId":"bio_cell_007",
+                    "topicName":"Nucleus - Control Center of Cell",
+                    "topicOrder":7,
+                    "learningObjective":"Understand structure and functions of cell nucleus and genetic material.",
+                    "keywords":[
+                       "nucleus",
+                       "chromatin",
+                       "dna",
+                       "genes",
+                       "nuclear membrane",
+                       "nucleolus"
+                    ],
+                    "prerequisites":[
+                       "bio_cell_003"
+                    ],
+                    "video":{
+                       "platform":"YouTube",
+                       "title":"Nucleus | Cell | Infinity Learn",
+                       "channel":"Infinity Learn",
+                       "url":"https://www.youtube.com/watch?v=fV-sG3od1k0"
+                    },
+                    "mcqs":[
+                       {
+                          "question":"Which organelle contains genetic material organized as DNA and chromosomes?",
+                          "options":[
+                             "Mitochondria",
+                             "Nucleus",
+                             "Golgi Body",
+                             "Ribosome"
+                          ],
+                          "correctAnswer":"Nucleus",
+                          "solution":"Nucleus houses chromatin/chromosomes bearing hereditary information."
+                       },
+                       {
+                          "question":"Functional segments of DNA responsible for inheritance are known as:",
+                          "options":[
+                             "Proteins",
+                             "Genes",
+                             "RNA",
+                             "Histones"
+                          ],
+                          "correctAnswer":"Genes",
+                          "solution":"Genes are functional hereditary units composed of DNA segments."
+                       },
+                       {
+                          "question":"Which dense sub-region inside the nucleus is primarily responsible for ribosome synthesis?",
+                          "options":[
+                             "Nucleolus",
+                             "Nuclear pore",
+                             "Chromatin",
+                             "Centrosome"
+                          ],
+                          "correctAnswer":"Nucleolus",
+                          "solution":"The nucleolus is the non-membrane bound region in the nucleus where ribosomal RNA is transcribed and assembled."
+                       }
+                    ]
+                 },
+                 {
+                    "topicId":"bio_cell_008",
+                    "topicName":"Endomembrane System (ER & Golgi Apparatus)",
+                    "topicOrder":8,
+                    "learningObjective":"Study synthesis, processing, and transport of lipids and proteins in cell.",
+                    "keywords":[
+                       "endoplasmic reticulum",
+                       "RER",
+                       "SER",
+                       "golgi apparatus",
+                       "ribosomes"
+                    ],
+                    "prerequisites":[
+                       "bio_cell_003"
+                    ],
+                    "video":{
+                       "platform":"YouTube",
+                       "title":"Endoplasmic Reticulum and Golgi Body | Cell | Infinity Learn",
+                       "channel":"Infinity Learn",
+                       "url":"https://www.youtube.com/watch?v=iA8hFSHS6Ho"
+                    },
+                    "mcqs":[
+                       {
+                          "question":"Rough Endoplasmic Reticulum appears rough under microscope due to:",
+                          "options":[
+                             "Attached Lysosomes",
+                             "Attached Ribosomes",
+                             "Cellulose deposits",
+                             "Pores on membrane"
+                          ],
+                          "correctAnswer":"Attached Ribosomes",
+                          "solution":"Ribosomes attached to RER surface perform active protein synthesis."
+                       },
+                       {
+                          "question":"Organelle responsible for packaging and modifying cellular products is:",
+                          "options":[
+                             "Mitochondria",
+                             "Golgi Apparatus",
+                             "Vacuole",
+                             "Centrosome"
+                          ],
+                          "correctAnswer":"Golgi Apparatus",
+                          "solution":"Golgi complex modifies, packages, and routes proteins and lipids."
+                       },
+                       {
+                          "question":"Which organelle plays a central role in synthesizing lipids and detoxifying drugs in liver cells?",
+                          "options":[
+                             "Smooth Endoplasmic Reticulum (SER)",
+                             "Rough Endoplasmic Reticulum (RER)",
+                             "Nucleolus",
+                             "Lysosome"
+                          ],
+                          "correctAnswer":"Smooth Endoplasmic Reticulum (SER)",
+                          "solution":"Smooth ER lacks attached ribosomes and functions in lipid synthesis and cell detoxification."
+                       }
+                    ]
+                 },
+                 {
+                    "topicId":"bio_cell_009",
+                    "topicName":"Energy & Waste Management Organelles (Mitochondria & Lysosomes)",
+                    "topicOrder":9,
+                    "learningObjective":"Examine energy production in mitochondria and cellular digestion by lysosomes.",
+                    "keywords":[
+                       "mitochondria",
+                       "atp",
+                       "powerhouse",
+                       "lysosomes",
+                       "suicide bags"
+                    ],
+                    "prerequisites":[
+                       "bio_cell_003"
+                    ],
+                    "video":{
+                       "platform":"YouTube",
+                       "title":"Mitochondria and Lysosomes | Cell | Infinity Learn",
+                       "channel":"Infinity Learn",
+                       "url":"https://www.youtube.com/watch?v=mxbodI60OT4"
+                    },
+                    "mcqs":[
+                       {
+                          "question":"Which organelle is called Powerhouse of the Cell?",
+                          "options":[
+                             "Ribosome",
+                             "Mitochondria",
+                             "Chloroplast",
+                             "Nucleus"
+                          ],
+                          "correctAnswer":"Mitochondria",
+                          "solution":"Mitochondria synthesize cellular energy currency in form of ATP."
+                       },
+                       {
+                          "question":"Lysosomes are termed 'suicidal bags' because they contain hydrolytic:",
+                          "options":[
+                             "Hormones",
+                             "Digestive Enzymes",
+                             "Pigments",
+                             "Structural proteins"
+                          ],
+                          "correctAnswer":"Digestive Enzymes",
+                          "solution":"Lysosomes release powerful digestive enzymes that digest damaged cell components."
+                       },
+                       {
+                          "question":"What is the full form of the primary energy currency molecule synthesized by mitochondria?",
+                          "options":[
+                             "Adenosine Triphosphate (ATP)",
+                             "Adenosine Diphosphate (ADP)",
+                             "Amino Tripeptide (ATP)",
+                             "Acid Transfer Phosphate (ATP)"
+                          ],
+                          "correctAnswer":"Adenosine Triphosphate (ATP)",
+                          "solution":"Mitochondria generate ATP (Adenosine Triphosphate) to drive cellular metabolic processes."
+                       }
+                    ]
+                 },
+                 {
+                    "topicId":"bio_cell_010",
+                    "topicName":"Plant Specific Organelles & Comparison of Plant vs Animal Cells",
+                    "topicOrder":10,
+                    "learningObjective":"Compare structural differences between plant and animal cells including plastids and vacuoles.",
+                    "keywords":[
+                       "plastids",
+                       "chloroplast",
+                       "vacuole",
+                       "plant cell",
+                       "animal cell"
+                    ],
+                    "prerequisites":[
+                       "bio_cell_002",
+                       "bio_cell_009"
+                    ],
+                    "video":{
+                       "platform":"YouTube",
+                       "title":"Plant Cell vs Animal Cell | Infinity Learn",
+                       "channel":"Infinity Learn",
+                       "url":"https://www.youtube.com/watch?v=xGEoK8kRNoQ"
+                    },
+                    "mcqs":[
+                       {
+                          "question":"Which organelle present exclusively in plant cells is site of photosynthesis?",
+                          "options":[
+                             "Mitochondria",
+                             "Chloroplast",
+                             "Chromoplast",
+                             "Leucoplast"
+                          ],
+                          "correctAnswer":"Chloroplast",
+                          "solution":"Chloroplast contains green chlorophyll pigment to conduct photosynthesis."
+                       },
+                       {
+                          "question":"Plant cells possess a large central vacuole primarily for maintaining:",
+                          "options":[
+                             "Cell division rate",
+                             "Turgidity and Rigidity",
+                             "Protein synthesis",
+                             "Genetic stability"
+                          ],
+                          "correctAnswer":"Turgidity and Rigidity",
+                          "solution":"Central liquid-filled vacuole exerts turgor pressure against plant cell wall."
+                       },
+                       {
+                          "question":"Which feature is present in animal cells but generally absent in higher plant cells?",
+                          "options":[
+                             "Centrosomes / Centrioles",
+                             "Cell Wall",
+                             "Chloroplasts",
+                             "Large central vacuole"
+                          ],
+                          "correctAnswer":"Centrosomes / Centrioles",
+                          "solution":"Centrosomes and centrioles involved in spindle organization are found in animal cells but absent in most higher plant cells."
+                       }
+                    ]
+                 }
+              ]
+           }
+        ]
+     }
+  ]
+}
