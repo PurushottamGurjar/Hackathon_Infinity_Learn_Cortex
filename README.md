@@ -260,15 +260,3 @@ The **Student Intelligence Engine** processes multiple learning signals to creat
 - Knowledge Graph
 
 ---
-
-## 📝 License
-
-[Add your license here]
-
-## 🤝 Contributing
-
-Contributions are welcome! Please feel free to submit pull requests.
-
-## 📧 Contact
-
-For questions or feedback, please reach out to the team.
