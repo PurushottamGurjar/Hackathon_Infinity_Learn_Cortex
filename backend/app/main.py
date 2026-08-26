@@ -1,7 +1,6 @@
 from contextlib import asynccontextmanager
 
 from fastapi import FastAPI
-from fastapi.middleware.cors import CORSMiddleware
 
 from app.api.auth import router as auth_router
 from app.api.student import router as student_router
@@ -17,15 +16,17 @@ from app.db.seed import seed_all_from_json
 from app.api.journey_progress import router as journey_progress_router
 
 
-
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     init_mongo()
+
     seeded = seed_all_from_json()
     for collection, count in seeded.items():
         if count:
             print(f"Seeded {count} document(s) into '{collection}'")
+
     yield
+
     close_mongo()
 
 
@@ -34,18 +35,6 @@ app = FastAPI(
     description="AI Decision Engine",
     version="1.0.0",
     lifespan=lifespan,
-)
-
-app.add_middleware(
-    CORSMiddleware,
-    allow_origins=[
-        "http://localhost:5173",
-        "https://il-hackathon.purushottamgurjar.online",
-        "https://il-hackathon-purush.vercel.app/"
-    ],
-    allow_credentials=True,
-    allow_methods=["*"],
-    allow_headers=["*"],
 )
 
 app.include_router(health_router)
@@ -58,4 +47,3 @@ app.include_router(live_classes_router)
 app.include_router(selflearn_router)
 app.include_router(quiz_router)
 app.include_router(journey_progress_router)
-
