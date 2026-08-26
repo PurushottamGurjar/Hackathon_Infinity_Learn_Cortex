@@ -1,6 +1,4 @@
 import { useMemo } from 'react';
-import katex from 'katex';
-import 'katex/dist/katex.min.css';
 
 const DELIM_RE =
   /\$\$([\s\S]+?)\$\$|\\\[([\s\S]+?)\\\]|\$([^$\n]+?)\$|\\\(([\s\S]+?)\\\)/g;
@@ -147,23 +145,14 @@ export default function MathText({ text, className = '' }) {
         if (part.type === 'text') {
           return <span key={i}>{part.value}</span>;
         }
-        try {
-          const html = katex.renderToString(part.value, {
-            throwOnError: false,
-            displayMode: Boolean(part.display),
-            strict: 'ignore',
-            trust: false,
-          });
-          return (
-            <span
-              key={i}
-              className={part.display ? 'math-text-block' : 'math-text-inline'}
-              dangerouslySetInnerHTML={{ __html: html }}
-            />
-          );
-        } catch {
-          return <span key={i}>{part.value}</span>;
-        }
+        return (
+          <span
+            key={i}
+            className={part.display ? 'math-text-block' : 'math-text-inline'}
+          >
+            {part.value}
+          </span>
+        );
       })}
     </span>
   );
