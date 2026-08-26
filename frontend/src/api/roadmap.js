@@ -1,3 +1,5 @@
+import API_BASE_URL from './config';
+
 /**
  * Map backend roadmap / subject-plan document → LearningMap mission nodes.
  * Uses lesson payloads (video + MCQs) from physics/chemistry/maths/biology.json.
@@ -104,7 +106,7 @@ export function groupRoadmapBySubject(steps = []) {
 }
 
 export async function fetchStudentRoadmap(studentId) {
-  const res = await fetch(`/api/roadmap/${encodeURIComponent(studentId)}/plan`);
+  const res = await fetch(`${API_BASE_URL}/roadmap/${encodeURIComponent(studentId)}/plan`);
   const data = await res.json().catch(() => ({}));
   if (!res.ok) {
     const detail = data.detail;
@@ -117,7 +119,7 @@ export async function fetchStudentRoadmap(studentId) {
 export async function fetchSubjectPlan(studentId, subject) {
   const params = new URLSearchParams({ subject });
   const res = await fetch(
-    `/api/roadmap/${encodeURIComponent(studentId)}/plan?${params.toString()}`,
+    `${API_BASE_URL}/roadmap/${encodeURIComponent(studentId)}/plan?${params.toString()}`,
   );
   const data = await res.json().catch(() => ({}));
   if (!res.ok) {
@@ -130,7 +132,7 @@ export async function fetchSubjectPlan(studentId, subject) {
 /** POST /roadmap/{studentId}/complete-chapter — unlock next locked roadmap step */
 export async function completeRoadmapChapter(studentId, { subject, chapter } = {}) {
   const res = await fetch(
-    `/api/roadmap/${encodeURIComponent(studentId)}/complete-chapter`,
+    `${API_BASE_URL}/roadmap/${encodeURIComponent(studentId)}/complete-chapter`,
     {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },

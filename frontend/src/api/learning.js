@@ -1,10 +1,12 @@
+import API_BASE_URL from './config';
+
 /**
  * POST /api/students/{studentId}/learning-event
  * Store quiz attempt + refresh mastery / KG next action.
  */
 export async function submitLearningEvent(studentId, payload) {
   const res = await fetch(
-    `/api/students/${encodeURIComponent(studentId)}/learning-event`,
+    `${API_BASE_URL}/students/${encodeURIComponent(studentId)}/learning-event`,
     {
       method: 'POST',
       headers: {
@@ -31,7 +33,7 @@ export async function submitLearningEvent(studentId, payload) {
  */
 export async function fetchConceptMastery(studentId) {
   const res = await fetch(
-    `/api/students/${encodeURIComponent(studentId)}/concept-mastery`,
+    `${API_BASE_URL}/students/${encodeURIComponent(studentId)}/concept-mastery`,
     { headers: { accept: 'application/json' } },
   );
   const data = await res.json().catch(() => null);

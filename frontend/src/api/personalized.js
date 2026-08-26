@@ -1,6 +1,8 @@
+import API_BASE_URL from './config';
+
 export async function fetchPersonalizedCoach(studentId) {
   const res = await fetch(
-    `/api/recommendations/${encodeURIComponent(studentId)}/coach`,
+    `${API_BASE_URL}/recommendations/${encodeURIComponent(studentId)}/coach`,
   );
   const data = await res.json().catch(() => ({}));
   if (!res.ok) {

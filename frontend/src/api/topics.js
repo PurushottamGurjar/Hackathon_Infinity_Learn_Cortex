@@ -1,3 +1,5 @@
+import API_BASE_URL from './config';
+
 /**
  * Live-class related / prerequisite topics API.
  * POST /api/topics/related → Vite strips /api → backend /topics/related
@@ -52,7 +54,7 @@ export async function fetchRelatedTopics(subject, topic) {
     throw new Error('A topic is required to load related lessons');
   }
 
-  const res = await fetch('/api/topics/related', {
+  const res = await fetch(`${API_BASE_URL}/topics/related`, {
     method: 'POST',
     headers: {
       accept: 'application/json',

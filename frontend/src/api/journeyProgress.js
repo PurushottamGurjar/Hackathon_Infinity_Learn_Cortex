@@ -1,7 +1,9 @@
+import API_BASE_URL from './config';
+
 export async function fetchJourneyProgress(studentId, subject) {
   const params = new URLSearchParams({ subject });
   const res = await fetch(
-    `/api/journey-progress/${encodeURIComponent(studentId)}?${params}`,
+    `${API_BASE_URL}/journey-progress/${encodeURIComponent(studentId)}?${params}`,
   );
   const data = await res.json().catch(() => ({}));
   if (!res.ok) {
@@ -14,7 +16,7 @@ export async function fetchJourneyProgress(studentId, subject) {
 
 export async function completeJourneyTopic(studentId, { subject, topicId, stars }) {
   const res = await fetch(
-    `/api/journey-progress/${encodeURIComponent(studentId)}/complete`,
+    `${API_BASE_URL}/journey-progress/${encodeURIComponent(studentId)}/complete`,
     {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },

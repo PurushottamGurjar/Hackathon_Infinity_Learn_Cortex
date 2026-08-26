@@ -1,3 +1,5 @@
+import API_BASE_URL from './config';
+
 /**
  * Self-learn subject catalog API.
  * POST /api/selflearn/get-subject-data → backend /selflearn/get-subject-data
@@ -26,7 +28,7 @@ export async function fetchSubjectData(subject, topic) {
   const body = { subject: normalizeSelfLearnSubject(subject) };
   if (topic != null) body.topic = topic;
 
-  const res = await fetch('/api/selflearn/get-subject-data', {
+  const res = await fetch(`${API_BASE_URL}/selflearn/get-subject-data`, {
     method: 'POST',
     headers: {
       accept: 'application/json',

@@ -1,3 +1,5 @@
+import API_BASE_URL from './config';
+
 /**
  * Live classes student-portal API.
  * Proxied via Vite: /api/live-classes → http://127.0.0.1:8080/live-classes
@@ -15,7 +17,7 @@ export async function fetchLiveClasses({
   params.set('upcomingOnly', String(upcomingOnly));
   params.set('limit', String(limit));
 
-  const res = await fetch(`/api/live-classes?${params.toString()}`);
+  const res = await fetch(`${API_BASE_URL}/live-classes?${params.toString()}`);
   const data = await res.json().catch(() => null);
   if (!res.ok) {
     const detail = data?.detail;

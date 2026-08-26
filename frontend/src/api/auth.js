@@ -1,3 +1,5 @@
+import API_BASE_URL from './config';
+
 const STORAGE_KEY = 'cortex-auth-user';
 const STUDENT_ID_KEY = 'studentId';
 const COURSE_KEY = 'course';
@@ -29,7 +31,7 @@ export async function signup({
   targetExam,
   dailyStudyHours,
 }) {
-  const res = await fetch('/api/auth/signup', {
+  const res = await fetch(`${API_BASE_URL}/auth/signup`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({
@@ -59,7 +61,7 @@ export async function signup({
 }
 
 export async function checkPhone(phone) {
-  const res = await fetch('/api/auth/check-phone', {
+  const res = await fetch(`${API_BASE_URL}/auth/check-phone`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ phone }),
@@ -79,7 +81,7 @@ export async function checkPhone(phone) {
 }
 
 export async function login({ email, password }) {
-  const res = await fetch('/api/auth/login', {
+  const res = await fetch(`${API_BASE_URL}/auth/login`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ email, password }),
@@ -100,7 +102,7 @@ export async function login({ email, password }) {
 
 /** Demo OTP is always 1111. Returns { valid, exists, user?, message }. */
 export async function verifyOtp({ phone, otp }) {
-  const res = await fetch('/api/auth/verify-otp', {
+  const res = await fetch(`${API_BASE_URL}/auth/verify-otp`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ phone, otp }),

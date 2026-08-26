@@ -1,3 +1,5 @@
+import API_BASE_URL from './config';
+
 /** Fallback chart payload when API is offline (shape matches /students/{id}/progress). */
 export const FALLBACK_PROGRESS = {
   studentId: 'STU001',
@@ -100,7 +102,7 @@ export const FALLBACK_PROGRESS = {
 export async function fetchStudentProgress(studentId, period = 'week') {
   const params = new URLSearchParams({ period });
   const res = await fetch(
-    `/api/students/${encodeURIComponent(studentId)}/progress?${params.toString()}`,
+    `${API_BASE_URL}/students/${encodeURIComponent(studentId)}/progress?${params.toString()}`,
   );
   const data = await res.json().catch(() => ({}));
   if (!res.ok) {

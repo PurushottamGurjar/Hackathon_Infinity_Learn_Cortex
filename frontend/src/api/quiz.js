@@ -1,3 +1,5 @@
+import API_BASE_URL from './config';
+
 /**
  * Quiz module + CYOT APIs
  */
@@ -6,7 +8,7 @@ export async function fetchQuizCatalog(type) {
   const params = new URLSearchParams();
   if (type && type !== 'all') params.set('type', type);
   const qs = params.toString();
-  const res = await fetch(`/api/quiz/catalog${qs ? `?${qs}` : ''}`, {
+  const res = await fetch(`${API_BASE_URL}/quiz/catalog${qs ? `?${qs}` : ''}`, {
     headers: { accept: 'application/json' },
   });
   const data = await res.json().catch(() => ({}));
@@ -19,7 +21,7 @@ export async function fetchQuizCatalog(type) {
 }
 
 export async function startQuizPack(quizId) {
-  const res = await fetch(`/api/quiz/start/${encodeURIComponent(quizId)}`, {
+  const res = await fetch(`${API_BASE_URL}/quiz/start/${encodeURIComponent(quizId)}`, {
     headers: { accept: 'application/json' },
   });
   const data = await res.json().catch(() => ({}));
@@ -34,7 +36,7 @@ export async function startQuizPack(quizId) {
 export async function fetchQuiz(chapter, limit = 3) {
   const params = new URLSearchParams({ limit: String(limit) });
   const res = await fetch(
-    `/api/quiz/chapter/${encodeURIComponent(chapter)}?${params.toString()}`,
+    `${API_BASE_URL}/quiz/chapter/${encodeURIComponent(chapter)}?${params.toString()}`,
     { headers: { accept: 'application/json' } },
   );
   const data = await res.json().catch(() => ({}));
@@ -47,7 +49,7 @@ export async function fetchQuiz(chapter, limit = 3) {
 }
 
 export async function submitQuiz(payload) {
-  const res = await fetch('/api/quiz/submit', {
+  const res = await fetch(`${API_BASE_URL}/quiz/submit`, {
     method: 'POST',
     headers: {
       accept: 'application/json',
@@ -68,7 +70,7 @@ export async function fetchCyotMeta(studentId) {
   const params = new URLSearchParams();
   if (studentId) params.set('studentId', studentId);
   const qs = params.toString();
-  const res = await fetch(`/api/quiz/cyot/meta${qs ? `?${qs}` : ''}`, {
+  const res = await fetch(`${API_BASE_URL}/quiz/cyot/meta${qs ? `?${qs}` : ''}`, {
     headers: { accept: 'application/json' },
   });
   const data = await res.json().catch(() => ({}));
@@ -82,7 +84,7 @@ export async function fetchCyotMeta(studentId) {
 
 export async function fetchCyotAttempted(studentId) {
   const params = new URLSearchParams({ studentId });
-  const res = await fetch(`/api/quiz/cyot/attempted?${params}`, {
+  const res = await fetch(`${API_BASE_URL}/quiz/cyot/attempted?${params}`, {
     headers: { accept: 'application/json' },
   });
   const data = await res.json().catch(() => ({}));
@@ -95,7 +97,7 @@ export async function fetchCyotAttempted(studentId) {
 }
 
 export async function createCyotTest(payload) {
-  const res = await fetch('/api/quiz/cyot/create', {
+  const res = await fetch(`${API_BASE_URL}/quiz/cyot/create`, {
     method: 'POST',
     headers: {
       accept: 'application/json',
